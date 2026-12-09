@@ -11,9 +11,9 @@ test.beforeEach(async ({ page }) => {
 
 test('el índice de apps lista cada app con su estado y su captura', async ({ page }) => {
   const cards = page.locator('.app-card');
-  await expect(cards).toHaveCount(2);
+  await expect(cards).toHaveCount(3);
   for (const card of await cards.all()) {
-    await expect(card.locator('h2 a')).toHaveAttribute('href', /^\/apps\/[a-z]+\/$/);
+    await expect(card.locator('h2 a')).toHaveAttribute('href', /^\/apps\/[a-z-]+\/$/);
     // Un estado en curso no es evidencia verificada: va en un chip neutro, no en el sello dorado.
     await expect(card.locator('.status-chip')).not.toBeEmpty();
     await expect(card.locator('.seal')).toHaveCount(0);
@@ -23,7 +23,7 @@ test('el índice de apps lista cada app con su estado y su captura', async ({ pa
 });
 
 test('en las páginas de apps el encabezado no usa el sello de verificado para estados ni características', async ({ page }) => {
-  for (const url of ['/apps/aura/', '/apps/petpal/']) {
+  for (const url of ['/apps/mi-pos/', '/apps/aura/', '/apps/petpal/']) {
     await page.goto(url);
     await expect(page.locator('.hero .status-chip')).toHaveCount(1);
     await expect(page.locator('.hero .feature-chip')).toHaveCount(3);
@@ -53,6 +53,9 @@ test('cada tarjeta lleva a la página de su app y la portada enlaza al índice',
   await page.locator('.app-card', { hasText: 'PetPal' }).click();
   await expect(page).toHaveURL(/\/apps\/petpal\/$/);
   await page.goto('/apps/');
+  await page.locator('.app-card', { hasText: 'Mi POS' }).click();
+  await expect(page).toHaveURL(/\/apps\/mi-pos\/$/);
+  await page.goto('/apps/');
   await page.locator('.app-card', { hasText: 'Aura' }).click();
   await expect(page).toHaveURL(/\/apps\/aura\/$/);
   await page.goto('/');
@@ -61,7 +64,7 @@ test('cada tarjeta lleva a la página de su app y la portada enlaza al índice',
 });
 
 test('las páginas de apps muestran el apoyo opcional por PayPal en ES y EN', async ({ page }) => {
-  for (const url of ['/apps/', '/apps/aura/', '/apps/petpal/']) {
+  for (const url of ['/apps/', '/apps/mi-pos/', '/apps/aura/', '/apps/petpal/']) {
     await page.goto(url);
     await page.waitForFunction(() => window.__i18nReady === true);
     const link = page.locator('.support a');
