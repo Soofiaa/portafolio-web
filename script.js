@@ -159,3 +159,50 @@ function initSpotifyFacade() {
   });
 }
 initSpotifyFacade();
+
+// Carrusel de proyectos destacados (Mi POS, Aura, PetPal)
+const carousel = document.getElementById('project-carousel');
+if (carousel) {
+  const track = carousel.querySelector('.carousel-track');
+  const slides = [...carousel.querySelectorAll('.carousel-slide')];
+  const dotsBox = carousel.querySelector('.carousel-dots');
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let index = 0;
+  let timer = null;
+
+  const dots = slides.map((slide, i) => {
+    const dot = document.createElement('button');
+    dot.type = 'button';
+    dot.className = 'carousel-dot';
+    dot.setAttribute('aria-label', slide.querySelector('h3').textContent);
+    dot.addEventListener('click', () => { goTo(i); restart(); });
+    dotsBox.appendChild(dot);
+    return dot;
+  });
+
+  const goTo = (i) => {
+    index = (i + slides.length) % slides.length;
+    track.style.transform = `translateX(-${index * 100}%)`;
+    slides.forEach((slide, j) => {
+      slide.setAttribute('aria-hidden', String(j !== index));
+      slide.querySelectorAll('a').forEach((a) => { a.tabIndex = j === index ? 0 : -1; });
+    });
+    dots.forEach((dot, j) => dot.setAttribute('aria-current', String(j === index)));
+  };
+
+  const stop = () => { if (timer) { clearInterval(timer); timer = null; } };
+  const restart = () => {
+    stop();
+    if (!reducedMotion.matches) timer = setInterval(() => goTo(index + 1), 6000);
+  };
+
+  carousel.querySelector('[data-carousel-prev]').addEventListener('click', () => { goTo(index - 1); restart(); });
+  carousel.querySelector('[data-carousel-next]').addEventListener('click', () => { goTo(index + 1); restart(); });
+  carousel.addEventListener('mouseenter', stop);
+  carousel.addEventListener('mouseleave', restart);
+  carousel.addEventListener('focusin', stop);
+  carousel.addEventListener('focusout', restart);
+
+  goTo(0);
+  restart();
+}

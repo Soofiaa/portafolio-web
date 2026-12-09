@@ -164,6 +164,18 @@
         "page": "Ver ficha"
       },
       "lead": "Cada proyecto abre con su evidencia: lo que se midió, lo que se probó y lo que no se hizo.",
+      "carousel": {
+        "label": "Proyectos destacados",
+        "prev": "Proyecto anterior",
+        "next": "Proyecto siguiente",
+        "dots": "Elegir proyecto destacado",
+        "miposText": "Cobra rápido, aunque se caiga internet: punto de venta de escritorio para locales en Chile, entregado a un cliente real.",
+        "miposAlt": "Pantalla de cobro de Mi POS con pago mixto en un minimarket demo.",
+        "auraText": "Seguimiento de ciclo sin cuenta ni servidor: tus datos viven en tu teléfono y la predicción declara su incertidumbre.",
+        "auraAlt": "Imagen promocional de Aura, app de seguimiento de ciclo.",
+        "petpalText": "La salud de tus mascotas en un solo lugar: vacunas, medicación, desparasitación y ficha clínica en PDF.",
+        "petpalAlt": "Pantalla de inicio de PetPal con las mascotas registradas."
+      },
       "jobtracker": {
         "status": "850+ tests",
         "chipAi": "Groq IA",
@@ -712,6 +724,18 @@
         "page": "View details"
       },
       "lead": "Every project opens with its evidence: what was measured, what was tested and what was left out.",
+      "carousel": {
+        "label": "Featured projects",
+        "prev": "Previous project",
+        "next": "Next project",
+        "dots": "Choose a featured project",
+        "miposText": "Fast checkout, even when the internet goes down: a desktop point of sale for shops in Chile, delivered to a real client.",
+        "miposAlt": "Mi POS checkout screen with a split payment in a demo minimarket.",
+        "auraText": "Cycle tracking with no account and no server: your data lives on your phone and predictions state their uncertainty.",
+        "auraAlt": "Promotional image for Aura, a cycle-tracking app.",
+        "petpalText": "Your pets' health in one place: vaccines, medication, deworming and a PDF clinical record.",
+        "petpalAlt": "PetPal home screen with the registered pets."
+      },
       "jobtracker": {
         "status": "850+ tests",
         "chipAi": "Groq AI",

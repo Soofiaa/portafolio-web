@@ -541,6 +541,56 @@ li.chip-conceptual{
   max-width:56ch;
   margin:-12px 0 40px;
 }
+.project-carousel{
+  position:relative; margin:0 0 28px; border:1px solid var(--card-border);
+  border-radius:var(--radius-lg); background:var(--card-bg); overflow:hidden;
+  box-shadow:var(--card-shadow);
+}
+.carousel-track{ display:flex; transition:transform .55s ease; }
+.carousel-slide{
+  flex:0 0 100%; display:grid; grid-template-columns:1fr; min-width:0;
+}
+@media (min-width:820px){
+  .carousel-slide{ grid-template-columns:1.35fr 1fr; }
+}
+.carousel-media{ min-height:260px; background:var(--card-feature); }
+.carousel-media img{
+  display:block; width:100%; height:100%; max-height:420px; object-fit:cover;
+}
+.carousel-slide--petpal .carousel-media img{ object-position:center 18%; }
+.carousel-body{
+  display:flex; flex-direction:column; justify-content:center; gap:12px;
+  padding:28px;
+}
+.carousel-body h3{
+  font-family:var(--font-display); font-weight:800; font-size:2rem;
+  line-height:1.05; margin:0;
+}
+.carousel-body p{ margin:0; color:var(--ink-soft); max-width:42ch; }
+.carousel-tag{
+  align-self:flex-start; font-family:var(--font-mono); font-size:0.78rem;
+  color:var(--ink-soft); border:1px solid var(--card-border);
+  border-radius:999px; padding:4px 10px;
+}
+.carousel-link{ font-weight:700; color:var(--accent); }
+.carousel-controls{
+  display:flex; align-items:center; justify-content:space-between;
+  gap:16px; padding:14px 20px; border-top:1px solid var(--card-border);
+}
+.carousel-btn{
+  width:40px; height:40px; border-radius:50%; border:1px solid var(--card-border);
+  background:var(--card-bg); color:var(--ink); font-size:1.1rem; cursor:pointer;
+}
+.carousel-btn:hover{ transform:translateY(-1px); }
+.carousel-dots{ display:flex; gap:8px; }
+.carousel-dot{
+  width:10px; height:10px; border-radius:50%; border:0; padding:0;
+  background:var(--card-border); cursor:pointer;
+}
+.carousel-dot[aria-current="true"]{ background:var(--ink); }
+@media (prefers-reduced-motion: reduce){
+  .carousel-track{ transition:none; }
+}
 .project-grid{
   display:grid;
   grid-template-columns:1fr;
@@ -986,6 +1036,43 @@ li.chip-conceptual{
     <p class="eyebrow" data-i18n="projects.eyebrow">Proyectos</p>
     <h2 data-i18n="projects.h2">Lo que he construido</h2>
     <p class="section-lead" data-i18n="projects.lead">Cada proyecto abre con su evidencia: lo que se midió, lo que se probó y lo que no se hizo.</p>
+
+    <section class="project-carousel" id="project-carousel" aria-roledescription="carousel" data-i18n-aria-label="projects.carousel.label" aria-label="Proyectos destacados">
+      <div class="carousel-track">
+        <article class="carousel-slide">
+          <div class="carousel-media"><img src="assets/mi-pos/og.jpg" width="1200" height="630" alt="Pantalla de cobro de Mi POS con pago mixto en un minimarket demo." data-i18n-alt="projects.carousel.miposAlt"></div>
+          <div class="carousel-body">
+            <span class="carousel-tag" data-i18n="projects.pos.status">Entregado a cliente</span>
+            <h3>Mi POS</h3>
+            <p data-i18n="projects.carousel.miposText">Cobra rápido, aunque se caiga internet: punto de venta de escritorio para locales en Chile, entregado a un cliente real.</p>
+            <a class="carousel-link" href="apps/mi-pos/"><span data-i18n="projects.pos.page">Ver página de Mi POS</span> →</a>
+          </div>
+        </article>
+        <article class="carousel-slide">
+          <div class="carousel-media"><img src="assets/aura/feature.jpg" width="1024" height="500" loading="lazy" alt="Imagen promocional de Aura, app de seguimiento de ciclo." data-i18n-alt="projects.carousel.auraAlt"></div>
+          <div class="carousel-body">
+            <span class="carousel-tag" data-i18n="projects.aura.status">v1.3 · en prueba cerrada</span>
+            <h3>Aura</h3>
+            <p data-i18n="projects.carousel.auraText">Seguimiento de ciclo sin cuenta ni servidor: tus datos viven en tu teléfono y la predicción declara su incertidumbre.</p>
+            <a class="carousel-link" href="apps/aura/"><span data-i18n="projects.aura.page">Ver ficha</span> →</a>
+          </div>
+        </article>
+        <article class="carousel-slide carousel-slide--petpal">
+          <div class="carousel-media"><img src="assets/petpal/inicio.webp" width="540" height="960" loading="lazy" alt="Pantalla de inicio de PetPal con las mascotas registradas." data-i18n-alt="projects.carousel.petpalAlt"></div>
+          <div class="carousel-body">
+            <span class="carousel-tag" data-i18n="projects.petpal.status">CI en cada push</span>
+            <h3>PetPal</h3>
+            <p data-i18n="projects.carousel.petpalText">La salud de tus mascotas en un solo lugar: vacunas, medicación, desparasitación y ficha clínica en PDF.</p>
+            <a class="carousel-link" href="apps/petpal/"><span data-i18n="projects.petpal.page">Ver ficha</span> →</a>
+          </div>
+        </article>
+      </div>
+      <div class="carousel-controls">
+        <button class="carousel-btn" type="button" data-carousel-prev data-i18n-aria-label="projects.carousel.prev" aria-label="Proyecto anterior">←</button>
+        <div class="carousel-dots" role="tablist" data-i18n-aria-label="projects.carousel.dots" aria-label="Elegir proyecto destacado"></div>
+        <button class="carousel-btn" type="button" data-carousel-next data-i18n-aria-label="projects.carousel.next" aria-label="Proyecto siguiente">→</button>
+      </div>
+    </section>
 
     <div class="project-grid">
 

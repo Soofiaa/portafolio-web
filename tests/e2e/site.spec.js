@@ -141,7 +141,7 @@ test('en móvil el menú abre, navega y se cierra con Escape', async ({ page }) 
 test('experiencia incluye el POS freelance y su estado no dice que está en uso', async ({ page }) => {
   const titles = page.locator('#experience .timeline-item h3');
   await expect(titles.first()).toHaveText('Mi POS');
-  await expect(page.locator('[data-i18n="projects.pos.status"]')).toHaveText('Entregado a cliente');
+  await expect(page.locator('.project-card [data-i18n="projects.pos.status"]')).toHaveText('Entregado a cliente');
   await expect(page.locator('#projects')).not.toContainText('en uso');
   await page.click('.lang-btn[data-lang="en"]');
   await expect(titles.first()).toHaveText('Mi POS');
@@ -156,4 +156,16 @@ test('las fuentes se sirven desde el propio sitio, sin pedir nada a Google Fonts
   expect(await page.evaluate(() => document.fonts.check('800 1em "Bricolage Grotesque"'))).toBe(true);
   expect(await page.evaluate(() => document.fonts.check('400 1em "Instrument Sans"'))).toBe(true);
   expect(external).toEqual([]);
+});
+
+test('el carrusel de proyectos destacados avanza con las flechas', async ({ page }) => {
+  const carousel = page.locator('#project-carousel');
+  await carousel.scrollIntoViewIfNeeded();
+  await expect(carousel.locator('.carousel-slide')).toHaveCount(3);
+  await expect(carousel.locator('.carousel-slide').first()).toContainText('Mi POS');
+
+  await carousel.locator('[data-carousel-next]').click();
+  await expect(carousel.locator('.carousel-track'))
+    .toHaveJSProperty('style.transform', 'translateX(-100%)');
+  await expect(carousel.locator('.carousel-slide').nth(1)).toContainText('Aura');
 });

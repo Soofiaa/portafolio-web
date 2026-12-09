@@ -17,11 +17,11 @@ test('la página de Mi POS presenta el dolor, los precios y un único llamado a 
   await expect(page.locator('#precios')).toContainText('$349.990 + IVA');
   await expect(page.locator('#precios')).toContainText('$489.990 + IVA');
 
-  const ctas = page.locator('a[href^="mailto:soofiaa.menzel@gmail.com"]');
+  const ctas = page.locator('a[href="/#contact"]');
   await expect(ctas).toHaveCount(2);
   for (const cta of await ctas.all()) {
     await expect(cta).toHaveText('Escríbeme por Mi POS');
-    await expect(cta).toHaveAttribute('href', /subject=Consulta%20por%20Mi%20POS$/);
+    await expect(cta).toHaveAttribute('href', '/#contact');
   }
 });
 
@@ -50,7 +50,7 @@ test('la página de Mi POS cambia de idioma y de metadatos', async ({ page }) =>
 
 test('la portada y el índice de apps enlazan a la página de Mi POS', async ({ page }) => {
   await page.goto('/');
-  await page.locator('a[href="apps/mi-pos/"]').click();
+  await page.locator('.project-card a[href="apps/mi-pos/"]').click();
   await expect(page).toHaveURL(/\/apps\/mi-pos\/$/);
   await page.locator('nav a[href="/apps/"]').click();
   await expect(page).toHaveURL(/\/apps\/$/);

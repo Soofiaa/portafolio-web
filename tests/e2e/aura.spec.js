@@ -55,7 +55,7 @@ test('las capturas tienen texto alternativo y el portafolio enlaza a la página'
     expect(await img.getAttribute('src')).toMatch(/-en\.webp$/);
   }
   await page.goto('/');
-  await page.locator('a[href="apps/aura/"]').click();
+  await page.locator('.project-card a[href="apps/aura/"]').click();
   await expect(page).toHaveURL(/\/apps\/aura\/$/);
 });
 

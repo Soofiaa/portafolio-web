@@ -64,6 +64,6 @@ test('las capturas de PetPal tienen texto alternativo y el portafolio enlaza a l
     expect(((await img.getAttribute('alt')) || '').length).toBeGreaterThan(10);
   }
   await page.goto('/');
-  await page.locator('a[href="apps/petpal/"]').click();
+  await page.locator('.project-card a[href="apps/petpal/"]').click();
   await expect(page).toHaveURL(/\/apps\/petpal\/$/);
 });
