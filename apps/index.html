@@ -18,18 +18,18 @@
 </script>
 <style>html[data-lang-loading="en"] body{visibility:hidden}</style>
 <title>Apps · Sofía Menzel</title>
-<meta name="description" content="Las apps de Sofía Menzel: Aura, seguimiento de ciclo para Android sin cuenta ni servidor, y PetPal, el historial de salud de tus mascotas. Qué hace cada una, cómo se ve y cómo está construida.">
+<meta name="description" content="Las apps de Sofía Menzel: Mi POS, punto de venta de escritorio para locales en Chile; Aura, seguimiento de ciclo para Android sin cuenta ni servidor; y PetPal, el historial de salud de tus mascotas.">
 <link rel="canonical" href="https://portafolio-web-theta-coral.vercel.app/apps/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://portafolio-web-theta-coral.vercel.app/apps/">
 <meta property="og:title" content="Apps · Sofía Menzel">
-<meta property="og:description" content="Las apps de Sofía Menzel: Aura, seguimiento de ciclo para Android sin cuenta ni servidor, y PetPal, el historial de salud de tus mascotas. Qué hace cada una, cómo se ve y cómo está construida.">
+<meta property="og:description" content="Las apps de Sofía Menzel: Mi POS, punto de venta de escritorio para locales en Chile; Aura, seguimiento de ciclo para Android sin cuenta ni servidor; y PetPal, el historial de salud de tus mascotas.">
 <meta property="og:image" content="https://portafolio-web-theta-coral.vercel.app/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Apps · Sofía Menzel">
-<meta name="twitter:description" content="Las apps de Sofía Menzel: Aura, seguimiento de ciclo para Android sin cuenta ni servidor, y PetPal, el historial de salud de tus mascotas. Qué hace cada una, cómo se ve y cómo está construida.">
+<meta name="twitter:description" content="Las apps de Sofía Menzel: Mi POS, punto de venta de escritorio para locales en Chile; Aura, seguimiento de ciclo para Android sin cuenta ni servidor; y PetPal, el historial de salud de tus mascotas.">
 <meta name="twitter:image" content="https://portafolio-web-theta-coral.vercel.app/assets/og-image.jpg">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='26' fill='%233B2230'/%3E%3Ctext x='46' y='64' font-family='Arial, Helvetica, sans-serif' font-size='38' font-weight='800' fill='%23F7EEEB' text-anchor='middle'%3ESM%3C/text%3E%3Ccircle cx='78' cy='78' r='15' fill='%23D6A84A' stroke='%233B2230' stroke-width='6'/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
@@ -64,6 +64,8 @@ h1{
   display:block; width:min(52%, 220px); height:auto; align-self:flex-start;
   border-radius:22px; border:1px solid var(--card-border); box-shadow:var(--metric-shadow);
 }
+.app-media--wide{ padding:28px 24px 0; }
+.app-media--wide img{ width:100%; border-radius:16px; }
 .app-body{ display:flex; flex-direction:column; gap:12px; padding:26px 28px 30px; flex:1; }
 .app-top{ display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; }
 .ev{ font-family:var(--font-mono); font-size:0.78rem; letter-spacing:0.02em; color:var(--ink-soft); }
@@ -116,6 +118,15 @@ h1{
 
   <div class="wrap">
   <ul class="app-list">
+    <li class="app-card">
+      <div class="app-media app-media--wide"><img src="/assets/mi-pos/fiados.webp" width="1583" height="840" alt="Pantalla de Fiados de Mi POS con un cliente de prueba, su saldo y un abono registrado." data-i18n-alt="appsPage.mipos.alt"></div>
+      <div class="app-body">
+        <div class="app-top"><span class="ev">EV-05</span><span class="status-chip"><span data-i18n="appsPage.mipos.status">Entregado a un local real</span></span></div>
+        <h2><a href="/apps/mi-pos/" class="app-link">Mi POS</a></h2>
+        <p class="app-desc" data-i18n="appsPage.mipos.desc">Punto de venta de escritorio para locales en Chile: cobra sin depender de internet, con stock, fiados, cierre de turno y reportes.</p>
+        <p class="app-more" aria-hidden="true"><span data-i18n="appsPage.mipos.link">Ver página de Mi POS</span></p>
+      </div>
+    </li>
     <li class="app-card">
       <div class="app-media"><img src="/assets/petpal/inicio.webp" width="540" height="960" alt="Pantalla Mis Mascotas de PetPal con dos mascotas y sus avisos de eventos próximos." data-i18n-alt="appsPage.petpal.alt"></div>
       <div class="app-body">

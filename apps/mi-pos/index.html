@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es" data-i18n-meta="miposPage.meta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+(function () {
+  try {
+    if (localStorage.getItem('lang-preference') === 'en') {
+      document.documentElement.setAttribute('data-lang-loading', 'en');
+    }
+    const storedTheme = localStorage.getItem('theme-preference');
+    if (storedTheme === 'dark' || storedTheme === 'light') {
+      document.documentElement.setAttribute('data-theme', storedTheme);
+    }
+  } catch (e) {}
+})();
+</script>
+<style>html[data-lang-loading="en"] body{visibility:hidden}</style>
+<title>Mi POS — Cobro rápido sin depender de internet · Sofía Menzel</title>
+<meta name="description" content="Mi POS es un punto de venta de escritorio para locales en Chile: tickets, productos, stock, fiados, cierre de turno y reportes, trabajando localmente sin depender de internet. Precios mensuales y de licencia perpetua.">
+<link rel="canonical" href="https://portafolio-web-theta-coral.vercel.app/apps/mi-pos/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://portafolio-web-theta-coral.vercel.app/apps/mi-pos/">
+<meta property="og:title" content="Mi POS — Cobro rápido sin depender de internet · Sofía Menzel">
+<meta property="og:description" content="Mi POS es un punto de venta de escritorio para locales en Chile: tickets, productos, stock, fiados, cierre de turno y reportes, trabajando localmente sin depender de internet. Precios mensuales y de licencia perpetua.">
+<meta property="og:image" content="https://portafolio-web-theta-coral.vercel.app/assets/mi-pos/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mi POS — Cobro rápido sin depender de internet · Sofía Menzel">
+<meta name="twitter:description" content="Mi POS es un punto de venta de escritorio para locales en Chile: tickets, productos, stock, fiados, cierre de turno y reportes, trabajando localmente sin depender de internet. Precios mensuales y de licencia perpetua.">
+<meta name="twitter:image" content="https://portafolio-web-theta-coral.vercel.app/assets/mi-pos/og.jpg">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='26' fill='%233B2230'/%3E%3Ctext x='46' y='64' font-family='Arial, Helvetica, sans-serif' font-size='38' font-weight='800' fill='%23F7EEEB' text-anchor='middle'%3ESM%3C/text%3E%3Ccircle cx='78' cy='78' r='15' fill='%23D6A84A' stroke='%233B2230' stroke-width='6'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/shared.css">
+<style>
+/* ===== Página de Mi POS: estilos propios; tokens y base en /assets/shared.css ===== */
+.section, .hero{ scroll-margin-top:90px; }
+.hero{ display:grid; grid-template-columns:1fr; gap:44px; align-items:center; padding:56px 24px 72px; }
+@media (min-width:940px){ .hero{ grid-template-columns:0.92fr 1.08fr; gap:40px; padding-top:72px; padding-bottom:96px; } }
+.hero-main{ min-width:0; }
+.app-status{ margin:0 0 22px; }
+h1{
+  font-family:var(--font-display); font-weight:800;
+  font-size:clamp(4.4rem, 13vw, 7.8rem); line-height:0.88; letter-spacing:-0.055em;
+  margin:0 0 18px; color:var(--ink);
+}
+.tagline{
+  font-family:var(--font-display); font-weight:700;
+  font-size:clamp(1.55rem, 2.2vw + 0.9rem, 2.35rem); line-height:1.08; letter-spacing:-0.03em;
+  color:var(--accent); margin:0 0 20px;
+}
+.lead{ max-width:36em; font-size:1.14rem; color:var(--ink-soft); margin:0 0 24px; }
+.pills{ list-style:none; margin:0 0 30px; padding:0; display:flex; flex-wrap:wrap; gap:8px; }
+.hero-actions{ display:flex; gap:12px; flex-wrap:wrap; }
+.hero-shot{ margin:0; min-width:0; }
+.hero-shot img{
+  display:block; width:100%; height:auto; border-radius:22px;
+  border:1px solid var(--card-border); box-shadow:var(--metric-shadow); background:var(--card-bg);
+}
+.hero-shot figcaption, .shot figcaption{ margin-top:12px; font-size:0.92rem; color:var(--ink-soft); }
+
+.section{ padding:104px 24px 24px; }
+.eyebrow{ font-size:0.95rem; font-weight:600; color:var(--accent-muted); margin:0 0 12px; }
+.section h2{
+  font-family:var(--font-display); font-weight:800; font-size:clamp(2rem, 3.6vw + 0.5rem, 3.6rem);
+  line-height:1.03; letter-spacing:-0.035em; margin:0 0 22px; max-width:22ch; color:var(--ink);
+}
+.section-intro{ max-width:62ch; font-size:1.08rem; color:var(--ink-soft); margin:0 0 36px; }
+
+.features{ list-style:none; margin:0; padding:0; display:grid; gap:20px; grid-template-columns:1fr; }
+@media (min-width:760px){ .features{ grid-template-columns:repeat(2, minmax(0, 1fr)); } }
+@media (min-width:1020px){ .features{ grid-template-columns:repeat(3, minmax(0, 1fr)); } }
+.feature{
+  background:var(--card-bg); border:1px solid var(--card-border); border-radius:var(--radius-lg);
+  padding:28px; color:var(--ink-soft);
+}
+.feature strong{ display:block; font-family:var(--font-display); font-size:1.22rem; line-height:1.15; color:var(--ink); margin-bottom:10px; }
+
+.shots{ list-style:none; margin:0; padding:0; display:grid; gap:24px; grid-template-columns:1fr; align-items:start; }
+@media (min-width:900px){ .shots{ grid-template-columns:1.35fr 0.72fr 0.93fr; } }
+.shot{ margin:0; min-width:0; }
+.shot img{
+  display:block; width:100%; height:auto; border-radius:20px;
+  border:1px solid var(--card-border); box-shadow:var(--card-shadow); background:var(--card-bg);
+}
+.shots-note{ margin:18px 0 0; font-size:0.92rem; color:var(--ink-soft); }
+
+.pricing-grid{ display:grid; gap:20px; grid-template-columns:1fr; }
+@media (min-width:820px){ .pricing-grid{ grid-template-columns:repeat(2, minmax(0, 1fr)); } }
+.price-card{
+  background:var(--card-bg); border:1px solid var(--card-border); border-radius:var(--radius-lg);
+  padding:30px; box-shadow:var(--card-shadow);
+}
+.price-card h3{
+  font-family:var(--font-display); font-weight:800; font-size:1.65rem; line-height:1.05;
+  letter-spacing:-0.025em; margin:0 0 24px; color:var(--ink);
+}
+.price-rows{ margin:0; }
+.price-row{
+  display:flex; justify-content:space-between; gap:24px; align-items:baseline;
+  padding:16px 0; border-top:1px solid var(--card-border);
+}
+.price-row dt{ color:var(--ink-soft); }
+.price-row dd{
+  margin:0; text-align:right; font-family:var(--font-display); font-weight:800;
+  font-size:clamp(1.25rem, 2vw, 1.7rem); line-height:1.1; color:var(--accent); white-space:nowrap;
+}
+.setup-row{
+  display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px 28px; align-items:baseline;
+  margin-top:20px; padding:22px 30px; border-radius:var(--radius-lg);
+  background:var(--accent-soft); border:1px solid var(--card-border);
+}
+.setup-row span:first-child{ font-weight:700; color:var(--ink); }
+.setup-row span:last-child{ font-family:var(--font-display); font-weight:800; font-size:1.45rem; color:var(--accent); }
+.pricing-note{ max-width:72ch; margin:20px 0 0; color:var(--ink-soft); }
+
+.case-box{
+  background:var(--panel-bg); color:var(--panel-ink); border-radius:var(--radius-lg);
+  padding:clamp(30px, 5vw, 52px);
+}
+.case-box .eyebrow{ color:var(--panel-accent); }
+.case-box h2{ color:var(--panel-ink); }
+.case-box p:not(.eyebrow){ max-width:68ch; color:var(--panel-soft); font-size:1.08rem; }
+.case-box p:last-child{ margin-bottom:0; }
+
+.checklist{ list-style:none; margin:0; padding:0; display:grid; gap:14px; max-width:72ch; }
+.checklist li{ position:relative; padding-left:30px; color:var(--ink-soft); }
+.checklist li strong{ color:var(--ink); }
+.checklist li::before{ content:"✓"; position:absolute; left:0; top:0; font-weight:700; color:var(--accent); }
+
+.final-cta{ text-align:left; padding-bottom:88px; }
+.final-cta p{ max-width:62ch; color:var(--ink-soft); font-size:1.1rem; margin:0 0 28px; }
+.link-row{ display:flex; gap:12px; flex-wrap:wrap; margin-top:32px; }
+.site-footer{ padding:64px 24px 64px; color:var(--ink-soft); font-size:0.9rem; }
+
+@media (prefers-reduced-motion: no-preference){
+  .rise{ opacity:0; transform:translateY(16px); animation:rise .8s cubic-bezier(.2,.7,.2,1) forwards; animation-delay:calc(var(--i, 0) * 90ms); }
+  .hero-shot{ opacity:0; animation:rise .9s cubic-bezier(.2,.7,.2,1) .35s forwards; }
+}
+@keyframes rise{ to{ opacity:1; transform:none; } }
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#main" data-i18n="skipLink">Saltar al contenido</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="/" class="mark" aria-label="Sofía Menzel">SM<svg class="mark-seal" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="8" fill="var(--gold-fill)" stroke="var(--bg)" stroke-width="2"/><path d="M5.4 9.2l2.4 2.4 4.6-5.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    <nav aria-label="Navegación principal">
+      <a href="#funciones" data-i18n="miposPage.nav.features">Funciones</a>
+      <a href="#capturas" data-i18n="miposPage.nav.shots">Capturas</a>
+      <a href="#precios" data-i18n="miposPage.nav.pricing">Precios</a>
+      <a href="#caso" data-i18n="miposPage.nav.case">Caso real</a>
+      <a href="/apps/" data-i18n="appsPage.navLabel">Apps</a>
+      <a href="/#projects" class="nav-cta" data-i18n="miposPage.nav.portfolio">Portafolio</a>
+      <div class="lang-toggle" role="group" aria-label="Selector de idioma">
+        <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Cambiar a modo oscuro" aria-pressed="false">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section id="mi-pos" class="hero wrap">
+    <div class="hero-main">
+      <p class="app-status rise" style="--i:0"><span class="status-chip"><span data-i18n="miposPage.status">Entregado a un local real · Windows</span></span></p>
+      <h1>Mi POS</h1>
+      <p class="tagline rise" style="--i:1" data-i18n="miposPage.tagline">Cobra rápido, aunque se caiga internet</p>
+      <p class="lead rise" style="--i:2" data-i18n="miposPage.lead">Punto de venta de escritorio para almacenes, minimarkets, botillerías y cafeterías. Trabaja en el equipo del local, con tickets, productos, stock, fiados, cierre de turno y reportes, sin que una caída de internet detenga la caja.</p>
+      <ul class="pills rise" style="--i:3">
+        <li class="feature-chip"><span data-i18n="miposPage.pill1">Sin depender de internet</span></li>
+        <li class="feature-chip"><span data-i18n="miposPage.pill2">Datos en tu local</span></li>
+        <li class="feature-chip"><span data-i18n="miposPage.pill3">Usuarios con PIN</span></li>
+      </ul>
+      <div class="hero-actions rise" style="--i:4">
+        <a href="mailto:soofiaa.menzel@gmail.com?subject=Consulta%20por%20Mi%20POS" class="btn btn-primary" data-i18n="miposPage.cta">Escríbeme por Mi POS</a>
+      </div>
+    </div>
+    <figure class="hero-shot">
+      <img src="/assets/mi-pos/fiados.webp" width="1583" height="840" alt="Pantalla real de Fiados de Mi POS con un cliente de prueba, su saldo, una compra fiada y un abono registrado." data-i18n-alt="miposPage.heroAlt">
+      <figcaption data-i18n="miposPage.heroCaption">Captura real de Mi POS, con datos de prueba.</figcaption>
+    </figure>
+  </section>
+
+  <section id="funciones" class="section wrap">
+    <p class="eyebrow" data-i18n="miposPage.features.eyebrow">Funciones</p>
+    <h2 data-i18n="miposPage.features.h2">Lo necesario para vender y controlar el día</h2>
+    <p class="section-intro" data-i18n="miposPage.features.intro">Sin convertir el local en una oficina: cobrar, saber qué queda, quién debe y cuánto entró.</p>
+    <ul class="features">
+      <li class="feature" data-i18n-html="miposPage.features.f1"><strong>Cobro y tickets:</strong> busca productos por nombre o código de barras, agrega productos comunes cuando algo no está en el catálogo y mantén tickets abiertos.</li>
+      <li class="feature" data-i18n-html="miposPage.features.f2"><strong>Pagos y fiados:</strong> efectivo, tarjeta, transferencia o pago mixto; registra fiados por cliente y sus abonos parciales o totales.</li>
+      <li class="feature" data-i18n-html="miposPage.features.f3"><strong>Productos y stock:</strong> categorías, stock mínimo, lista de compras e inventario consultable desde el teléfono en la red local.</li>
+      <li class="feature" data-i18n-html="miposPage.features.f4"><strong>Usuarios y turnos:</strong> acceso con PIN y roles de administrador o cajero, con cierre de turno que compara el efectivo esperado con el contado.</li>
+      <li class="feature" data-i18n-html="miposPage.features.f5"><strong>Reportes claros:</strong> ventas por período, ganancia y margen, productos más vendidos y anulación de ventas con devolución de stock.</li>
+      <li class="feature" data-i18n-html="miposPage.features.f6"><strong>Datos locales:</strong> la información vive en el equipo del local, con respaldo automático diario y licencia verificable sin conexión.</li>
+    </ul>
+  </section>
+
+  <section id="capturas" class="section wrap">
+    <p class="eyebrow" data-i18n="miposPage.shots.eyebrow">Capturas reales</p>
+    <h2 data-i18n="miposPage.shots.h2">Así se ve trabajando</h2>
+    <ul class="shots" aria-label="Capturas de pantalla de Mi POS" data-i18n-aria-label="miposPage.shots.region">
+      <li>
+        <figure class="shot">
+          <img src="/assets/mi-pos/fiados.webp" width="1583" height="840" loading="lazy" alt="Pantalla de Fiados de Mi POS con saldo, compra fiada y abono de un cliente de prueba." data-i18n-alt="miposPage.shots.fiadosAlt">
+          <figcaption data-i18n="miposPage.shots.fiadosCaption">Fiados: saldo, compras y abonos por cliente.</figcaption>
+        </figure>
+      </li>
+      <li>
+        <figure class="shot">
+          <img src="/assets/mi-pos/cobro-mixto.webp" width="545" height="780" loading="lazy" alt="Diálogo real de cobro de Mi POS con pago mixto: $500 en efectivo y $500 con tarjeta para un total de $1.000." data-i18n-alt="miposPage.shots.mixedAlt">
+          <figcaption data-i18n="miposPage.shots.mixedCaption">Pago mixto: escribes el efectivo y la tarjeta se calcula sola.</figcaption>
+        </figure>
+      </li>
+      <li>
+        <figure class="shot">
+          <img src="/assets/mi-pos/cierre-turno.webp" width="480" height="322" loading="lazy" alt="Resumen real de cierre de turno de Mi POS con efectivo esperado, efectivo contado y diferencia en cero." data-i18n-alt="miposPage.shots.closingAlt">
+          <figcaption data-i18n="miposPage.shots.closingCaption">Cierre de turno: esperado, contado y diferencia.</figcaption>
+        </figure>
+      </li>
+    </ul>
+    <p class="shots-note" data-i18n="miposPage.shots.note">Capturas reales de la aplicación, con datos de prueba para no exponer información de ningún local.</p>
+  </section>
+
+  <section id="precios" class="section wrap">
+    <p class="eyebrow" data-i18n="miposPage.pricing.eyebrow">Precios</p>
+    <h2 data-i18n="miposPage.pricing.h2">Precios a la vista</h2>
+    <p class="section-intro" data-i18n="miposPage.pricing.intro">Dos formas de contratarlo: mensual o licencia perpetua. Todos los valores son en pesos chilenos, más IVA.</p>
+    <div class="pricing-grid">
+      <article class="price-card">
+        <h3 data-i18n="miposPage.pricing.monthlyTitle">Mensual</h3>
+        <dl class="price-rows">
+          <div class="price-row"><dt data-i18n="miposPage.pricing.monthly1Label">1 caja</dt><dd data-i18n="miposPage.pricing.monthly1Price">$24.990 + IVA / mes</dd></div>
+          <div class="price-row"><dt data-i18n="miposPage.pricing.monthly23Label">2 a 3 cajas</dt><dd data-i18n="miposPage.pricing.monthly23Price">$34.990 + IVA / mes</dd></div>
+        </dl>
+      </article>
+      <article class="price-card">
+        <h3 data-i18n="miposPage.pricing.perpetualTitle">Licencia perpetua</h3>
+        <dl class="price-rows">
+          <div class="price-row"><dt data-i18n="miposPage.pricing.perpetual1Label">1 caja</dt><dd data-i18n="miposPage.pricing.perpetual1Price">$349.990 + IVA</dd></div>
+          <div class="price-row"><dt data-i18n="miposPage.pricing.perpetual23Label">2 a 3 cajas</dt><dd data-i18n="miposPage.pricing.perpetual23Price">$489.990 + IVA</dd></div>
+        </dl>
+      </article>
+    </div>
+    <p class="setup-row"><span data-i18n="miposPage.pricing.setupLabel">Puesta en marcha</span><span data-i18n="miposPage.pricing.setupPrice">$69.990 + IVA</span></p>
+    <p class="pricing-note" data-i18n="miposPage.pricing.note">La boleta electrónica es un módulo opcional y no está incluida en estos precios. El alcance del soporte y las condiciones de contratación se confirman por escrito antes de instalar.</p>
+  </section>
+
+  <section id="caso" class="section wrap">
+    <div class="case-box">
+      <p class="eyebrow" data-i18n="miposPage.case.eyebrow">Caso real</p>
+      <h2 data-i18n="miposPage.case.h2">Nació en un local, no en una maqueta</h2>
+      <p data-i18n="miposPage.case.text1">Mi POS nació para un negocio real de la Región Metropolitana que combina cervecería y supermercado. Fue entregado a ese cliente y sigue recibiendo soporte y mejoras a partir de necesidades concretas de operación.</p>
+      <p data-i18n="miposPage.case.text2">No publico su nombre ni un testimonio inventado. Si quieres conversar sobre si Mi POS calza con tu local, cuéntame cómo vendes hoy y lo revisamos con esa información.</p>
+    </div>
+  </section>
+
+  <section id="transparencia" class="section wrap">
+    <p class="eyebrow" data-i18n="miposPage.transparency.eyebrow">Transparencia</p>
+    <h2 data-i18n="miposPage.transparency.h2">Lo que está probado y lo que no prometo todavía</h2>
+    <ul class="checklist">
+      <li data-i18n-html="miposPage.transparency.t1"><strong>Multi-caja:</strong> está implementado y cubierto por pruebas automatizadas, pero su prueba completa en vivo con dos máquinas sigue pendiente; no lo vendo como verificado en terreno hasta hacerla.</li>
+      <li data-i18n-html="miposPage.transparency.t2"><strong>Boleta electrónica:</strong> es un módulo opcional. Su activación en producción depende de contratar un proveedor y completar el enrolamiento del local; no viene incluida en los precios de esta página.</li>
+      <li data-i18n-html="miposPage.transparency.t3"><strong>Capturas:</strong> son pantallas reales de Mi POS, tomadas con datos de prueba. Ninguna muestra información del local cliente.</li>
+    </ul>
+  </section>
+
+  <section id="contacto-mi-pos" class="section wrap final-cta">
+    <h2 data-i18n="miposPage.final.h2">¿Quieres ver si calza con tu local?</h2>
+    <p data-i18n="miposPage.final.text">Escríbeme contándome qué vendes, cuántas cajas usas y cómo cobras hoy. Te respondo con una evaluación honesta de calce, sin compromiso.</p>
+    <a href="mailto:soofiaa.menzel@gmail.com?subject=Consulta%20por%20Mi%20POS" class="btn btn-primary" data-i18n="miposPage.final.cta">Escríbeme por Mi POS</a>
+    <div class="link-row">
+      <a href="/#projects" class="btn btn-ghost" data-i18n="miposPage.backLink">Volver a los proyectos</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer wrap">
+  <div class="support">
+    <p class="mono-tag" data-i18n="contact.support.tag">Opcional</p>
+    <h2 id="support-title" data-i18n="contact.support.title">Apoya mi trabajo</h2>
+    <p data-i18n="contact.support.text">Si algo de lo que publico te sirvió, puedes invitarme un café. No es necesario: leer, probar o compartir mis proyectos ya ayuda.</p>
+    <a class="btn btn-ghost support-btn" href="https://www.paypal.com/paypalme/sofiamenzeldev" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="contact.support.aria" aria-label="Donar por PayPal (se abre en una pestaña nueva)">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7z"/></svg>
+      <span data-i18n="contact.support.cta">Donar por PayPal</span>
+    </a>
+  </div>
+  <p data-i18n="footer">Sofía Menzel — hecho con atención al detalle.</p>
+</footer>
+
+<script defer src="/i18n.js"></script>
+<script defer src="/script.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
