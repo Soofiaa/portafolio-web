@@ -386,7 +386,7 @@
       "mipos": {
         "desc": "Punto de venta de escritorio para locales en Chile: cobra sin depender de internet, con stock, fiados, cierre de turno y reportes.",
         "status": "Entregado a un local real",
-        "alt": "Pantalla de Fiados de Mi POS con un cliente de prueba, su saldo y un abono registrado.",
+        "alt": "Pantalla de Fiados de Mi POS con un cliente demo, su saldo y un abono registrado.",
         "link": "Ver página de Mi POS"
       },
       "backLink": "Volver al portafolio"
@@ -410,8 +410,8 @@
       "pill2": "Datos en tu local",
       "pill3": "Usuarios con PIN",
       "cta": "Escríbeme por Mi POS",
-      "heroAlt": "Pantalla real de Fiados de Mi POS con un cliente de prueba, su saldo, una compra fiada y un abono registrado.",
-      "heroCaption": "Captura real de Mi POS, con datos de prueba.",
+      "heroAlt": "Pantalla real de Fiados de Mi POS con un cliente demo, su saldo, una compra fiada y un abono registrado.",
+      "heroCaption": "Captura real de Mi POS, con datos demo.",
       "features": {
         "eyebrow": "Funciones",
         "h2": "Lo necesario para vender y controlar el día",
@@ -427,10 +427,10 @@
         "eyebrow": "Capturas reales",
         "h2": "Así se ve trabajando",
         "region": "Capturas de pantalla de Mi POS",
-        "note": "Capturas reales de la aplicación, con datos de prueba para no exponer información de ningún local.",
-        "fiadosAlt": "Pantalla de Fiados de Mi POS con saldo, compra fiada y abono de un cliente de prueba.",
+        "note": "Capturas reales de la aplicación, con datos demo para no exponer información de ningún local.",
+        "fiadosAlt": "Pantalla de Fiados de Mi POS con saldo, compra fiada y abono de un cliente demo.",
         "fiadosCaption": "Fiados: saldo, compras y abonos por cliente.",
-        "mixedAlt": "Diálogo real de cobro de Mi POS con pago mixto: $500 en efectivo y $500 con tarjeta para un total de $1.000.",
+        "mixedAlt": "Diálogo real de cobro de Mi POS con pago mixto: $5.000 en efectivo y $7.450 con tarjeta para un total de $12.450.",
         "mixedCaption": "Pago mixto: escribes el efectivo y la tarjeta se calcula sola.",
         "closingAlt": "Resumen real de cierre de turno de Mi POS con efectivo esperado, efectivo contado y diferencia en cero.",
         "closingCaption": "Cierre de turno: esperado, contado y diferencia."
@@ -464,7 +464,7 @@
         "h2": "Lo que está probado y lo que no prometo todavía",
         "t1": "<strong>Multi-caja:</strong> está implementado y cubierto por pruebas automatizadas, pero su prueba completa en vivo con dos máquinas sigue pendiente; no lo vendo como verificado en terreno hasta hacerla.",
         "t2": "<strong>Boleta electrónica:</strong> es un módulo opcional. Su activación en producción depende de contratar un proveedor y completar el enrolamiento del local; no viene incluida en los precios de esta página.",
-        "t3": "<strong>Capturas:</strong> son pantallas reales de Mi POS, tomadas con datos de prueba. Ninguna muestra información del local cliente."
+        "t3": "<strong>Capturas:</strong> son pantallas reales de Mi POS, tomadas con datos demo. Ninguna muestra información del local cliente."
       },
       "final": {
         "h2": "¿Quieres ver si calza con tu local?",
@@ -934,7 +934,7 @@
       "mipos": {
         "desc": "Desktop point of sale for shops in Chile: check out without depending on the internet, with stock, store credit, shift closing and reports.",
         "status": "Delivered to a real shop",
-        "alt": "Mi POS store-credit screen with a test customer, balance and recorded payment.",
+        "alt": "Mi POS store-credit screen with a demo customer, balance and recorded payment.",
         "link": "View the Mi POS page"
       },
       "backLink": "Back to the portfolio"
@@ -958,8 +958,8 @@
       "pill2": "Your data stays in the shop",
       "pill3": "PIN user accounts",
       "cta": "Write to me about Mi POS",
-      "heroAlt": "Real Mi POS store-credit screen with a test customer, balance, credit purchase and recorded payment.",
-      "heroCaption": "Real screenshot of Mi POS, using test data.",
+      "heroAlt": "Real Mi POS store-credit screen with a demo customer, balance, credit purchase and recorded payment.",
+      "heroCaption": "Real screenshot of Mi POS, using demo data.",
       "features": {
         "eyebrow": "Features",
         "h2": "What you need to sell and control the day",
@@ -975,10 +975,10 @@
         "eyebrow": "Real screenshots",
         "h2": "What it looks like at work",
         "region": "Mi POS screenshots",
-        "note": "Real screenshots of the application, using test data so no shop's information is exposed.",
-        "fiadosAlt": "Mi POS store-credit screen with a test customer's balance, credit purchase and payment.",
+        "note": "Real screenshots of the application, using demo data so no shop's information is exposed.",
+        "fiadosAlt": "Mi POS store-credit screen with a demo customer's balance, credit purchase and payment.",
         "fiadosCaption": "Store credit: balance, purchases and payments per customer.",
-        "mixedAlt": "Real Mi POS checkout dialog with a split payment: $500 in cash and $500 by card for a $1,000 total.",
+        "mixedAlt": "Real Mi POS checkout dialog with a split payment: $5,000 in cash and $7,450 by card for a $12,450 total.",
         "mixedCaption": "Split payment: enter the cash and the card amount is calculated for you.",
         "closingAlt": "Real Mi POS shift-closing summary with expected cash, counted cash and a zero difference.",
         "closingCaption": "Shift closing: expected, counted and difference."
@@ -1012,7 +1012,7 @@
         "h2": "What is proven, and what I am not promising yet",
         "t1": "<strong>Multiple registers:</strong> implemented and covered by automated tests, but the complete live test with two machines is still pending; I will not sell it as field-verified until that test is done.",
         "t2": "<strong>Electronic receipts:</strong> an optional module. Production activation depends on contracting a provider and completing the shop's enrollment; it is not included in the prices on this page.",
-        "t3": "<strong>Screenshots:</strong> real Mi POS screens captured with test data. None shows the client shop's information."
+        "t3": "<strong>Screenshots:</strong> real Mi POS screens captured with demo data. None shows the client shop's information."
       },
       "final": {
         "h2": "Want to see whether it fits your shop?",
