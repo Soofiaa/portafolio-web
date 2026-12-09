@@ -118,7 +118,8 @@
         "problem": "<strong>Problema:</strong> negocios pequeños necesitan un punto de venta simple, sin la complejidad de un sistema comercial.",
         "solution": "<strong>Solución:</strong> punto de venta de escritorio genérico para cualquier negocio (almacenes, supermercados, botillerías, cafeterías y más). Nació para una cervecería artesanal en Python + PySide6 + SQLite, y hoy está migrado a Flet con 416 tests, reportes, 6 temas, empaquetado para Windows probado en vivo y multi-caja (API Flask en la Caja 1 + modo cliente, probada en vivo con venta desde el cliente).",
         "process": "<strong>Proceso:</strong> cobertura de tests dirigida por riesgo de negocio, con criterio explícito de qué NO testear y por qué · Entregado a cliente real, con soporte",
-        "status": "Entregado a cliente"
+        "status": "Entregado a cliente",
+        "page": "Ver página de Mi POS"
       },
       "budgetdesk": {
         "headline": "Auditoría y remediación",
@@ -365,7 +366,7 @@
     "appsPage": {
       "meta": {
         "title": "Apps · Sofía Menzel",
-        "description": "Las apps de Sofía Menzel: Aura, seguimiento de ciclo para Android sin cuenta ni servidor, y PetPal, el historial de salud de tus mascotas. Qué hace cada una, cómo se ve y cómo está construida."
+        "description": "Las apps de Sofía Menzel: Mi POS, punto de venta de escritorio para locales en Chile; Aura, seguimiento de ciclo para Android sin cuenta ni servidor; y PetPal, el historial de salud de tus mascotas."
       },
       "navLabel": "Apps",
       "h1": "Apps",
@@ -382,7 +383,95 @@
         "alt": "Pantalla Mis Mascotas de PetPal con dos mascotas y sus avisos de eventos próximos.",
         "link": "Ver página de la aplicación"
       },
+      "mipos": {
+        "desc": "Punto de venta de escritorio para locales en Chile: cobra sin depender de internet, con stock, fiados, cierre de turno y reportes.",
+        "status": "Entregado a un local real",
+        "alt": "Pantalla de Fiados de Mi POS con un cliente de prueba, su saldo y un abono registrado.",
+        "link": "Ver página de Mi POS"
+      },
       "backLink": "Volver al portafolio"
+    },
+    "miposPage": {
+      "meta": {
+        "title": "Mi POS — Cobro rápido sin depender de internet · Sofía Menzel",
+        "description": "Mi POS es un punto de venta de escritorio para locales en Chile: tickets, productos, stock, fiados, cierre de turno y reportes, trabajando localmente sin depender de internet. Precios mensuales y de licencia perpetua."
+      },
+      "nav": {
+        "features": "Funciones",
+        "shots": "Capturas",
+        "pricing": "Precios",
+        "case": "Caso real",
+        "portfolio": "Portafolio"
+      },
+      "status": "Entregado a un local real · Windows",
+      "tagline": "Cobra rápido, aunque se caiga internet",
+      "lead": "Punto de venta de escritorio para almacenes, minimarkets, botillerías y cafeterías. Trabaja en el equipo del local, con tickets, productos, stock, fiados, cierre de turno y reportes, sin que una caída de internet detenga la caja.",
+      "pill1": "Sin depender de internet",
+      "pill2": "Datos en tu local",
+      "pill3": "Usuarios con PIN",
+      "cta": "Escríbeme por Mi POS",
+      "heroAlt": "Pantalla real de Fiados de Mi POS con un cliente de prueba, su saldo, una compra fiada y un abono registrado.",
+      "heroCaption": "Captura real de Mi POS, con datos de prueba.",
+      "features": {
+        "eyebrow": "Funciones",
+        "h2": "Lo necesario para vender y controlar el día",
+        "intro": "Sin convertir el local en una oficina: cobrar, saber qué queda, quién debe y cuánto entró.",
+        "f1": "<strong>Cobro y tickets:</strong> busca productos por nombre o código de barras, agrega productos comunes cuando algo no está en el catálogo y mantén tickets abiertos.",
+        "f2": "<strong>Pagos y fiados:</strong> efectivo, tarjeta, transferencia o pago mixto; registra fiados por cliente y sus abonos parciales o totales.",
+        "f3": "<strong>Productos y stock:</strong> categorías, stock mínimo, lista de compras e inventario consultable desde el teléfono en la red local.",
+        "f4": "<strong>Usuarios y turnos:</strong> acceso con PIN y roles de administrador o cajero, con cierre de turno que compara el efectivo esperado con el contado.",
+        "f5": "<strong>Reportes claros:</strong> ventas por período, ganancia y margen, productos más vendidos y anulación de ventas con devolución de stock.",
+        "f6": "<strong>Datos locales:</strong> la información vive en el equipo del local, con respaldo automático diario y licencia verificable sin conexión."
+      },
+      "shots": {
+        "eyebrow": "Capturas reales",
+        "h2": "Así se ve trabajando",
+        "region": "Capturas de pantalla de Mi POS",
+        "note": "Capturas reales de la aplicación, con datos de prueba para no exponer información de ningún local.",
+        "fiadosAlt": "Pantalla de Fiados de Mi POS con saldo, compra fiada y abono de un cliente de prueba.",
+        "fiadosCaption": "Fiados: saldo, compras y abonos por cliente.",
+        "mixedAlt": "Diálogo real de cobro de Mi POS con pago mixto: $500 en efectivo y $500 con tarjeta para un total de $1.000.",
+        "mixedCaption": "Pago mixto: escribes el efectivo y la tarjeta se calcula sola.",
+        "closingAlt": "Resumen real de cierre de turno de Mi POS con efectivo esperado, efectivo contado y diferencia en cero.",
+        "closingCaption": "Cierre de turno: esperado, contado y diferencia."
+      },
+      "pricing": {
+        "eyebrow": "Precios",
+        "h2": "Precios a la vista",
+        "intro": "Dos formas de contratarlo: mensual o licencia perpetua. Todos los valores son en pesos chilenos, más IVA.",
+        "monthlyTitle": "Mensual",
+        "monthly1Label": "1 caja",
+        "monthly1Price": "$24.990 + IVA / mes",
+        "monthly23Label": "2 a 3 cajas",
+        "monthly23Price": "$34.990 + IVA / mes",
+        "setupLabel": "Puesta en marcha",
+        "setupPrice": "$69.990 + IVA",
+        "perpetualTitle": "Licencia perpetua",
+        "perpetual1Label": "1 caja",
+        "perpetual1Price": "$349.990 + IVA",
+        "perpetual23Label": "2 a 3 cajas",
+        "perpetual23Price": "$489.990 + IVA",
+        "note": "La boleta electrónica es un módulo opcional y no está incluida en estos precios. El alcance del soporte y las condiciones de contratación se confirman por escrito antes de instalar."
+      },
+      "case": {
+        "eyebrow": "Caso real",
+        "h2": "Nació en un local, no en una maqueta",
+        "text1": "Mi POS nació para un negocio real de la Región Metropolitana que combina cervecería y supermercado. Fue entregado a ese cliente y sigue recibiendo soporte y mejoras a partir de necesidades concretas de operación.",
+        "text2": "No publico su nombre ni un testimonio inventado. Si quieres conversar sobre si Mi POS calza con tu local, cuéntame cómo vendes hoy y lo revisamos con esa información."
+      },
+      "transparency": {
+        "eyebrow": "Transparencia",
+        "h2": "Lo que está probado y lo que no prometo todavía",
+        "t1": "<strong>Multi-caja:</strong> está implementado y cubierto por pruebas automatizadas, pero su prueba completa en vivo con dos máquinas sigue pendiente; no lo vendo como verificado en terreno hasta hacerla.",
+        "t2": "<strong>Boleta electrónica:</strong> es un módulo opcional. Su activación en producción depende de contratar un proveedor y completar el enrolamiento del local; no viene incluida en los precios de esta página.",
+        "t3": "<strong>Capturas:</strong> son pantallas reales de Mi POS, tomadas con datos de prueba. Ninguna muestra información del local cliente."
+      },
+      "final": {
+        "h2": "¿Quieres ver si calza con tu local?",
+        "text": "Escríbeme contándome qué vendes, cuántas cajas usas y cómo cobras hoy. Te respondo con una evaluación honesta de calce, sin compromiso.",
+        "cta": "Escríbeme por Mi POS"
+      },
+      "backLink": "Volver a los proyectos"
     },
     "petpalPage": {
       "meta": {
@@ -577,7 +666,8 @@
         "problem": "<strong>Problem:</strong> small businesses need a simple point-of-sale system, without the overhead of a full commercial platform.",
         "solution": "<strong>Solution:</strong> a generic desktop point of sale for any business (grocery shops, supermarkets, bottle shops, cafés and more). It started for a craft brewery in Python + PySide6 + SQLite, and is now migrated to Flet with 416 tests, reports, 6 themes, Windows packaging tested live and multi-register support (Flask API on Register 1 + client mode, tested live with a sale from the client).",
         "process": "<strong>Process:</strong> risk-driven test coverage, with explicit reasoning for what was deliberately left untested · Delivered to a real client, with ongoing support",
-        "status": "Delivered to client"
+        "status": "Delivered to client",
+        "page": "View the Mi POS page"
       },
       "budgetdesk": {
         "headline": "Audit and remediation",
@@ -824,7 +914,7 @@
     "appsPage": {
       "meta": {
         "title": "Apps · Sofía Menzel",
-        "description": "Sofía Menzel's apps: Aura, cycle tracking for Android with no account and no server, and PetPal, your pets' health record. What each one does, what it looks like and how it's built."
+        "description": "Sofía Menzel's apps: Mi POS, a desktop point of sale for shops in Chile; Aura, cycle tracking for Android with no account and no server; and PetPal, your pets' health record."
       },
       "navLabel": "Apps",
       "h1": "Apps",
@@ -841,7 +931,95 @@
         "alt": "PetPal's My Pets screen with two pets and their alerts for upcoming events.",
         "link": "View the app page"
       },
+      "mipos": {
+        "desc": "Desktop point of sale for shops in Chile: check out without depending on the internet, with stock, store credit, shift closing and reports.",
+        "status": "Delivered to a real shop",
+        "alt": "Mi POS store-credit screen with a test customer, balance and recorded payment.",
+        "link": "View the Mi POS page"
+      },
       "backLink": "Back to the portfolio"
+    },
+    "miposPage": {
+      "meta": {
+        "title": "Mi POS — Fast checkout without depending on the internet · Sofía Menzel",
+        "description": "Mi POS is a desktop point of sale for shops in Chile: tickets, products, stock, store credit, shift closing and reports, running locally without depending on the internet. Monthly and perpetual-license pricing."
+      },
+      "nav": {
+        "features": "Features",
+        "shots": "Screenshots",
+        "pricing": "Pricing",
+        "case": "Real case",
+        "portfolio": "Portfolio"
+      },
+      "status": "Delivered to a real shop · Windows",
+      "tagline": "Check out fast, even if the internet goes down",
+      "lead": "A desktop point of sale for grocery shops, minimarkets, bottle shops and cafés. It runs on the shop's computer, with tickets, products, stock, store credit, shift closing and reports, so an internet outage does not stop the register.",
+      "pill1": "No internet dependence",
+      "pill2": "Your data stays in the shop",
+      "pill3": "PIN user accounts",
+      "cta": "Write to me about Mi POS",
+      "heroAlt": "Real Mi POS store-credit screen with a test customer, balance, credit purchase and recorded payment.",
+      "heroCaption": "Real screenshot of Mi POS, using test data.",
+      "features": {
+        "eyebrow": "Features",
+        "h2": "What you need to sell and control the day",
+        "intro": "Without turning the shop into an office: check out, know what is left, who owes money and how much came in.",
+        "f1": "<strong>Checkout and tickets:</strong> search products by name or barcode, add one-off items when something is not in the catalog, and keep tickets open.",
+        "f2": "<strong>Payments and store credit:</strong> cash, card, transfer or split payment; track each customer's credit balance and partial or full payments.",
+        "f3": "<strong>Products and stock:</strong> categories, minimum stock, a shopping list and inventory you can check from a phone on the local network.",
+        "f4": "<strong>Users and shifts:</strong> PIN access with administrator or cashier roles, plus shift closing that compares expected cash with counted cash.",
+        "f5": "<strong>Clear reports:</strong> sales by period, profit and margin, top-selling products, and sale cancellation that returns stock.",
+        "f6": "<strong>Local data:</strong> information lives on the shop's computer, with automatic daily backup and a license that can be verified offline."
+      },
+      "shots": {
+        "eyebrow": "Real screenshots",
+        "h2": "What it looks like at work",
+        "region": "Mi POS screenshots",
+        "note": "Real screenshots of the application, using test data so no shop's information is exposed.",
+        "fiadosAlt": "Mi POS store-credit screen with a test customer's balance, credit purchase and payment.",
+        "fiadosCaption": "Store credit: balance, purchases and payments per customer.",
+        "mixedAlt": "Real Mi POS checkout dialog with a split payment: $500 in cash and $500 by card for a $1,000 total.",
+        "mixedCaption": "Split payment: enter the cash and the card amount is calculated for you.",
+        "closingAlt": "Real Mi POS shift-closing summary with expected cash, counted cash and a zero difference.",
+        "closingCaption": "Shift closing: expected, counted and difference."
+      },
+      "pricing": {
+        "eyebrow": "Pricing",
+        "h2": "Pricing up front",
+        "intro": "Two ways to get it: monthly or a perpetual license. All prices are in Chilean pesos, plus VAT.",
+        "monthlyTitle": "Monthly",
+        "monthly1Label": "1 register",
+        "monthly1Price": "CLP $24,990 + VAT / month",
+        "monthly23Label": "2 to 3 registers",
+        "monthly23Price": "CLP $34,990 + VAT / month",
+        "setupLabel": "Setup",
+        "setupPrice": "CLP $69,990 + VAT",
+        "perpetualTitle": "Perpetual license",
+        "perpetual1Label": "1 register",
+        "perpetual1Price": "CLP $349,990 + VAT",
+        "perpetual23Label": "2 to 3 registers",
+        "perpetual23Price": "CLP $489,990 + VAT",
+        "note": "Electronic receipts are an optional module and are not included in these prices. Support scope and contract terms are confirmed in writing before installation."
+      },
+      "case": {
+        "eyebrow": "Real case",
+        "h2": "It started in a shop, not in a mockup",
+        "text1": "Mi POS started for a real business in Chile's Metropolitan Region that combines a brewery and a supermarket. It was delivered to that client and continues to receive support and improvements based on concrete operating needs.",
+        "text2": "I am not publishing its name or an invented testimonial. If you want to discuss whether Mi POS fits your shop, tell me how you sell today and we will assess it from there."
+      },
+      "transparency": {
+        "eyebrow": "Transparency",
+        "h2": "What is proven, and what I am not promising yet",
+        "t1": "<strong>Multiple registers:</strong> implemented and covered by automated tests, but the complete live test with two machines is still pending; I will not sell it as field-verified until that test is done.",
+        "t2": "<strong>Electronic receipts:</strong> an optional module. Production activation depends on contracting a provider and completing the shop's enrollment; it is not included in the prices on this page.",
+        "t3": "<strong>Screenshots:</strong> real Mi POS screens captured with test data. None shows the client shop's information."
+      },
+      "final": {
+        "h2": "Want to see whether it fits your shop?",
+        "text": "Write to me with what you sell, how many registers you use and how you check out today. I will reply with an honest fit assessment, with no obligation.",
+        "cta": "Write to me about Mi POS"
+      },
+      "backLink": "Back to projects"
     },
     "petpalPage": {
       "meta": {
