@@ -161,11 +161,25 @@ test('las fuentes se sirven desde el propio sitio, sin pedir nada a Google Fonts
 test('el carrusel de proyectos destacados avanza con las flechas', async ({ page }) => {
   const carousel = page.locator('#project-carousel');
   await carousel.scrollIntoViewIfNeeded();
-  await expect(carousel.locator('.carousel-slide')).toHaveCount(3);
-  await expect(carousel.locator('.carousel-slide').first()).toContainText('Mi POS');
+  await expect(carousel.locator('.carousel-slide:not(.carousel-clone)')).toHaveCount(3);
+  await expect(carousel.locator('.carousel-slide:not(.carousel-clone)').first()).toContainText('Mi POS');
 
   await carousel.locator('[data-carousel-next]').click();
-  await expect(carousel.locator('.carousel-slide').nth(1)).toHaveClass(/is-active/);
-  await expect(carousel.locator('.carousel-slide').nth(1)).toContainText('Aura');
-  await expect(carousel.locator('.carousel-slide').first()).not.toHaveClass(/is-active/);
+  await expect(carousel.locator('.carousel-slide:not(.carousel-clone)').nth(1)).toHaveClass(/is-active/);
+  await expect(carousel.locator('.carousel-slide:not(.carousel-clone)').nth(1)).toContainText('Aura');
+  await expect(carousel.locator('.carousel-slide:not(.carousel-clone)').first()).not.toHaveClass(/is-active/);
+});
+
+test('el carrusel es circular: tras PetPal vuelve a Mi POS sin rebobinar', async ({ page }) => {
+  const carousel = page.locator('#project-carousel');
+  await carousel.scrollIntoViewIfNeeded();
+  const real = carousel.locator('.carousel-slide:not(.carousel-clone)');
+  for (let i = 0; i < 3; i++) {
+    await carousel.locator('[data-carousel-next]').click();
+    await page.waitForTimeout(700);
+  }
+  await expect(real.first()).toHaveClass(/is-active/);
+  await carousel.locator('[data-carousel-prev]').click();
+  await page.waitForTimeout(700);
+  await expect(real.nth(2)).toHaveClass(/is-active/);
 });
