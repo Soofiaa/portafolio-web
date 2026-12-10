@@ -182,13 +182,23 @@ if (carousel) {
 
   const goTo = (i) => {
     index = (i + slides.length) % slides.length;
-    track.style.transform = `translateX(-${index * 100}%)`;
-    slides.forEach((slide, j) => {
-      slide.setAttribute('aria-hidden', String(j !== index));
-      slide.querySelectorAll('a').forEach((a) => { a.tabIndex = j === index ? 0 : -1; });
+    const slide = slides[index];
+    const offset = carousel.clientWidth / 2 - (slide.offsetLeft + slide.offsetWidth / 2);
+    track.style.transform = `translateX(${offset}px)`;
+    slides.forEach((item, j) => {
+      item.classList.toggle('is-active', j === index);
+      item.setAttribute('aria-hidden', String(j !== index));
+      item.querySelectorAll('a').forEach((a) => { a.tabIndex = j === index ? 0 : -1; });
     });
     dots.forEach((dot, j) => dot.setAttribute('aria-current', String(j === index)));
   };
+
+  slides.forEach((slide, i) => {
+    slide.addEventListener('click', (event) => {
+      if (i !== index && !event.target.closest('a')) { goTo(i); restart(); }
+    });
+  });
+  window.addEventListener('resize', () => goTo(index));
 
   const stop = () => { if (timer) { clearInterval(timer); timer = null; } };
   const restart = () => {
