@@ -275,3 +275,17 @@ if (copyEmailBtn) {
     setTimeout(() => { span.textContent = original; }, 2000);
   });
 }
+
+// Filtros de proyectos por categoría
+const filterBtns = document.querySelectorAll('.filter-btn');
+if (filterBtns.length) {
+  filterBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach((b) => { b.classList.toggle('is-active', b === btn); b.setAttribute('aria-pressed', String(b === btn)); });
+      const f = btn.dataset.filter;
+      document.querySelectorAll('.project-card').forEach((card) => {
+        card.classList.toggle('is-filtered-out', f !== 'all' && card.dataset.category !== f);
+      });
+    });
+  });
+}
