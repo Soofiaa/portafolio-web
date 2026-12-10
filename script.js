@@ -160,7 +160,7 @@ function initSpotifyFacade() {
 }
 initSpotifyFacade();
 
-// Carrusel de proyectos destacados (Mi POS, Aura, PetPal)
+// Carrusel circular de proyectos destacados (Mi POS, Aura, PetPal)
 const carousel = document.getElementById('project-carousel');
 if (carousel) {
   const track = carousel.querySelector('.carousel-track');
@@ -168,7 +168,55 @@ if (carousel) {
   const dotsBox = carousel.querySelector('.carousel-dots');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   let index = 0;
+  let position = 1;
   let timer = null;
+
+  // Clones en ambos extremos para girar sin rebobinar:
+  // [clon PetPal, Mi POS, Aura, PetPal, clon Mi POS]
+  const makeClone = (slide) => {
+    const clone = slide.cloneNode(true);
+    clone.classList.add('carousel-clone');
+    clone.setAttribute('aria-hidden', 'true');
+    clone.querySelectorAll('a').forEach((a) => { a.tabIndex = -1; });
+    return clone;
+  };
+  track.prepend(makeClone(slides[slides.length - 1]));
+  track.append(makeClone(slides[0]));
+  const all = [...track.querySelectorAll('.carousel-slide')];
+
+  const render = (animate = true) => {
+    const slide = all[position];
+    if (!animate) track.style.transition = 'none';
+    const offset = carousel.clientWidth / 2 - (slide.offsetLeft + slide.offsetWidth / 2);
+    track.style.transform = `translateX(${offset}px)`;
+    if (!animate) {
+      void track.offsetWidth;
+      track.style.transition = '';
+    }
+    all.forEach((item, j) => item.classList.toggle('is-active', j === position));
+    slides.forEach((item, j) => {
+      item.setAttribute('aria-hidden', String(j !== index));
+      item.querySelectorAll('a').forEach((a) => { a.tabIndex = j === index ? 0 : -1; });
+    });
+    dots.forEach((dot, j) => dot.setAttribute('aria-current', String(j === index)));
+  };
+
+  const snapIfClone = () => {
+    if (position === 0) { position = slides.length; render(false); }
+    if (position === slides.length + 1) { position = 1; render(false); }
+  };
+  track.addEventListener('transitionend', (event) => {
+    if (event.propertyName === 'transform') snapIfClone();
+  });
+
+  const goTo = (i) => {
+    snapIfClone();
+    if (i === slides.length) { index = 0; position = slides.length + 1; }
+    else if (i === -1) { index = slides.length - 1; position = 0; }
+    else { index = i; position = i + 1; }
+    render();
+    if (reducedMotion.matches) snapIfClone();
+  };
 
   const dots = slides.map((slide, i) => {
     const dot = document.createElement('button');
@@ -180,25 +228,14 @@ if (carousel) {
     return dot;
   });
 
-  const goTo = (i) => {
-    index = (i + slides.length) % slides.length;
-    const slide = slides[index];
-    const offset = carousel.clientWidth / 2 - (slide.offsetLeft + slide.offsetWidth / 2);
-    track.style.transform = `translateX(${offset}px)`;
-    slides.forEach((item, j) => {
-      item.classList.toggle('is-active', j === index);
-      item.setAttribute('aria-hidden', String(j !== index));
-      item.querySelectorAll('a').forEach((a) => { a.tabIndex = j === index ? 0 : -1; });
-    });
-    dots.forEach((dot, j) => dot.setAttribute('aria-current', String(j === index)));
-  };
-
-  slides.forEach((slide, i) => {
+  all.forEach((slide, p) => {
     slide.addEventListener('click', (event) => {
-      if (i !== index && !event.target.closest('a')) { goTo(i); restart(); }
+      if (p === position || event.target.closest('a')) return;
+      goTo(index + Math.sign(p - position));
+      restart();
     });
   });
-  window.addEventListener('resize', () => goTo(index));
+  window.addEventListener('resize', () => render(false));
 
   const stop = () => { if (timer) { clearInterval(timer); timer = null; } };
   const restart = () => {
@@ -213,6 +250,6 @@ if (carousel) {
   carousel.addEventListener('focusin', stop);
   carousel.addEventListener('focusout', restart);
 
-  goTo(0);
+  render(false);
   restart();
 }
