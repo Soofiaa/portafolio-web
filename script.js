@@ -245,6 +245,14 @@ if (carousel) {
 
   carousel.querySelector('[data-carousel-prev]').addEventListener('click', () => { goTo(index - 1); restart(); });
   carousel.querySelector('[data-carousel-next]').addEventListener('click', () => { goTo(index + 1); restart(); });
+  let dragX = null; let dragged = false;
+  carousel.addEventListener('pointerdown', (e) => { dragX = e.clientX; dragged = false; });
+  carousel.addEventListener('pointerup', (e) => {
+    if (dragX === null) return;
+    const dx = e.clientX - dragX; dragX = null;
+    if (Math.abs(dx) > 40) { dragged = true; goTo(index + (dx < 0 ? 1 : -1)); restart(); }
+  });
+  carousel.addEventListener('click', (e) => { if (dragged) { e.preventDefault(); e.stopPropagation(); dragged = false; } }, true);
   carousel.addEventListener('mouseenter', stop);
   carousel.addEventListener('mouseleave', restart);
   carousel.addEventListener('focusin', stop);
@@ -252,4 +260,18 @@ if (carousel) {
 
   render(false);
   restart();
+}
+
+// Copiar correo al portapapeles
+const copyEmailBtn = document.getElementById('copy-email');
+if (copyEmailBtn) {
+  copyEmailBtn.addEventListener('click', async () => {
+    const lang = document.documentElement.lang === 'en' ? 'en' : 'es';
+    try { await navigator.clipboard.writeText('soofiaa.menzel@gmail.com'); }
+    catch (e) { window.location.href = 'mailto:soofiaa.menzel@gmail.com'; return; }
+    const span = copyEmailBtn.querySelector('span');
+    const original = span.textContent;
+    span.textContent = lang === 'en' ? 'Copied!' : '¡Copiado!';
+    setTimeout(() => { span.textContent = original; }, 2000);
+  });
 }

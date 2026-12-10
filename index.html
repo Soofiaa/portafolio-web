@@ -16,7 +16,8 @@
   } catch (e) {}
 })();
 </script>
-<style>html[data-lang-loading="en"] body{visibility:hidden}</style>
+<style>html[data-lang-loading="en"] body{visibility:hidden}
+</style>
 <title>Sofía Menzel — Desarrollo de software, QA y Análisis funcional</title>
 <meta name="description" content="Portafolio de Sofía Menzel, Ingeniera en Ejecución Informática. Construyo, pruebo y documento software que se usa de verdad: apps móviles, web y de escritorio, automatización y análisis funcional.">
 <link rel="canonical" href="https://portafolio-web-theta-coral.vercel.app/">
@@ -36,928 +37,7 @@
 <link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/shared.css">
-<style>
-/* ===== Hero ===== */
-.section, .hero{
-  scroll-margin-top:90px;
-}
-.hero{
-  display:grid;
-  grid-template-columns:1fr;
-  gap:40px;
-  align-items:center;
-  padding:56px 24px 72px;
-}
-.hero-main{ min-width:0; }
-h1{
-  font-family:var(--font-display);
-  font-weight:800;
-  font-size:clamp(3.6rem, 10.5vw, 7.6rem);
-  line-height:0.86;
-  letter-spacing:-0.055em;
-  margin:0 0 28px;
-  color:var(--ink);
-}
-.h1-line{ display:block; }
-.h1-line:last-child{ color:var(--h1-accent); }
-.role-statement{
-  font-size:1.2rem;
-  line-height:1.5;
-  color:var(--ink-soft);
-  max-width:34ch;
-  margin:0 0 30px;
-}
-.hero-actions{
-  display:flex;
-  gap:12px;
-  flex-wrap:wrap;
-}
-.status-badge{
-  display:flex;
-  align-items:flex-start;
-  gap:12px;
-  margin:28px 0 0;
-  font-size:0.95rem;
-  color:var(--ink-soft);
-  max-width:34em;
-}
-.status-badge .dot{
-  flex-shrink:0;
-  width:9px;
-  height:9px;
-  margin-top:0.5em;
-  border-radius:50%;
-  background:var(--gold-fill);
-  box-shadow:0 0 0 4px var(--gold-halo);
-}
-
-/* Hero: Circuit Bloom + resultado medido */
-.hero-side{
-  position:relative;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  min-width:0;
-}
-.hero-side::before{
-  content:"";
-  position:absolute;
-  inset:4% 6% auto;
-  height:min(100vw, 480px);
-  border-radius:50%;
-  background:radial-gradient(closest-side, var(--art-glow), transparent);
-  filter:blur(10px);
-  pointer-events:none;
-}
-.bloom{
-  position:relative;
-  width:min(100%, 500px);
-  height:auto;
-  display:block;
-  overflow:visible;
-}
-.bloom .petal{ fill:var(--petal); stroke:var(--petal-line); stroke-width:1.5; }
-.bloom .petal.inner{ fill:var(--petal-2); }
-.bloom .trace{ fill:none; stroke:var(--trace); stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
-.bloom .trace.alt{ stroke:var(--gold-line); }
-.bloom .node{ fill:var(--bg); stroke:var(--gold-line); stroke-width:2.5; }
-.bloom .core{ fill:var(--gold-fill); }
-.bloom .core-ring{ fill:none; stroke:var(--gold-line); stroke-width:2; }
-
-.hero-metric{
-  position:relative;
-  margin-top:-64px;
-  align-self:flex-end;
-  width:min(100%, 430px);
-  background:var(--panel-bg);
-  color:var(--panel-ink);
-  border:1px solid var(--metric-border);
-  border-radius:var(--radius-lg);
-  padding:22px 26px;
-  box-shadow:var(--metric-shadow);
-}
-.hero-metric-top{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:12px;
-  margin-bottom:10px;
-}
-.hero-metric-eyebrow{
-  font-size:0.85rem;
-  color:var(--panel-soft);
-  margin:0;
-}
-.hero-metric-value{
-  font-family:var(--font-display);
-  font-weight:800;
-  font-size:clamp(1.8rem, 3.4vw, 2.35rem);
-  letter-spacing:-0.04em;
-  line-height:1;
-  color:var(--panel-ink);
-  margin:0 0 10px;
-  display:flex;
-  flex-wrap:wrap;
-  align-items:baseline;
-  gap:4px 10px;
-}
-.hero-metric-arrow{ color:var(--panel-accent); font-weight:500; font-family:var(--font-body); }
-.hero-metric-to{ color:var(--panel-accent); }
-.hero-metric-caption{
-  font-size:0.95rem;
-  color:var(--panel-soft);
-  margin:0;
-}
-
-.hero-metric .seal{ white-space:nowrap; }
-
-/* Hero: foco profesional */
-.hero-tags{
-  list-style:none;
-  margin:18px 0 0;
-  padding:0;
-  display:flex;
-  flex-wrap:wrap;
-  justify-content:flex-end;
-  gap:8px;
-  align-self:flex-end;
-  width:min(100%, 430px);
-}
-.hero-tags li{
-  font-size:0.9rem;
-  font-weight:600;
-  padding:7px 15px;
-  background:var(--accent-soft);
-  border-radius:999px;
-  color:var(--chip-mono-text);
-}
-
-@media (min-width:880px){
-  .hero{
-    grid-template-columns:1.1fr 0.9fr;
-    gap:24px;
-    padding-top:72px;
-    padding-bottom:96px;
-  }
-}
-
-/* ===== Secciones ===== */
-.section{
-  padding:112px 24px 24px;
-}
-.eyebrow{
-  font-size:0.95rem;
-  font-weight:600;
-  color:var(--ink-soft);
-  margin:0 0 12px;
-}
-.section h2{
-  font-family:var(--font-display);
-  font-weight:800;
-  font-size:clamp(2rem, 3.6vw + 0.5rem, 3.6rem);
-  line-height:1.03;
-  letter-spacing:-0.035em;
-  margin:0 0 36px;
-  max-width:20ch;
-  color:var(--ink);
-}
-.lead{
-  max-width:62ch;
-  font-size:1.14rem;
-  color:var(--ink);
-  margin:0 0 18px;
-}
-
-/* ===== Personal ===== */
-.personal-heading{
-  display:flex;
-  align-items:flex-start;
-  justify-content:space-between;
-  gap:24px;
-  flex-wrap:wrap;
-}
-/* La flor con circuito ocupa el espacio libre a la derecha de las tarjetas; en pantallas estrechas no hay espacio y se oculta */
-.personal-motif{
-  display:none;
-  color:var(--ink-soft);
-  stroke-width:0.5;
-}
-@media (min-width:1000px){
-  #personal{
-    display:grid;
-    grid-template-columns:minmax(0, 780px) minmax(0, 1fr);
-    column-gap:48px;
-  }
-  #personal .personal-heading{ grid-column:1 / -1; }
-  .personal-motif{
-    display:block;
-    grid-column:2;
-    grid-row:2;
-    align-self:center;
-    justify-self:center;
-    width:min(100%, 220px);
-    height:auto;
-    opacity:0.9;
-  }
-}
-
-/* ===== Educación ===== */
-.edu-timeline{
-  list-style:none;
-  margin:8px 0 0;
-  padding:0;
-  display:grid;
-  grid-template-columns:repeat(4, 1fr);
-  gap:16px;
-  position:relative;
-}
-.edu-timeline::before{
-  content:"";
-  position:absolute;
-  top:7px;
-  left:0;
-  right:0;
-  height:3px;
-  border-radius:3px;
-  background:var(--border);
-  z-index:0;
-}
-.edu-node-wrap{
-  display:flex;
-  flex-direction:column;
-  gap:12px;
-  min-width:0;
-  position:relative;
-  z-index:1;
-}
-.edu-dot{
-  width:17px;
-  height:17px;
-  border-radius:50%;
-  background:var(--bg);
-  border:4px solid var(--accent);
-  box-sizing:border-box;
-}
-.edu-dot--filled{ background:var(--accent); }
-.edu-date{
-  font-size:0.88rem;
-  font-weight:700;
-  color:var(--accent-muted);
-}
-.edu-card{
-  background:var(--card-bg);
-  border:1px solid var(--border);
-  border-radius:var(--radius);
-  padding:18px;
-  display:flex;
-  flex-direction:column;
-  gap:6px;
-}
-.edu-card--current{ border:2px solid var(--accent); padding:17px; }
-.edu-card h3{
-  font-family:var(--font-display);
-  font-weight:700;
-  font-size:1.05rem;
-  line-height:1.2;
-  margin:0;
-  color:var(--ink);
-}
-.edu-card p{
-  font-size:0.9rem;
-  color:var(--ink-soft);
-  margin:0;
-  line-height:1.5;
-}
-@media (max-width:820px){
-  .edu-timeline{ grid-template-columns:repeat(2, 1fr); gap:18px 16px; }
-}
-@media (max-width:520px){
-  .edu-timeline{ grid-template-columns:1fr; gap:16px; }
-  .edu-timeline::before{ display:none; }
-}
-
-/* ===== Personal / Stack ===== */
-.stack-group--wide{ grid-column:1 / -1; }
-.stack-grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit, minmax(240px, 1fr));
-  gap:24px;
-  margin-bottom:24px;
-}
-/* Cada tarjeta es un módulo: fondo de tarjeta, borde suave y la imagen de borde a borde.
-   El texto va con el mismo margen lateral y el reproductor de Spotify queda pegado al fondo,
-   así las tres tarjetas mantienen la misma altura y el mismo ritmo vertical. */
-#personal .stack-grid{ max-width:780px; }
-#personal .stack-group{
-  display:flex;
-  flex-direction:column;
-  background:var(--card-bg);
-  border:1px solid var(--card-border);
-  border-radius:var(--radius);
-  overflow:hidden;
-  padding-bottom:28px;
-}
-#personal .stack-group > .personal-image{
-  margin:0;
-  border-radius:0;
-  aspect-ratio:16/9;
-}
-#personal .stack-group > :not(.personal-image){
-  margin-left:24px;
-  margin-right:24px;
-}
-#personal .stack-group > .stack-group-icon{
-  margin-top:22px;
-  margin-bottom:12px;
-}
-#personal .stack-group > .spotify-facade,
-#personal .stack-group > .spotify-embed{
-  width:calc(100% - 48px);
-  margin:auto 24px 0;
-}
-#personal .stack-group > p{ margin-bottom:20px; }
-#personal .stack-group .spotify-facade{ background:var(--bg); }
-.personal-image{
-  width:100%;
-  aspect-ratio:4/3;
-  border-radius:var(--radius);
-  background:var(--bg-alt);
-  overflow:hidden;
-  margin-bottom:14px;
-}
-.personal-image img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  display:block;
-}
-/* La foto de música es cuadrada: se recorta a 4/3 como las otras dos, cuidando el encuadre del rostro */
-.personal-image--square img{ object-position:50% 38%; }
-.spotify-facade{
-  display:flex;
-  align-items:center;
-  gap:12px;
-  width:100%;
-  margin-top:14px;
-  padding:10px 14px;
-  background:var(--card-bg);
-  border:1px solid var(--border);
-  border-radius:var(--radius);
-  cursor:pointer;
-  text-align:left;
-  font-family:inherit;
-  color:var(--ink);
-}
-.spotify-facade:hover{ border-color:var(--accent); }
-.spotify-facade-art{
-  width:44px;
-  height:44px;
-  border-radius:8px;
-  flex-shrink:0;
-  object-fit:cover;
-}
-.spotify-facade-text{
-  display:flex;
-  flex-direction:column;
-  flex:1;
-  min-width:0;
-}
-.spotify-facade-title{
-  font-size:0.95rem;
-  font-weight:700;
-  color:var(--ink);
-}
-.spotify-facade-artist{
-  font-size:0.82rem;
-  color:var(--ink-soft);
-}
-.spotify-facade-play{
-  width:28px;
-  height:28px;
-  color:var(--accent);
-  flex-shrink:0;
-}
-.spotify-embed{
-  margin-top:14px;
-  border-radius:var(--radius);
-  overflow:hidden;
-}
-.spotify-embed:focus{
-  outline:3px solid var(--accent);
-  outline-offset:3px;
-}
-.spotify-embed iframe{
-  display:block;
-  border:none;
-}
-.stack-group-icon{
-  display:block;
-  width:24px;
-  height:24px;
-  color:var(--ink-soft);
-  margin-bottom:10px;
-}
-.stack-group h3{
-  font-family:var(--font-display);
-  font-size:1.05rem;
-  font-weight:700;
-  color:var(--ink);
-  margin:0 0 12px;
-}
-.stack-group p{
-  font-size:0.98rem;
-  color:var(--ink-soft);
-  margin:0;
-}
-.stack-group p strong{ color:var(--ink); }
-.chips{
-  list-style:none;
-  margin:0;
-  padding:0;
-  display:flex;
-  flex-wrap:wrap;
-  gap:8px;
-}
-.chips li{
-  font-size:0.92rem;
-  font-weight:500;
-  padding:7px 14px;
-  background:var(--bg-alt);
-  border:1px solid var(--border);
-  border-radius:999px;
-  color:var(--ink);
-}
-.chips-mono li{
-  font-family:var(--font-mono);
-  font-size:0.76rem;
-  font-weight:500;
-  background:var(--accent-soft);
-  border-color:transparent;
-  color:var(--chip-mono-text);
-}
-li.chip-conceptual{
-  display:flex;
-  align-items:center;
-  gap:6px;
-  background:transparent;
-  border-style:dashed;
-  color:var(--ink-soft);
-}
-.chip-tag{
-  font-size:0.72rem;
-  font-weight:600;
-  color:var(--ink-soft);
-}
-.lang-note{
-  font-size:0.98rem;
-  color:var(--ink-soft);
-  display:flex;
-  align-items:center;
-  gap:10px;
-  flex-wrap:wrap;
-}
-/* ===== Menú de navegación en móvil ===== */
-.nav-links{ display:flex; gap:16px; align-items:center; }
-.nav-toggle{ display:none; }
-@media (max-width:900px){
-  .nav-toggle{
-    display:flex; align-items:center; justify-content:center; width:36px; height:36px; padding:0;
-    border:1px solid var(--border); border-radius:12px; background:transparent; color:var(--ink); cursor:pointer;
-  }
-  .nav-toggle svg{ width:20px; height:20px; }
-  .nav-links{
-    display:none; position:absolute; top:100%; left:0; right:0; flex-direction:column; align-items:stretch; gap:0;
-    padding:8px 24px 16px; background:var(--bg); border-bottom:1px solid var(--border); box-shadow:var(--card-shadow);
-  }
-  .nav-links.is-open{ display:flex; }
-  .site-header .nav-links.is-open a{ display:block; padding:12px 0; font-size:1rem; border-bottom:1px solid var(--border); }
-  .site-header .nav-links.is-open a:last-child{ border-bottom:0; }
-  .site-header .nav-links a::after{ display:none; }
-}
-
-/* ===== Proyectos: expedientes ===== */
-.section-lead{
-  color:var(--ink-soft);
-  max-width:56ch;
-  margin:-12px 0 40px;
-}
-.project-carousel{
-  position:relative; margin:0 0 34px; overflow:hidden; padding:8px 0 4px;
-}
-.carousel-track{
-  display:flex; gap:18px; align-items:stretch;
-  transition:transform .55s ease; will-change:transform;
-}
-.carousel-slide{
-  flex:0 0 84%; display:flex; flex-direction:column; min-width:0;
-  background:var(--card-bg); border:1px solid var(--card-border);
-  border-radius:var(--radius-lg); overflow:hidden;
-  opacity:.55; transform:scale(.94);
-  transition:opacity .45s ease, transform .45s ease, box-shadow .45s ease;
-  cursor:pointer;
-}
-@media (min-width:820px){
-  .carousel-slide{ flex-basis:58%; }
-}
-.carousel-slide.is-active{
-  opacity:1; transform:scale(1); cursor:default;
-  box-shadow:var(--card-shadow);
-}
-.carousel-media{
-  height:300px; background:var(--card-feature);
-  display:flex; align-items:center; justify-content:center;
-}
-.carousel-media img{
-  display:block; width:100%; height:100%; object-fit:contain;
-}
-.carousel-body{
-  display:flex; flex-direction:column; align-items:flex-start; gap:10px;
-  padding:22px 26px 26px;
-}
-.carousel-body h3{
-  font-family:var(--font-display); font-weight:800; font-size:1.9rem;
-  line-height:1.05; margin:0;
-}
-.carousel-body p{ margin:0; color:var(--ink-soft); max-width:52ch; }
-.carousel-tag{
-  font-family:var(--font-mono); font-size:0.78rem;
-  color:var(--ink-soft); border:1px solid var(--card-border);
-  border-radius:999px; padding:4px 10px;
-}
-.carousel-link{ font-weight:700; color:var(--accent); }
-.carousel-controls{
-  display:flex; align-items:center; justify-content:center;
-  gap:18px; padding:16px 0 2px;
-}
-.carousel-btn{
-  width:40px; height:40px; border-radius:50%; border:1px solid var(--card-border);
-  background:var(--card-bg); color:var(--ink); font-size:1.1rem; cursor:pointer;
-}
-.carousel-btn:hover{ transform:translateY(-1px); }
-.carousel-dots{ display:flex; gap:8px; }
-.carousel-dot{
-  width:10px; height:10px; border-radius:50%; border:0; padding:0;
-  background:var(--card-border); cursor:pointer;
-}
-.carousel-dot[aria-current="true"]{ background:var(--accent); }
-@media (prefers-reduced-motion: reduce){
-  .carousel-track, .carousel-slide{ transition:none; }
-}
-.project-grid{
-  display:grid;
-  grid-template-columns:1fr;
-  gap:20px;
-}
-@media (min-width:640px){
-  .project-grid{ grid-template-columns:repeat(2, minmax(0, 1fr)); }
-  .pc-3, .pc-2, .pc-7{ grid-column:1 / -1; }
-}
-/* Orden por fuerza de evidencia: Aura (ancho completo), POS y PetPal, Job-tracker (ancho completo), Finanzas y BudgetDesk, Athena */
-@media (min-width:900px){
-  .project-grid{ grid-template-columns:repeat(6, minmax(0, 1fr)); }
-  .pc-3{ grid-column:1 / -1; }
-  .pc-5{ grid-column:1 / 3; }
-  .pc-1{ grid-column:3 / 7; }
-  .pc-2{ grid-column:1 / -1; }
-  .pc-4{ grid-column:1 / 4; }
-  .pc-6{ grid-column:4 / 7; }
-  .pc-7{ grid-column:1 / -1; }
-  .pc-8{ grid-column:1 / 4; }
-}
-.project-card{
-  background:var(--card-bg);
-  color:var(--ink);
-  border:1px solid var(--card-border);
-  border-radius:var(--radius-lg);
-  padding:28px;
-  display:flex;
-  flex-direction:column;
-  gap:14px;
-  transition:transform .3s ease-out, box-shadow .3s ease-out;
-}
-.project-card:hover{ transform:translateY(-3px); box-shadow:var(--card-shadow); }
-.pc-3{ background:var(--card-feature); }
-.project-top{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:10px;
-  flex-wrap:wrap;
-}
-.ev{
-  font-family:var(--font-mono);
-  font-size:0.78rem;
-  letter-spacing:0.02em;
-  color:var(--ink-soft);
-}
-.project-head h3{
-  font-family:var(--font-display);
-  font-weight:700;
-  font-size:1.3rem;
-  letter-spacing:-0.015em;
-  line-height:1.15;
-  margin:0;
-}
-.project-headline{
-  margin:0;
-  font-family:var(--font-display);
-  font-weight:800;
-  font-size:clamp(1.5rem, 1.2vw + 1.1rem, 2rem);
-  line-height:1.02;
-  letter-spacing:-0.035em;
-  color:var(--ink);
-}
-.pc-1 .project-headline, .pc-2 .project-headline, .pc-3 .project-headline{
-  display:flex;
-  flex-direction:column;
-  gap:6px;
-  margin:4px 0 6px;
-}
-.project-headline .num{
-  font-size:clamp(3.2rem, 7vw, 5rem);
-  line-height:0.9;
-  letter-spacing:-0.05em;
-  color:var(--num);
-}
-.pc-3 .project-headline .num{ font-size:clamp(4rem, 9vw, 6.6rem); }
-.project-headline .cap{
-  font-family:var(--font-body);
-  font-size:1.05rem;
-  font-weight:600;
-  letter-spacing:0;
-  line-height:1.35;
-  color:var(--ink);
-}
-.project-meta{
-  font-size:0.88rem;
-  font-weight:600;
-  color:var(--ink-soft);
-  margin:0;
-}
-.project-problem, .project-solution, .project-process, .project-credit{
-  font-size:0.97rem;
-  color:var(--ink-soft);
-  margin:0;
-}
-.project-problem strong, .project-solution strong, .project-process strong, .project-credit strong{
-  color:var(--ink);
-}
-.project-credit a{ color:var(--accent); font-weight:600; }
-.project-evidence-title{
-  margin:8px 0 0;
-  font-size:0.95rem;
-  font-weight:700;
-  color:var(--ink);
-}
-.project-evidence{
-  list-style:none;
-  margin:0;
-  padding:16px 0 0;
-  border-top:1px solid var(--card-border);
-  display:flex;
-  flex-direction:column;
-  gap:12px;
-}
-.project-evidence li{
-  position:relative;
-  padding-left:28px;
-  font-size:0.97rem;
-  line-height:1.5;
-  color:var(--ink-soft);
-}
-.project-evidence li strong{ color:var(--ink); }
-.project-evidence li::before{
-  content:"✓";
-  position:absolute;
-  left:0;
-  top:0;
-  font-weight:700;
-  color:var(--warm);
-}
-.project-card .chips{ margin-top:auto; padding-top:6px; }
-.project-card .chips li{
-  background:var(--chip-bg);
-  border:0;
-  color:var(--chip-ink);
-}
-/* Aura y Job-tracker ocupan todo el ancho: se limita la línea de lectura y la evidencia va en 2 columnas */
-.pc-3 .project-problem, .pc-3 .project-solution, .pc-2 .project-problem, .pc-2 .project-solution, .pc-2 .project-credit{ max-width:62ch; }
-.pc-7 .project-problem, .pc-7 .project-solution, .pc-7 .project-evidence-title{ max-width:62ch; }
-@media (min-width:900px){
-  .pc-3 .project-evidence, .pc-2 .project-evidence{ display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:14px 32px; }
-  .pc-7 .project-evidence{ display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:14px 32px; }
-  .pc-7{ padding:22px 28px; gap:10px; }
-  .pc-7 .project-solution{ font-size:0.95rem; }
-}
-.project-link{
-  align-self:flex-start;
-  display:inline-flex;
-  align-items:center;
-  gap:9px;
-  padding:10px 18px 10px 15px;
-  font-size:0.95rem;
-  font-weight:700;
-  line-height:1.2;
-  color:var(--ink);
-  text-decoration:none;
-  border:2px solid currentColor;
-  border-radius:999px;
-  transition:background .2s ease, color .2s ease, transform .2s ease;
-}
-.project-link:hover{ background:var(--ink); color:var(--bg); transform:translateY(-1px); }
-.gh-icon{ width:20px; height:20px; flex-shrink:0; }
-.projects-more{ margin:28px 0 0; }
-.project-links{
-  padding-top:8px;
-  display:flex;
-  gap:10px;
-  flex-wrap:wrap;
-}
-
-/* ===== Experiencia / certificaciones ===== */
-.timeline-item{
-  padding:22px 0;
-  border-bottom:1px solid var(--border);
-}
-.timeline-item:last-child{ border-bottom:none; }
-.timeline-meta{ margin-bottom:10px; }
-.timeline-item h3{
-  font-family:var(--font-display);
-  font-weight:700;
-  font-size:1.25rem;
-  margin:0 0 12px;
-}
-.outcome-list{
-  margin:0;
-  padding-left:20px;
-  color:var(--ink-soft);
-  max-width:70ch;
-}
-.outcome-list li{ margin-bottom:8px; }
-.outcome-list-note{
-  color:var(--ink-soft);
-  margin:0;
-  font-size:0.95rem;
-}
-
-/* ===== Contacto ===== */
-.contact-links{
-  display:flex;
-  flex-direction:column;
-  gap:14px;
-  margin-top:8px;
-}
-.contact-link{
-  display:flex;
-  align-items:center;
-  gap:12px;
-  color:var(--ink);
-  text-decoration:none;
-  font-size:1.02rem;
-  padding-bottom:12px;
-  border-bottom:1px solid var(--border);
-  max-width:440px;
-}
-.contact-link:hover{ color:var(--accent); }
-.contact-icon{
-  width:20px;
-  height:20px;
-  flex-shrink:0;
-}
-.contact-link .mono-tag{ min-width:5.2em; text-align:center; }
-
-.contact-form{
-  margin-top:40px;
-  max-width:520px;
-  overflow:hidden;
-  padding:0 28px 28px;
-  background:var(--card-bg);
-  border:1px solid var(--border);
-  border-radius:var(--radius-lg);
-}
-.form-titlebar{
-  display:flex;
-  align-items:center;
-  gap:8px;
-  padding:14px 28px;
-  margin:0 -28px 24px;
-  background:var(--bg-alt);
-  border-bottom:1px solid var(--border);
-}
-.form-dot{
-  width:10px;
-  height:10px;
-  border-radius:50%;
-  display:inline-block;
-}
-.form-dot-a{ background:var(--warm-soft); border:1px solid var(--warm); }
-.form-dot-b{ background:var(--accent-soft); border:1px solid var(--accent-muted); }
-.form-dot-c{ background:var(--card-bg); border:1px solid var(--ink-soft); }
-.form-titlebar-label{
-  font-family:var(--font-mono);
-  font-size:11px;
-  color:var(--ink-soft);
-  margin-left:4px;
-}
-.contact-form-lead{
-  color:var(--ink-soft);
-  margin:0 0 22px;
-}
-.form-field{
-  display:flex;
-  flex-direction:column;
-  gap:6px;
-  margin-bottom:18px;
-}
-.form-field label{
-  font-size:0.92rem;
-  font-weight:700;
-  color:var(--ink);
-}
-.form-field input,
-.form-field textarea{
-  font-family:var(--font-body);
-  font-size:1rem;
-  color:var(--ink);
-  background:var(--bg);
-  border:1px solid var(--border);
-  border-radius:12px;
-  padding:12px 14px;
-  resize:vertical;
-}
-.form-field input::placeholder,
-.form-field textarea::placeholder{
-  color:var(--ink-soft);
-  opacity:0.8;
-}
-.form-field input:focus-visible,
-.form-field textarea:focus-visible{
-  outline:2px solid transparent;
-  outline-offset:1px;
-  border-color:var(--accent);
-  box-shadow:0 0 0 3px var(--bg), 0 0 0 5px var(--accent);
-}
-.hp-field{
-  position:absolute;
-  left:-9999px;
-  width:1px;
-  height:1px;
-  opacity:0;
-}
-.contact-form .btn{
-  border:none;
-  cursor:pointer;
-  font-family:var(--font-body);
-}
-.contact-form .btn:disabled{ opacity:0.7; cursor:progress; }
-.form-status{
-  margin:14px 0 0;
-  font-size:0.95rem;
-  font-weight:600;
-  min-height:1.2em;
-}
-.form-status-success{ color:var(--mono-tag-text); }
-.form-status-error{ color:var(--error); }
-
-@media (min-width:960px){
-  .contact-section{
-    display:grid;
-    grid-template-columns:minmax(0, 1fr) minmax(0, 520px);
-    column-gap:64px;
-    align-items:start;
-  }
-  .contact-section > *{ grid-column:1; }
-  .contact-section .contact-form{ grid-column:2; grid-row:1 / span 5; margin-top:0; }
-}
-
-/* ===== Apoyo (donación opcional): estilos base en /assets/shared.css ===== */
-@media (min-width:960px){
-  .contact-section .support{ margin-top:32px; }
-}
-
-/* ===== Footer ===== */
-.site-footer{
-  padding:48px 24px 64px;
-  color:var(--ink-soft);
-  font-size:0.9rem;
-}
-
-/* ===== Movimiento: pocas animaciones, solo si la persona no pidió reducirlo ===== */
-/* El h1 no se anima a propósito: es el candidato a LCP. */
-@media (prefers-reduced-motion: no-preference){
-  .rise{ opacity:0; transform:translateY(16px); animation:rise .8s cubic-bezier(.2,.7,.2,1) forwards; animation-delay:calc(var(--i, 0) * 90ms); }
-  .bloom .trace{ stroke-dasharray:1 1; stroke-dashoffset:1; animation:draw 1.5s cubic-bezier(.5,0,.2,1) forwards; animation-delay:calc(.45s + var(--i, 0) * 110ms); }
-  .bloom .node{ opacity:0; animation:fade .45s ease forwards; animation-delay:calc(1.5s + var(--i, 0) * 110ms); }
-  .bloom .petal{ opacity:0; transform:scale(.55); transform-box:fill-box; transform-origin:50% 100%; animation:grow .9s cubic-bezier(.2,.8,.2,1) forwards; animation-delay:calc(.1s + var(--i, 0) * 70ms); }
-  .bloom .core, .bloom .core-ring{ opacity:0; animation:fade .6s ease .9s forwards; }
-  .hero-metric{ opacity:0; animation:metric .8s cubic-bezier(.2,.7,.2,1) .7s forwards; }
-}
-@keyframes rise{ to{ opacity:1; transform:none; } }
-@keyframes draw{ to{ stroke-dashoffset:0; } }
-@keyframes fade{ to{ opacity:1; } }
-@keyframes grow{ to{ opacity:1; transform:none; } }
-@keyframes metric{ from{ opacity:0; transform:translateY(14px); } to{ opacity:1; transform:none; } }
-</style>
+<link rel="stylesheet" href="assets/home.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -1006,6 +86,7 @@ li.chip-conceptual{
   <!-- HERO -->
   <section id="hero" class="hero wrap">
     <div class="hero-main">
+      <p class="eyebrow hero-eyebrow rise" style="--i:1" data-i18n="hero.eyebrow">// ingeniera en ejecución informática</p>
       <h1><span class="h1-line">Sofía</span> <span class="h1-line">Menzel</span></h1>
       <p class="role-statement rise" style="--i:2" data-i18n="hero.role">Ingeniera en Ejecución Informática. Construyo, pruebo y documento software que se usa de verdad.</p>
       <div class="hero-actions rise" style="--i:3">
@@ -1045,35 +126,33 @@ li.chip-conceptual{
 
   <!-- PROJECTS -->
   <section id="projects" class="section wrap">
-    <p class="eyebrow" data-i18n="projects.eyebrow">Proyectos</p>
+    <p class="eyebrow" data-i18n="projects.eyebrow">// proyectos</p>
     <h2 data-i18n="projects.h2">Lo que he construido</h2>
     <p class="section-lead" data-i18n="projects.lead">Cada proyecto abre con su evidencia: lo que se midió, lo que se probó y lo que no se hizo.</p>
 
     <section class="project-carousel" id="project-carousel" aria-roledescription="carousel" data-i18n-aria-label="projects.carousel.label" aria-label="Proyectos destacados">
       <div class="carousel-track">
         <article class="carousel-slide">
-          <div class="carousel-media"><img src="assets/mi-pos/og.jpg" width="1200" height="630" alt="Pantalla de cobro de Mi POS con pago mixto en un minimarket demo." data-i18n-alt="projects.carousel.miposAlt"></div>
+          <span class="evidence-sticker" data-i18n="projects.carousel.stickerPos">cliente real ✓</span><a class="carousel-media" href="apps/mi-pos/"><img src="assets/mi-pos/og.jpg" width="1200" height="630" alt="Pantalla de cobro de Mi POS con pago mixto en un minimarket demo." data-i18n-alt="projects.carousel.miposAlt"></a>
           <div class="carousel-body">
-            <span class="carousel-tag" data-i18n="projects.pos.status">Entregado a cliente</span>
-            <h3>Mi POS</h3>
+            <h3><a class="carousel-title-link" href="apps/mi-pos/">Mi POS</a></h3>
             <p data-i18n="projects.carousel.miposText">Cobra rápido, aunque se caiga internet: punto de venta de escritorio para locales en Chile, entregado a un cliente real.</p>
             <a class="carousel-link" href="apps/mi-pos/"><span data-i18n="projects.pos.page">Ver página de Mi POS</span> →</a>
           </div>
         </article>
         <article class="carousel-slide">
-          <div class="carousel-media"><img src="assets/aura/feature.jpg" width="1024" height="500" loading="lazy" alt="Imagen promocional de Aura, app de seguimiento de ciclo." data-i18n-alt="projects.carousel.auraAlt"></div>
+          <span class="evidence-sticker sticker--lilac" data-i18n="projects.carousel.stickerAura">sin servidor</span><a class="carousel-media" href="apps/aura/"><img src="assets/aura/feature.jpg" width="1024" height="500" loading="lazy" alt="Imagen promocional de Aura, app de seguimiento de ciclo." data-i18n-alt="projects.carousel.auraAlt"></a>
           <div class="carousel-body">
             <span class="carousel-tag" data-i18n="projects.aura.status">v1.3 · en prueba cerrada</span>
-            <h3>Aura</h3>
+            <h3><a class="carousel-title-link" href="apps/aura/">Aura</a></h3>
             <p data-i18n="projects.carousel.auraText">Seguimiento de ciclo sin cuenta ni servidor: tus datos viven en tu teléfono y la predicción declara su incertidumbre.</p>
             <a class="carousel-link" href="apps/aura/"><span data-i18n="projects.aura.page">Ver ficha</span> →</a>
           </div>
         </article>
         <article class="carousel-slide carousel-slide--petpal">
-          <div class="carousel-media"><img src="assets/petpal/inicio.webp" width="540" height="960" loading="lazy" alt="Pantalla de inicio de PetPal con las mascotas registradas." data-i18n-alt="projects.carousel.petpalAlt"></div>
+          <span class="evidence-sticker sticker--cream" data-i18n="projects.carousel.stickerPet">CI en verde ✓</span><a class="carousel-media" href="apps/petpal/"><img src="assets/petpal/inicio.webp" width="540" height="960" loading="lazy" alt="Pantalla de inicio de PetPal con las mascotas registradas." data-i18n-alt="projects.carousel.petpalAlt"></a>
           <div class="carousel-body">
-            <span class="carousel-tag" data-i18n="projects.petpal.status">CI en cada push</span>
-            <h3>PetPal</h3>
+            <h3><a class="carousel-title-link" href="apps/petpal/">PetPal</a></h3>
             <p data-i18n="projects.carousel.petpalText">La salud de tus mascotas en un solo lugar: vacunas, medicación, desparasitación y ficha clínica en PDF.</p>
             <a class="carousel-link" href="apps/petpal/"><span data-i18n="projects.petpal.page">Ver ficha</span> →</a>
           </div>
@@ -1116,7 +195,7 @@ li.chip-conceptual{
         <p class="project-headline" data-i18n="projects.pos.headline">Cliente real, entregado</p>
         <p class="project-meta" data-i18n="projects.pos.meta">Entregado a cliente real · con soporte</p>
         <p class="project-problem" data-i18n-html="projects.pos.problem"><strong>Problema:</strong> negocios pequeños necesitan un punto de venta simple, sin la complejidad de un sistema comercial.</p>
-        <p class="project-solution" data-i18n-html="projects.pos.solution"><strong>Solución:</strong> punto de venta de escritorio genérico para cualquier negocio (almacenes, supermercados, botillerías, cafeterías y más). Nació para una cervecería artesanal en Python + PySide6 + SQLite, y hoy está migrado a Flet con 416 tests, reportes, 6 temas, empaquetado para Windows probado en vivo y multi-caja (API Flask en la Caja 1 + modo cliente, probada en vivo con venta desde el cliente).</p>
+        <p class="project-solution" data-i18n-html="projects.pos.solution"><strong>Solución:</strong> punto de venta de escritorio genérico para cualquier negocio (almacenes, supermercados, botillerías, cafeterías y más). Nació para una cervecería artesanal en Python + PySide6 + SQLite, y hoy está migrado a Flet con 720 tests, reportes, 6 temas, empaquetado para Windows probado en vivo y multi-caja (API Flask en la Caja 1 + modo cliente, probada en vivo con venta desde el cliente).</p>
         <p class="project-process" data-i18n-html="projects.pos.process"><strong>Proceso:</strong> cobertura de tests dirigida por riesgo de negocio, con criterio explícito de qué NO testear y por qué · Entregado a cliente real, con soporte</p>
         <ul class="chips chips-mono"><li>Python</li><li>Flet</li><li>SQLite</li><li>pytest</li></ul>
         <div class="project-links"><a href="apps/mi-pos/" class="project-link"><span data-i18n="projects.pos.page">Ver página de Mi POS</span></a><a href="https://github.com/Soofiaa/cerveceria_pos" class="project-link" target="_blank" rel="noopener"><svg class="gh-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.955-.266 1.98-.399 3-.405 1.02.006 2.045.14 3.005.405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span data-i18n="projects.viewGithub">Ver en GitHub</span></a></div>
@@ -1185,7 +264,7 @@ li.chip-conceptual{
 
   <!-- EXPERIENCE -->
   <section id="experience" class="section wrap">
-    <p class="eyebrow" data-i18n="experience.eyebrow">Experiencia</p>
+    <p class="eyebrow" data-i18n="experience.eyebrow">// experiencia</p>
     <h2 data-i18n="experience.h2">Trayectoria</h2>
 
     <div class="timeline-item">
@@ -1197,7 +276,7 @@ li.chip-conceptual{
         <li data-i18n="experience.pos.bullets.0">Levanté los requisitos directamente con el cliente y desarrollé el sistema completo: un punto de venta de escritorio (Python, PySide6, SQLite) con tickets abiertos, productos, control de stock y reportes de caja diaria.</li>
         <li data-i18n="experience.pos.bullets.1">Definí reglas de negocio para no perder información: baja lógica de productos con historial, descuento de stock en la misma transacción del cobro y venta con stock negativo con aviso en vez de bloqueo.</li>
         <li data-i18n="experience.pos.bullets.2">Separé la lógica de negocio de la interfaz con cobertura de tests dirigida por riesgo de negocio: en las rutas donde un error cuesta dinero (cobro, reportes, historial), con criterio explícito de qué no se testea y por qué.</li>
-        <li data-i18n="experience.pos.bullets.3">Migré la interfaz a Flet, con 416 tests, reportes, 6 temas y empaquetado para Windows probado en vivo. Sumé multi-caja: API Flask en la Caja 1 y modo cliente, con venta desde el cliente y reconexión probadas en vivo.</li>
+        <li data-i18n="experience.pos.bullets.3">Migré la interfaz a Flet, con 720 tests, reportes, 6 temas y empaquetado para Windows probado en vivo. Sumé multi-caja: API Flask en la Caja 1 y modo cliente, con venta desde el cliente y reconexión probadas en vivo.</li>
         <li data-i18n="experience.pos.bullets.4">Entregué la app lista para instalar (PyInstaller) y doy soporte al cliente.</li>
       </ul>
     </div>
@@ -1219,7 +298,7 @@ li.chip-conceptual{
 
   <!-- STACK -->
   <section id="stack" class="section wrap">
-    <p class="eyebrow" data-i18n="stack.eyebrow">Stack técnico</p>
+    <p class="eyebrow" data-i18n="stack.eyebrow">// stack técnico</p>
     <h2 data-i18n="stack.h2">Lo que uso para construir soluciones</h2>
 
     <div class="stack-grid">
@@ -1286,7 +365,7 @@ li.chip-conceptual{
 
   <!-- EDUCACIÓN -->
   <section id="educacion" class="section wrap">
-    <p class="eyebrow" data-i18n="educacion.eyebrow">Educación</p>
+    <p class="eyebrow" data-i18n="educacion.eyebrow">// educación</p>
     <h2 data-i18n="educacion.h2">Formación y trayectoria</h2>
 
     <ol class="edu-timeline">
@@ -1323,20 +402,13 @@ li.chip-conceptual{
         </div>
       </li>
     </ol>
-  </section>
-
-  <!-- CERTIFICATIONS -->
-  <section id="certifications" class="section wrap">
-    <p class="eyebrow" data-i18n="certifications.eyebrow">Certificaciones</p>
-    <h2 data-i18n="certifications.h2">Aprendizaje continuo</h2>
-
+    <p class="eyebrow" data-i18n="certifications.eyebrow">// certificaciones</p>
     <div class="timeline-item">
       <div class="timeline-meta">
         <span class="mono-tag" data-i18n="certifications.item1Meta">Santander Open Academy · 2025</span>
       </div>
       <h3 data-i18n="certifications.item1Title">Data Science · Power BI · Excel · IA · Gestión de Proyectos (Santander, 2025)</h3>
     </div>
-
     <div class="timeline-item">
       <div class="timeline-meta">
         <span class="mono-tag" data-i18n="certifications.item2Meta">SENCE · 30 horas · 2025</span>
@@ -1345,23 +417,20 @@ li.chip-conceptual{
     </div>
   </section>
 
+
   <!-- ABOUT -->
   <section id="about" class="section wrap">
-    <p class="eyebrow" data-i18n="about.eyebrow">Sobre mí</p>
+    <p class="eyebrow" data-i18n="about.eyebrow">// sobre mí</p>
     <h2 data-i18n="about.h2">Traducir procesos de negocio en sistemas que funcionan</h2>
-    <p class="lead" data-i18n="about.p1">
-      Egresé de Ingeniería en Ejecución Informática (PUCV, 2025). Mi experiencia en Dental Laval me enseñó que lo que más disfruto es entender procesos de negocio, conversar con quienes los ejecutan, revisar datos en la base de datos y construir soluciones técnicas que realmente resuelvan problemas.
-    </p>
-    <p class="lead" data-i18n="about.p2">
-      Soy analítica y detallista: prefiero entender el 'por qué' antes de resolver. Me importa que la documentación y el código queden tan claros como el razonamiento detrás de ellos. Busco mi primer rol formal en informática y estoy abierta a distintas áreas: desarrollo, QA, análisis funcional y más.
-    </p>
+    <p class="lead" data-i18n="about.p1">Ingeniera en Ejecución Informática (PUCV, 2025). En Dental Laval aprendí que lo que más disfruto es entender procesos de negocio y traducirlos en sistemas claros.</p>
+    <p class="lead" data-i18n="about.p2">Soy analítica y detallista: entiendo el porqué antes de resolver, y documento tan claro como razono. Busco mi primer rol formal en informática.</p>
   </section>
 
   <!-- PERSONAL -->
   <section id="personal" class="section wrap">
     <div class="personal-heading">
       <div>
-        <p class="eyebrow" data-i18n="personal.eyebrow">Personal</p>
+        <p class="eyebrow" data-i18n="personal.eyebrow">// personal</p>
         <h2 data-i18n="personal.h2">Más allá del código</h2>
       </div>
     </div>
@@ -1410,7 +479,7 @@ li.chip-conceptual{
 
   <!-- CONTACT -->
   <section id="contact" class="section wrap contact-section">
-    <p class="eyebrow" data-i18n="contact.eyebrow">Contacto</p>
+    <p class="eyebrow" data-i18n="contact.eyebrow">// contacto</p>
     <h2 data-i18n="contact.h2">Conversemos</h2>
     <p class="lead" data-i18n="contact.lead">¿Buscas a alguien que entienda el negocio, documente con claridad y construya soluciones que funcionen? Escríbeme.</p>
 
@@ -1419,6 +488,7 @@ li.chip-conceptual{
         <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg>
         <span class="mono-tag" data-i18n="contact.emailLabel">Email</span> soofiaa.menzel@gmail.com
       </a>
+      <button type="button" class="contact-link copy-email" id="copy-email"><span data-i18n="contact.copyEmail">Copiar correo</span></button>
       <a href="https://www.linkedin.com/in/sofia-menzel-madrid/" class="contact-link" target="_blank" rel="noopener">
         <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
         <span class="mono-tag" data-i18n="contact.linkedinLabel">LinkedIn</span> /in/sofia-menzel-madrid
