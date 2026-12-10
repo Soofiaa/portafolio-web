@@ -195,3 +195,16 @@ test('clic en captura y nombre del carrusel lleva a la página del proyecto', as
   await carousel.locator('.carousel-slide:not(.carousel-clone)').first().locator('.carousel-media').click();
   await expect(page).toHaveURL(/apps\/mi-pos\/$/);
 });
+
+test('los proyectos se filtran por categoría y Athena queda en laboratorio', async ({ page }) => {
+  await page.locator('.project-filters').scrollIntoViewIfNeeded();
+  await page.locator('[data-filter="laboratorio"]').click();
+  const visible = page.locator('.project-card:not(.is-filtered-out)');
+  await expect(visible).toHaveCount(1);
+  await expect(visible.first()).toContainText('Athena Bot');
+  await page.locator('[data-filter="titulo"]').click();
+  await expect(visible).toHaveCount(1);
+  await expect(visible.first()).toContainText('Proyecto de título');
+  await page.locator('[data-filter="all"]').click();
+  await expect(visible).toHaveCount(8);
+});
