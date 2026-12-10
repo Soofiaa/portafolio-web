@@ -133,7 +133,7 @@
       "finance": {
         "title": "Plataforma de finanzas personales",
         "headline": "API REST desacoplada",
-        "status": "Finalizado y aprobado",
+        "status": "Proyecto de título · aprobado",
         "meta": "Proyecto de título · Mar – Jul 2025",
         "problem": "<strong>Problema:</strong> el seguimiento manual de ingresos y gastos personales es propenso a errores y poco visual.",
         "solution": "<strong>Solución:</strong> plataforma web para registrar movimientos y visualizar el estado financiero personal.",
@@ -221,6 +221,13 @@
           "<strong>Datos que no se pierden.</strong> Respaldos con la API de SQLite, huella sha256 e integrity_check; el despliegue se prueba primero sobre una copia de solo lectura y deja la imagen anterior lista para volver atrás.",
           "<strong>Cortesía con los sitios.</strong> Los lectores propios respetan robots.txt y esperan de 3 a 5 segundos entre pedidos, con dos excepciones activas por decisión explícita: LinkedIn y Chumi, que se consultan pese a sus restricciones, con aviso visible."
         ]
+      },
+      "categories": {
+        "all": "Todos",
+        "destacados": "Destacados",
+        "herramientas": "Herramientas y automatización",
+        "titulo": "Proyecto de título",
+        "laboratorio": "Laboratorio"
       }
     },
     "stack": {
@@ -725,7 +732,7 @@
       "finance": {
         "title": "Personal finance platform",
         "headline": "Decoupled REST API",
-        "status": "Completed & approved",
+        "status": "Degree project · approved",
         "meta": "Capstone project · Mar – Jul 2025",
         "problem": "<strong>Problem:</strong> manually tracking personal income and expenses is error-prone and hard to visualize.",
         "solution": "<strong>Solution:</strong> a web platform for logging transactions and visualizing overall financial health.",
@@ -813,6 +820,13 @@
           "<strong>Data that doesn't get lost.</strong> Daily backups using the SQLite backup API with a sha256 fingerprint and integrity_check; each deployment is tried first on a read-only copy and keeps the previous image ready for rollback.",
           "<strong>Courtesy toward the sites.</strong> Our own readers respect robots.txt and wait 3 to 5 seconds between requests, with two explicit exceptions: LinkedIn and Chumi, which are queried despite their restrictions, with a visible notice."
         ]
+      },
+      "categories": {
+        "all": "All",
+        "destacados": "Featured",
+        "herramientas": "Tools & automation",
+        "titulo": "Degree project",
+        "laboratorio": "Lab"
       }
     },
     "stack": {
