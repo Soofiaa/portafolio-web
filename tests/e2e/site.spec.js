@@ -112,7 +112,7 @@ test('la fachada de Spotify se reemplaza por un iframe al hacer clic', async ({ 
 
 test('la portada muestra primero los proyectos y deja lo personal al final', async ({ page }) => {
   const ids = await page.locator('main > section').evaluateAll((els) => els.map((el) => el.id));
-  expect(ids).toEqual(['hero', 'projects', 'experience', 'stack', 'educacion', 'certifications', 'about', 'personal', 'contact']);
+  expect(ids).toEqual(['hero', 'projects', 'experience', 'stack', 'educacion', 'about', 'personal', 'contact']);
   const projects = await page.locator('.project-card h3').allTextContents();
   expect(projects[0]).toBe('Athena Bot');
 });
@@ -182,4 +182,16 @@ test('el carrusel es circular: tras PetPal vuelve a Mi POS sin rebobinar', async
   await carousel.locator('[data-carousel-prev]').click();
   await page.waitForTimeout(700);
   await expect(real.nth(2)).toHaveClass(/is-active/);
+});
+
+test('clic en captura y nombre del carrusel lleva a la página del proyecto', async ({ page }) => {
+  const carousel = page.locator('#project-carousel');
+  await carousel.scrollIntoViewIfNeeded();
+  await expect(carousel.locator('.evidence-sticker')).toHaveCount(5);
+  await carousel.locator('.carousel-slide:not(.carousel-clone)').first().locator('.carousel-title-link').click();
+  await expect(page).toHaveURL(/apps\/mi-pos\/$/);
+  await page.goBack();
+  await carousel.scrollIntoViewIfNeeded();
+  await carousel.locator('.carousel-slide:not(.carousel-clone)').first().locator('.carousel-media').click();
+  await expect(page).toHaveURL(/apps\/mi-pos\/$/);
 });
