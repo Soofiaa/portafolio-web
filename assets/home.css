@@ -938,10 +938,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .project-filters{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 22px}
 .filter-btn{border-radius:999px;padding:9px 16px;font:700 .9rem var(--font-body);border:1px solid var(--card-border);background:var(--card-bg);color:var(--ink);cursor:pointer}
 .filter-btn.is-active{background:var(--accent);border-color:var(--accent);color:#fff}
-.project-card[data-category="destacados"]{order:1}
-.project-card[data-category="herramientas"]{order:2}
-.project-card[data-category="titulo"]{order:3}
-.project-card[data-category="laboratorio"]{order:4;opacity:.88}
 .project-card.is-filtered-out{display:none}
 
 /* Grilla por importancia: sin huecos tras reordenar */
@@ -952,3 +948,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
   .project-grid .project-card:nth-child(7){grid-column:span 2}
   .project-grid .project-card:nth-child(8){grid-column:span 6}
 }
+
+/* Evidencia en una columna dentro de tarjetas de media fila */
+.project-grid .project-card .project-evidence{display:block}
+
+.project-grid{align-items:start}
