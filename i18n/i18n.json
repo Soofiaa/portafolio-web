@@ -35,10 +35,11 @@
         "toSr": "a",
         "to": "~3 min",
         "caption": "Cálculo de comisiones automatizado con Python en Dental Laval."
-      }
+      },
+      "eyebrow": "// ingeniera en ejecución informática"
     },
     "personal": {
-      "eyebrow": "Personal",
+      "eyebrow": "// personal",
       "h2": "Más allá del código",
       "game": {
         "label": "Estrategia en equipo",
@@ -55,24 +56,50 @@
       }
     },
     "about": {
-      "eyebrow": "Sobre mí",
+      "eyebrow": "// sobre mí",
       "h2": "Traducir procesos de negocio en sistemas que funcionan",
-      "p1": "Egresé de Ingeniería en Ejecución Informática (PUCV, 2025). Mi experiencia en Dental Laval me enseñó que lo que más disfruto es entender procesos de negocio, conversar con quienes los ejecutan, revisar datos en la base de datos y construir soluciones técnicas que realmente resuelvan problemas.",
-      "p2": "Soy analítica y detallista: prefiero entender el 'por qué' antes de resolver. Me importa que la documentación y el código queden tan claros como el razonamiento detrás de ellos. Busco mi primer rol formal en informática y estoy abierta a distintas áreas: desarrollo, QA, análisis funcional y más."
+      "p1": "Ingeniera en Ejecución Informática (PUCV, 2025). En Dental Laval aprendí que lo que más disfruto es entender procesos de negocio y traducirlos en sistemas claros.",
+      "p2": "Soy analítica y detallista: entiendo el porqué antes de resolver, y documento tan claro como razono. Busco mi primer rol formal en informática."
     },
     "educacion": {
-      "eyebrow": "Educación",
+      "eyebrow": "// educación",
       "h2": "Formación y trayectoria",
-      "m1": { "date": "2019", "title": "Inicio Ingeniería en Ejecución Informática", "desc": "Pontificia Universidad Católica de Valparaíso (PUCV)." },
-      "m2": { "date": "Ene – Feb 2025", "title": "Práctica profesional — Dental Laval", "desc": "Análisis funcional, documentación UML, SQL sobre ERP Softland y automatización en Python." },
-      "m3": { "date": "Julio 2025", "title": "Titulación", "desc": "Ingeniera en Ejecución Informática, PUCV." },
-      "m4": { "date": "2025 — hoy", "title": "Portafolio propio & búsqueda activa", "desc": "Mi POS entregado a cliente real, más proyectos personales. En búsqueda de mi primer rol formal en informática." }
+      "m1": {
+        "date": "2019",
+        "title": "Inicio Ingeniería en Ejecución Informática",
+        "desc": "Pontificia Universidad Católica de Valparaíso (PUCV)."
+      },
+      "m2": {
+        "date": "Ene – Feb 2025",
+        "title": "Práctica profesional — Dental Laval",
+        "desc": "Análisis funcional, documentación UML, SQL sobre ERP Softland y automatización en Python."
+      },
+      "m3": {
+        "date": "Julio 2025",
+        "title": "Titulación",
+        "desc": "Ingeniera en Ejecución Informática, PUCV."
+      },
+      "m4": {
+        "date": "2025 — hoy",
+        "title": "Portafolio propio & búsqueda activa",
+        "desc": "Mi POS entregado a cliente real, más proyectos personales. En búsqueda de mi primer rol formal en informática."
+      }
     },
     "experience": {
-      "eyebrow": "Experiencia",
+      "eyebrow": "// experiencia",
       "h2": "Trayectoria",
       "roleMeta": "Práctica profesional · Ene – Feb 2025",
-      "pos": {"meta": "Proyecto freelance · Nov 2025 – hoy", "title": "Mi POS", "bullets": ["Levanté los requisitos directamente con el cliente y desarrollé el sistema completo: un punto de venta de escritorio (Python, PySide6, SQLite) con tickets abiertos, productos, control de stock y reportes de caja diaria.", "Definí reglas de negocio para no perder información: baja lógica de productos con historial, descuento de stock en la misma transacción del cobro y venta con stock negativo con aviso en vez de bloqueo.", "Separé la lógica de negocio de la interfaz con cobertura de tests dirigida por riesgo de negocio: en las rutas donde un error cuesta dinero (cobro, reportes, historial), con criterio explícito de qué no se testea y por qué.", "Migré la interfaz a Flet, con 416 tests, reportes, 6 temas y empaquetado para Windows probado en vivo. Sumé multi-caja: API Flask en la Caja 1 y modo cliente, con venta desde el cliente y reconexión probadas en vivo.", "Entregué la app lista para instalar (PyInstaller) y doy soporte al cliente."]},
+      "pos": {
+        "meta": "Proyecto freelance · Nov 2025 – hoy",
+        "title": "Mi POS",
+        "bullets": [
+          "Levanté los requisitos directamente con el cliente y desarrollé el sistema completo: un punto de venta de escritorio (Python, PySide6, SQLite) con tickets abiertos, productos, control de stock y reportes de caja diaria.",
+          "Definí reglas de negocio para no perder información: baja lógica de productos con historial, descuento de stock en la misma transacción del cobro y venta con stock negativo con aviso en vez de bloqueo.",
+          "Separé la lógica de negocio de la interfaz con cobertura de tests dirigida por riesgo de negocio: en las rutas donde un error cuesta dinero (cobro, reportes, historial), con criterio explícito de qué no se testea y por qué.",
+          "Migré la interfaz a Flet, con 720 tests, reportes, 6 temas y empaquetado para Windows probado en vivo. Sumé multi-caja: API Flask en la Caja 1 y modo cliente, con venta desde el cliente y reconexión probadas en vivo.",
+          "Entregué la app lista para instalar (PyInstaller) y doy soporte al cliente."
+        ]
+      },
       "bullets": [
         "Realicé análisis funcional de procesos administrativos internos.",
         "Validé datos mediante consultas SQL sobre el ERP Softland.",
@@ -82,7 +109,7 @@
       ]
     },
     "projects": {
-      "eyebrow": "Proyectos",
+      "eyebrow": "// proyectos",
       "h2": "Lo que he construido",
       "viewGithub": "Ver en GitHub",
       "frontend": "Frontend",
@@ -116,7 +143,7 @@
         "headline": "Cliente real, entregado",
         "meta": "Entregado a cliente real · con soporte",
         "problem": "<strong>Problema:</strong> negocios pequeños necesitan un punto de venta simple, sin la complejidad de un sistema comercial.",
-        "solution": "<strong>Solución:</strong> punto de venta de escritorio genérico para cualquier negocio (almacenes, supermercados, botillerías, cafeterías y más). Nació para una cervecería artesanal en Python + PySide6 + SQLite, y hoy está migrado a Flet con 416 tests, reportes, 6 temas, empaquetado para Windows probado en vivo y multi-caja (API Flask en la Caja 1 + modo cliente, probada en vivo con venta desde el cliente).",
+        "solution": "<strong>Solución:</strong> punto de venta de escritorio genérico para cualquier negocio (almacenes, supermercados, botillerías, cafeterías y más). Nació para una cervecería artesanal en Python + PySide6 + SQLite, y hoy está migrado a Flet con 720 tests, reportes, 6 temas, empaquetado para Windows probado en vivo y multi-caja (API Flask en la Caja 1 + modo cliente, probada en vivo con venta desde el cliente).",
         "process": "<strong>Proceso:</strong> cobertura de tests dirigida por riesgo de negocio, con criterio explícito de qué NO testear y por qué · Entregado a cliente real, con soporte",
         "status": "Entregado a cliente",
         "page": "Ver página de Mi POS"
@@ -174,7 +201,10 @@
         "auraText": "Seguimiento de ciclo sin cuenta ni servidor: tus datos viven en tu teléfono y la predicción declara su incertidumbre.",
         "auraAlt": "Imagen promocional de Aura, app de seguimiento de ciclo.",
         "petpalText": "La salud de tus mascotas en un solo lugar: vacunas, medicación, desparasitación y ficha clínica en PDF.",
-        "petpalAlt": "Pantalla de inicio de PetPal con las mascotas registradas."
+        "petpalAlt": "Pantalla de inicio de PetPal con las mascotas registradas.",
+        "stickerPos": "cliente real ✓",
+        "stickerAura": "sin servidor",
+        "stickerPet": "CI en verde ✓"
       },
       "jobtracker": {
         "status": "850+ tests",
@@ -194,7 +224,7 @@
       }
     },
     "stack": {
-      "eyebrow": "Stack técnico",
+      "eyebrow": "// stack técnico",
       "h2": "Lo que uso para construir soluciones",
       "groups": {
         "languages": "Lenguajes",
@@ -210,7 +240,7 @@
       "langEnglishText": "Inglés en desarrollo continuo, cómodo leyendo documentación técnica y en comunicación escrita."
     },
     "certifications": {
-      "eyebrow": "Certificaciones",
+      "eyebrow": "// certificaciones",
       "h2": "Aprendizaje continuo",
       "item1Meta": "Santander Open Academy · 2025",
       "item1Title": "Data Science · Power BI · Excel · IA · Gestión de Proyectos (Santander, 2025)",
@@ -219,7 +249,7 @@
       "item2Note": "Base técnica que usé para construir este mismo portafolio, no una competencia de desarrollo front-end independiente."
     },
     "contact": {
-      "eyebrow": "Contacto",
+      "eyebrow": "// contacto",
       "h2": "Conversemos",
       "lead": "¿Buscas a alguien que entienda el negocio, documente con claridad y construya soluciones que funcionen? Escríbeme.",
       "emailLabel": "Email",
@@ -243,7 +273,9 @@
         "messageLabel": "mensaje:",
         "messagePlaceholder": "Cuéntame brevemente tu propuesta...",
         "submit": "Enviar mensaje"
-      }
+      },
+      "copyEmail": "Copiar correo",
+      "copiedEmail": "¡Copiado!"
     },
     "footer": "Sofía Menzel — hecho con atención al detalle.",
     "themeToggle": {
@@ -273,11 +305,11 @@
       "pill3": "Respaldo con contraseña",
       "ctaCode": "Ver el código",
       "ctaPrivacy": "Política de privacidad",
-    "privacyHref": "https://soofiaa.github.io/Aura/privacy.html#es",
-    "ctaSite": "Ver su página",
-    "siteHref": "https://soofiaa.github.io/Aura/",
-    "reportHref": "https://soofiaa.github.io/Aura/informe.html",
-    "guideHref": "https://soofiaa.github.io/Aura/guia.html",
+      "privacyHref": "https://soofiaa.github.io/Aura/privacy.html#es",
+      "ctaSite": "Ver su página",
+      "siteHref": "https://soofiaa.github.io/Aura/",
+      "reportHref": "https://soofiaa.github.io/Aura/informe.html",
+      "guideHref": "https://soofiaa.github.io/Aura/guia.html",
       "disclaimer": "Estimación; no es un método anticonceptivo.",
       "heroAlt": "Pantalla de Inicio de Aura con la fase actual, el próximo período estimado y la ovulación estimada.",
       "principles": {
@@ -595,10 +627,11 @@
         "toSr": "to",
         "to": "~3 min",
         "caption": "Commission calculation automated with Python at Dental Laval."
-      }
+      },
+      "eyebrow": "// computer systems engineer"
     },
     "personal": {
-      "eyebrow": "Personal",
+      "eyebrow": "// personal",
       "h2": "Beyond the code",
       "game": {
         "label": "Team strategy",
@@ -615,24 +648,50 @@
       }
     },
     "about": {
-      "eyebrow": "About me",
+      "eyebrow": "// about me",
       "h2": "Turning business processes into systems that work",
-      "p1": "I graduated in Computer Systems Engineering (PUCV, 2025). My internship at Dental Laval confirmed what I enjoy most: understanding business processes, talking with the people who run them, digging into the database, and building solutions that actually solve problems.",
-      "p2": "I'm analytical and detail-oriented: I'd rather understand the 'why' before solving. I care that documentation and code are as clear as the reasoning behind them. I'm looking for my first formal role in IT and I'm open to different areas: development, QA, functional analysis and more."
+      "p1": "Computer Systems Engineer (PUCV, 2025). At Dental Laval I learned that what I enjoy most is understanding business processes and turning them into clear systems.",
+      "p2": "I am analytical and detail-oriented: I understand the why before solving, and I document as clearly as I reason. I am looking for my first formal role in IT."
     },
     "educacion": {
-      "eyebrow": "Education",
+      "eyebrow": "// education",
       "h2": "Education & background",
-      "m1": { "date": "2019", "title": "Started Computer Systems Engineering", "desc": "Pontificia Universidad Católica de Valparaíso (PUCV)." },
-      "m2": { "date": "Jan – Feb 2025", "title": "Professional internship — Dental Laval", "desc": "Functional analysis, UML documentation, SQL against the Softland ERP, and Python automation." },
-      "m3": { "date": "July 2025", "title": "Graduated", "desc": "Computer Systems Engineering, PUCV." },
-      "m4": { "date": "2025 - now", "title": "Own portfolio & active job search", "desc": "Mi POS delivered to a real client, plus personal projects. Looking for my first formal role in IT." }
+      "m1": {
+        "date": "2019",
+        "title": "Started Computer Systems Engineering",
+        "desc": "Pontificia Universidad Católica de Valparaíso (PUCV)."
+      },
+      "m2": {
+        "date": "Jan – Feb 2025",
+        "title": "Professional internship — Dental Laval",
+        "desc": "Functional analysis, UML documentation, SQL against the Softland ERP, and Python automation."
+      },
+      "m3": {
+        "date": "July 2025",
+        "title": "Graduated",
+        "desc": "Computer Systems Engineering, PUCV."
+      },
+      "m4": {
+        "date": "2025 - now",
+        "title": "Own portfolio & active job search",
+        "desc": "Mi POS delivered to a real client, plus personal projects. Looking for my first formal role in IT."
+      }
     },
     "experience": {
-      "eyebrow": "Experience",
+      "eyebrow": "// experience",
       "h2": "Track record",
       "roleMeta": "Professional internship · Jan – Feb 2025",
-      "pos": {"meta": "Freelance project · Nov 2025 - now", "title": "Mi POS", "bullets": ["Gathered requirements directly with the client and built the whole system: a desktop point of sale (Python, PySide6, SQLite) with open tickets, products, stock control and daily cash reports.", "Defined business rules so no information is lost: soft deletion of products with sales history, stock deducted in the same transaction as the payment, and sales with negative stock allowed with a warning instead of blocked.", "Kept the business logic separate from the UI with risk-driven test coverage: on the paths where a bug costs money (payments, reports, history), with explicit reasoning for what is left untested and why.", "Migrated the interface to Flet, with 416 tests, reports, 6 themes and a Windows package tested live. Added multi-register support: Flask API on Register 1 and client mode, with selling from the client and reconnection tested live.", "Delivered the app ready to install (PyInstaller) and provide ongoing support to the client."]},
+      "pos": {
+        "meta": "Freelance project · Nov 2025 - now",
+        "title": "Mi POS",
+        "bullets": [
+          "Gathered requirements directly with the client and built the whole system: a desktop point of sale (Python, PySide6, SQLite) with open tickets, products, stock control and daily cash reports.",
+          "Defined business rules so no information is lost: soft deletion of products with sales history, stock deducted in the same transaction as the payment, and sales with negative stock allowed with a warning instead of blocked.",
+          "Kept the business logic separate from the UI with risk-driven test coverage: on the paths where a bug costs money (payments, reports, history), with explicit reasoning for what is left untested and why.",
+          "Migrated the interface to Flet, with 720 tests, reports, 6 themes and a Windows package tested live. Added multi-register support: Flask API on Register 1 and client mode, with selling from the client and reconnection tested live.",
+          "Delivered the app ready to install (PyInstaller) and provide ongoing support to the client."
+        ]
+      },
       "bullets": [
         "Performed functional analysis of internal administrative processes.",
         "Validated data through SQL queries against the Softland ERP.",
@@ -642,7 +701,7 @@
       ]
     },
     "projects": {
-      "eyebrow": "Projects",
+      "eyebrow": "// projects",
       "h2": "What I've built",
       "viewGithub": "View on GitHub",
       "frontend": "Frontend",
@@ -676,7 +735,7 @@
         "headline": "Real client, delivered",
         "meta": "Delivered to a real client · with ongoing support",
         "problem": "<strong>Problem:</strong> small businesses need a simple point-of-sale system, without the overhead of a full commercial platform.",
-        "solution": "<strong>Solution:</strong> a generic desktop point of sale for any business (grocery shops, supermarkets, bottle shops, cafés and more). It started for a craft brewery in Python + PySide6 + SQLite, and is now migrated to Flet with 416 tests, reports, 6 themes, Windows packaging tested live and multi-register support (Flask API on Register 1 + client mode, tested live with a sale from the client).",
+        "solution": "<strong>Solution:</strong> a generic desktop point of sale for any business (grocery shops, supermarkets, bottle shops, cafés and more). It started for a craft brewery in Python + PySide6 + SQLite, and is now migrated to Flet with 720 tests, reports, 6 themes, Windows packaging tested live and multi-register support (Flask API on Register 1 + client mode, tested live with a sale from the client).",
         "process": "<strong>Process:</strong> risk-driven test coverage, with explicit reasoning for what was deliberately left untested · Delivered to a real client, with ongoing support",
         "status": "Delivered to client",
         "page": "View the Mi POS page"
@@ -734,7 +793,10 @@
         "auraText": "Cycle tracking with no account and no server: your data lives on your phone and predictions state their uncertainty.",
         "auraAlt": "Promotional image for Aura, a cycle-tracking app.",
         "petpalText": "Your pets' health in one place: vaccines, medication, deworming and a PDF clinical record.",
-        "petpalAlt": "PetPal home screen with the registered pets."
+        "petpalAlt": "PetPal home screen with the registered pets.",
+        "stickerPos": "real client ✓",
+        "stickerAura": "no server",
+        "stickerPet": "CI green ✓"
       },
       "jobtracker": {
         "status": "850+ tests",
@@ -754,7 +816,7 @@
       }
     },
     "stack": {
-      "eyebrow": "Tech stack",
+      "eyebrow": "// tech stack",
       "h2": "What I use to build solutions",
       "groups": {
         "languages": "Languages",
@@ -770,7 +832,7 @@
       "langEnglishText": "Continuously improving my English, comfortable reading technical docs and communicating in writing."
     },
     "certifications": {
-      "eyebrow": "Certifications",
+      "eyebrow": "// certifications",
       "h2": "Always learning",
       "item1Meta": "Santander Open Academy · 2025",
       "item1Title": "Data Science · Power BI · Excel · AI · Project Management (Santander, 2025)",
@@ -779,7 +841,7 @@
       "item2Note": "The technical foundation I used to build this very portfolio, not a standalone front-end development competency."
     },
     "contact": {
-      "eyebrow": "Contact",
+      "eyebrow": "// contact",
       "h2": "Let's talk",
       "lead": "Looking for someone who understands the business, documents clearly, and builds solutions that work? Reach out.",
       "emailLabel": "Email",
@@ -803,7 +865,9 @@
         "messageLabel": "message:",
         "messagePlaceholder": "Briefly tell me about your proposal...",
         "submit": "Send message"
-      }
+      },
+      "copyEmail": "Copy email",
+      "copiedEmail": "Copied!"
     },
     "footer": "Sofía Menzel — built with attention to detail.",
     "themeToggle": {
@@ -833,11 +897,11 @@
       "pill3": "Password-protected backup",
       "ctaCode": "View the code",
       "ctaPrivacy": "Privacy policy",
-    "privacyHref": "https://soofiaa.github.io/Aura/privacy.html#en",
-    "ctaSite": "Visit its website",
-    "siteHref": "https://soofiaa.github.io/Aura/en/",
-    "reportHref": "https://soofiaa.github.io/Aura/en/report.html",
-    "guideHref": "https://soofiaa.github.io/Aura/en/guide.html",
+      "privacyHref": "https://soofiaa.github.io/Aura/privacy.html#en",
+      "ctaSite": "Visit its website",
+      "siteHref": "https://soofiaa.github.io/Aura/en/",
+      "reportHref": "https://soofiaa.github.io/Aura/en/report.html",
+      "guideHref": "https://soofiaa.github.io/Aura/en/guide.html",
       "disclaimer": "An estimate, not a contraceptive method.",
       "heroAlt": "Aura's Home screen showing the current phase, the next estimated period and the estimated ovulation.",
       "principles": {
