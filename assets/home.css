@@ -943,3 +943,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .project-card[data-category="titulo"]{order:3}
 .project-card[data-category="laboratorio"]{order:4;opacity:.88}
 .project-card.is-filtered-out{display:none}
+
+/* Grilla por importancia: sin huecos tras reordenar */
+@media (min-width:900px){
+  .project-grid .project-card{grid-column:span 3}
+  .project-grid .project-card:nth-child(5),
+  .project-grid .project-card:nth-child(6),
+  .project-grid .project-card:nth-child(7){grid-column:span 2}
+  .project-grid .project-card:nth-child(8){grid-column:span 6}
+}
