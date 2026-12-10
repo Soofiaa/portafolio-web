@@ -165,7 +165,7 @@ test('el carrusel de proyectos destacados avanza con las flechas', async ({ page
   await expect(carousel.locator('.carousel-slide').first()).toContainText('Mi POS');
 
   await carousel.locator('[data-carousel-next]').click();
-  await expect(carousel.locator('.carousel-track'))
-    .toHaveJSProperty('style.transform', 'translateX(-100%)');
+  await expect(carousel.locator('.carousel-slide').nth(1)).toHaveClass(/is-active/);
   await expect(carousel.locator('.carousel-slide').nth(1)).toContainText('Aura');
+  await expect(carousel.locator('.carousel-slide').first()).not.toHaveClass(/is-active/);
 });
