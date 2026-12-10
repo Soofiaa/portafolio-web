@@ -64,7 +64,27 @@ def main():
             print(f"    {name}: {actual}\n")
         sys.exit(1)
 
-    print(f"OK: {len(seen)} claves data-i18n verificadas, todas sincronizadas.")
+    # Reverse orphan-key check: ES keys never referenced by any page or script.
+    def flatten(d, prefix=""):
+        keys = set()
+        if isinstance(d, dict):
+            for k, v in d.items():
+                keys |= flatten(v, f"{prefix}{k}.")
+        elif isinstance(d, list):
+            for i, v in enumerate(d):
+                keys |= flatten(v, f"{prefix}{i}.")
+        else:
+            keys.add(prefix.rstrip("."))
+        return keys
+    corpus = "\n".join(page.read_text(encoding="utf-8") for page in PAGES)
+    for extra in [ROOT / "script.js", ROOT / "i18n.js"]:
+        if extra.exists():
+            corpus += "\n" + extra.read_text(encoding="utf-8")
+    orphans = sorted(k for k in flatten(ES) if k not in corpus and ".".join(k.split(".")[:-1]) not in corpus)
+    if orphans:
+        print(f"Claves huérfanas en i18n.json (sin uso): {orphans}")
+        sys.exit(1)
+    print(f"OK: {len(seen)} claves data-i18n verificadas, todas sincronizadas, sin huérfanas.")
 
 
 if __name__ == "__main__":
