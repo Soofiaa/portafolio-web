@@ -259,10 +259,8 @@
       "eyebrow": "// contacto",
       "h2": "Conversemos",
       "lead": "¿Buscas a alguien que entienda el negocio, documente con claridad y construya soluciones que funcionen? Escríbeme.",
-      "emailLabel": "Email",
       "linkedinLabel": "LinkedIn",
       "githubLabel": "GitHub",
-      "cvLabel": "CV",
       "support": {
         "tag": "Opcional",
         "title": "Apoya mi trabajo",
@@ -865,10 +863,8 @@
       "eyebrow": "// contact",
       "h2": "Let's talk",
       "lead": "Looking for someone who understands the business, documents clearly, and builds solutions that work? Reach out.",
-      "emailLabel": "Email",
       "linkedinLabel": "LinkedIn",
       "githubLabel": "GitHub",
-      "cvLabel": "CV",
       "support": {
         "tag": "Optional",
         "title": "Support my work",
