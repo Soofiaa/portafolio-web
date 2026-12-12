@@ -452,7 +452,8 @@
         "shots": "Capturas",
         "pricing": "Precios",
         "case": "Caso real",
-        "portfolio": "Portafolio"
+        "portfolio": "Portafolio",
+        "demo": "Demo"
       },
       "status": "Entregado a un local real · Windows",
       "tagline": "Cobra rápido, aunque se caiga internet",
@@ -522,7 +523,13 @@
         "text": "Escríbeme contándome qué vendes, cuántas cajas usas y cómo cobras hoy. Te respondo con una evaluación honesta de calce, sin compromiso.",
         "cta": "Escríbeme por Mi POS"
       },
-      "backLink": "Volver a los proyectos"
+      "backLink": "Volver a los proyectos",
+      "demo": {
+        "eyebrow": "Demo en video",
+        "h2": "Un día de local en 42 segundos",
+        "intro": "Cobro por unidad y por peso, pago mixto, fiado con abono y cierre de turno con diferencia $0, grabado desde la app real con datos demo.",
+        "caption": "Música: pista original creada para Mi POS, dedicada al dominio público (CC0)."
+      }
     },
     "petpalPage": {
       "meta": {
@@ -1051,7 +1058,8 @@
         "shots": "Screenshots",
         "pricing": "Pricing",
         "case": "Real case",
-        "portfolio": "Portfolio"
+        "portfolio": "Portfolio",
+        "demo": "Demo"
       },
       "status": "Delivered to a real shop · Windows",
       "tagline": "Check out fast, even if the internet goes down",
@@ -1121,7 +1129,13 @@
         "text": "Write to me with what you sell, how many registers you use and how you check out today. I will reply with an honest fit assessment, with no obligation.",
         "cta": "Write to me about Mi POS"
       },
-      "backLink": "Back to projects"
+      "backLink": "Back to projects",
+      "demo": {
+        "eyebrow": "Video demo",
+        "h2": "A day at the shop in 42 seconds",
+        "intro": "Unit and by-weight sales, mixed payment, a credit sale with a partial payment, and a shift close with a $0 difference, recorded from the real app with demo data.",
+        "caption": "Music: original track created for Mi POS, dedicated to the public domain (CC0)."
+      }
     },
     "petpalPage": {
       "meta": {
