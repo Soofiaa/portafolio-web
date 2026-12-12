@@ -132,6 +132,8 @@ h1{
 .checklist li strong{ color:var(--ink); }
 .checklist li::before{ content:"✓"; position:absolute; left:0; top:0; font-weight:700; color:var(--accent); }
 
+.demo-video{ width:100%; height:auto; display:block; border-radius:var(--radius-lg); border:1px solid var(--card-border); box-shadow:var(--card-shadow); background:#0b2239; }
+.demo-caption{ margin:14px 0 0; color:var(--ink-soft); }
 .final-cta{ text-align:left; padding-bottom:88px; }
 .final-cta p{ max-width:62ch; color:var(--ink-soft); font-size:1.1rem; margin:0 0 28px; }
 .link-row{ display:flex; gap:12px; flex-wrap:wrap; margin-top:32px; }
@@ -152,6 +154,7 @@ h1{
   <div class="wrap header-inner">
     <a href="/" class="mark" aria-label="Sofía Menzel">SM<svg class="mark-seal" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="8" fill="var(--gold-fill)" stroke="var(--bg)" stroke-width="2"/><path d="M5.4 9.2l2.4 2.4 4.6-5.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     <nav aria-label="Navegación principal" data-i18n-aria-label="nav.ariaLabel">
+      <a href="#demo" data-i18n="miposPage.nav.demo">Demo</a>
       <a href="#funciones" data-i18n="miposPage.nav.features">Funciones</a>
       <a href="#capturas" data-i18n="miposPage.nav.shots">Capturas</a>
       <a href="#precios" data-i18n="miposPage.nav.pricing">Precios</a>
@@ -191,6 +194,16 @@ h1{
       <img src="/assets/mi-pos/fiados.webp" width="1050" height="560" alt="Pantalla real de Fiados de Mi POS con un cliente demo, su saldo, una compra fiada y un abono registrado." data-i18n-alt="miposPage.heroAlt">
       <figcaption data-i18n="miposPage.heroCaption">Captura real de Mi POS, con datos demo.</figcaption>
     </figure>
+  </section>
+
+  <section id="demo" class="section wrap">
+    <p class="eyebrow" data-i18n="miposPage.demo.eyebrow">Demo en video</p>
+    <h2 data-i18n="miposPage.demo.h2">Un día de local en 42 segundos</h2>
+    <p class="section-intro" data-i18n="miposPage.demo.intro">Cobro por unidad y por peso, pago mixto, fiado con abono y cierre de turno con diferencia $0, grabado desde la app real con datos demo.</p>
+    <video class="demo-video" controls preload="metadata" poster="/assets/mi-pos/demo-poster.jpg" width="1920" height="1080">
+      <source src="/assets/mi-pos/demo-total.mp4" type="video/mp4">
+    </video>
+    <p class="demo-caption" data-i18n="miposPage.demo.caption">Música: pista original creada para Mi POS, dedicada al dominio público (CC0).</p>
   </section>
 
   <section id="funciones" class="section wrap">
