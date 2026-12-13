@@ -524,9 +524,9 @@
       "backLink": "Volver a los proyectos",
       "demo": {
         "eyebrow": "Demo en video",
-        "h2": "Un día de local en 42 segundos",
+        "h2": "Un día de local en 43 segundos",
         "intro": "Cobro por unidad y por peso, pago mixto, fiado con abono y cierre de turno con diferencia $0, grabado desde la app real con datos demo.",
-        "caption": "Música: pista original creada para Mi POS, dedicada al dominio público (CC0)."
+        "caption": "Música: «Aromos», composición original para Mi POS (uso comercial libre). Sonidos: FluidR3_GM de Frank Wen, licencia MIT."
       }
     },
     "petpalPage": {
@@ -1128,9 +1128,9 @@
       "backLink": "Back to projects",
       "demo": {
         "eyebrow": "Video demo",
-        "h2": "A day at the shop in 42 seconds",
+        "h2": "A day at the shop in 43 seconds",
         "intro": "Unit and by-weight sales, mixed payment, a credit sale with a partial payment, and a shift close with a $0 difference, recorded from the real app with demo data.",
-        "caption": "Music: original track created for Mi POS, dedicated to the public domain (CC0)."
+        "caption": "Music: “Aromos”, an original composition for Mi POS (free for commercial use). Sounds: FluidR3_GM by Frank Wen, MIT license."
       }
     },
     "petpalPage": {
