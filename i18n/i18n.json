@@ -166,7 +166,7 @@
         "status": "Desplegado y funcional",
         "headline": "<span class=\"num\">13</span><span class=\"cap\">comandos slash · actualizaciones automáticas</span>",
         "problem": "<strong>Problema:</strong> los fans de Overwatch tienen que revisar manualmente la web oficial de Blizzard para enterarse de parches nuevos, y no hay forma rápida de consultar datos de héroes, mapas, perfiles o la tienda desde Discord.",
-        "solution": "<strong>Solución:</strong> bot de Discord que revisa cada 30 minutos la página de Blizzard y publica automáticamente las notas de parche nuevas en un canal. Además responde 13 comandos slash: consultas de héroes (fichas, habilidades, biografía, héroe al azar), mapas, modos de juego, perfiles de jugadores con rangos y estadísticas, composición sugerida de equipo, trivia, datos de meta (héroes más elegidos, con más victorias o más baneados), la tienda y la última nota de parche, en español o inglés según el servidor. Usa la API OverFast para datos en vivo.",
+        "solution": "<strong>Solución:</strong> bot de Discord bilingüe (español/inglés) con 19 comandos slash que avisa parches, tienda y noticias de Overwatch y responde perfiles, rangos y meta. El extra es un overlay opcional para OBS: como Blizzard no expone el héroe en vivo, un lector local en Python reconoce el retrato en tu PC y actualiza el rol solo, sin grabar tu pantalla.",
         "evidenceTitle": "Cómo funciona",
         "evidence": [
           "<strong>Actualizaciones sin spam.</strong> Revisa cada 30 minutos, guarda los IDs de los parches ya enviados en un archivo de estado, y solo publica parches nuevos para que no se repitan al reiniciar.",
@@ -770,7 +770,7 @@
         "status": "Deployed and live",
         "headline": "<span class=\"num\">13</span><span class=\"cap\">slash commands · automatic updates</span>",
         "problem": "<strong>Problem:</strong> Overwatch fans must manually check Blizzard's website for patch notes, and there's no quick way to query hero data, maps, player profiles or the item shop from Discord.",
-        "solution": "<strong>Solution:</strong> a Discord bot that checks Blizzard's patch page every 30 minutes and automatically posts new patch notes to a channel. Plus 13 slash commands: hero queries (cards, abilities, lore, random hero), maps, game modes, player profiles with ranks and stats, team composition suggestions, trivia, meta data (most-picked, highest win rate, most banned heroes), the shop and the latest patch notes, in Spanish or English per server. Uses OverFast API for live data.",
+        "solution": "<strong>Solution:</strong> a bilingual (Spanish/English) Discord bot with 19 slash commands that posts Overwatch patch notes, shop and news, and answers profiles, ranks and meta. The extra is an optional OBS overlay: since Blizzard does not expose the live hero, a local Python reader recognizes the portrait on your PC and updates the role by itself, without recording your screen.",
         "evidenceTitle": "How it works",
         "evidence": [
           "<strong>Updates without spam.</strong> Checks every 30 minutes, saves patch IDs to state file, publishes only new ones so they don't repeat on restart.",
