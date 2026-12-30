@@ -244,6 +244,35 @@ test('la tarjeta de Fogwatch va después de Athena y muestra sus 12 comandos en 
   }
 });
 
+test('la tarjeta de Athena muestra sello, enlaces y privacidad igual que Fogwatch en ES y EN', async ({ page }) => {
+  const card = page.locator('.project-card', { has: page.locator('h3', { hasText: 'Athena Bot' }) });
+  const links = card.locator('.project-links a');
+  await expect(links).toHaveCount(2);
+  await expect(links.nth(0)).toHaveAttribute('href', 'https://soofiaa.github.io/athena-bot/');
+  await expect(links.nth(1)).toHaveAttribute('href', 'https://github.com/Soofiaa/athena-bot');
+  await expect(card.locator('.project-evidence li')).toHaveCount(4);
+
+  const cases = {
+    es: {
+      status: 'Público y en línea 24/7',
+      links: ['Ver sitio de Athena', 'Ver en GitHub'],
+      privacy: 'Privacidad. Athena no lee el contenido de los mensajes, y si el bot sale de un servidor, sus ajustes de ese servidor se borran de inmediato.',
+    },
+    en: {
+      status: 'Public and online 24/7',
+      links: ['Visit the Athena site', 'View on GitHub'],
+      privacy: 'Privacy. Athena does not read message content, and if the bot leaves a server, its settings for that server are deleted immediately.',
+    },
+  };
+  for (const [lang, expected] of Object.entries(cases)) {
+    await page.click(`.lang-btn[data-lang="${lang}"]`);
+    await expect(page.locator('html')).toHaveAttribute('lang', lang);
+    await expect(card.locator('.project-status')).toHaveText(expected.status);
+    await expect(links).toHaveText(expected.links);
+    await expect(card.locator('.project-evidence li').last()).toHaveText(expected.privacy);
+  }
+});
+
 test('la portada dice Melipilla, Chile y primer empleo formal en ES y EN', async ({ page }) => {
   const badge = page.locator('[data-i18n="hero.badge"]');
   const description = page.locator('meta[name="description"]');

@@ -164,7 +164,7 @@
         "status": "Proyecto público"
       },
       "athena": {
-        "status": "Desplegado y funcional",
+        "status": "Público y en línea 24/7",
         "headline": "<span class=\"num\">19</span><span class=\"cap\">comandos slash · overlay OBS opcional con lector local</span>",
         "problem": "<strong>Problema:</strong> los fans de Overwatch tienen que revisar manualmente la web oficial de Blizzard para enterarse de parches nuevos, y no hay forma rápida de consultar datos de héroes, mapas, perfiles o la tienda desde Discord.",
         "solution": "<strong>Solución:</strong> bot de Discord bilingüe (español/inglés) con 19 comandos slash que avisa parches, tienda y noticias de Overwatch y responde perfiles, rangos y meta. El extra es un overlay opcional para OBS: como Blizzard no expone el héroe en vivo, un lector local en Python reconoce el retrato en tu PC y actualiza el rol solo, sin grabar tu pantalla.",
@@ -172,9 +172,10 @@
         "evidence": [
           "<strong>Actualizaciones sin spam.</strong> Revisa cada 30 minutos, guarda los IDs de los parches ya enviados en un archivo de estado, y solo publica parches nuevos para que no se repitan al reiniciar.",
           "<strong>Caché para no abusar de la API.</strong> Los datos de héroes, mapas y meta se guardan en memoria con tiempo de vida (TTL) de 15 minutos, así no se hace un pedido por cada comando.",
-          "<strong>Respeto a robots.txt y límites de tasa.</strong> Espera de 3 a 5 segundos entre pedidos al leer notas de parche y la tienda, y se detiene ante un bloqueo o un CAPTCHA sin esquivarlo."
+          "<strong>Respeto a robots.txt y límites de tasa.</strong> Espera de 3 a 5 segundos entre pedidos al leer notas de parche y la tienda, y se detiene ante un bloqueo o un CAPTCHA sin esquivarlo.",
+          "<strong>Privacidad.</strong> Athena no lee el contenido de los mensajes, y si el bot sale de un servidor, sus ajustes de ese servidor se borran de inmediato."
         ],
-        "page": "Ver la página del bot"
+        "site": "Ver sitio de Athena"
       },
       "fogwatch": {
         "status": "Público y en línea 24/7",
@@ -788,7 +789,7 @@
         "status": "Public project"
       },
       "athena": {
-        "status": "Deployed and live",
+        "status": "Public and online 24/7",
         "headline": "<span class=\"num\">19</span><span class=\"cap\">slash commands · optional OBS overlay with a local reader</span>",
         "problem": "<strong>Problem:</strong> Overwatch fans must manually check Blizzard's website for patch notes, and there's no quick way to query hero data, maps, player profiles or the item shop from Discord.",
         "solution": "<strong>Solution:</strong> a bilingual (Spanish/English) Discord bot with 19 slash commands that posts Overwatch patch notes, shop and news, and answers profiles, ranks and meta. The extra is an optional OBS overlay: since Blizzard does not expose the live hero, a local Python reader recognizes the portrait on your PC and updates the role by itself, without recording your screen.",
@@ -796,9 +797,10 @@
         "evidence": [
           "<strong>Updates without spam.</strong> Checks every 30 minutes, saves patch IDs to state file, publishes only new ones so they don't repeat on restart.",
           "<strong>Cache to avoid API abuse.</strong> Hero, map and meta data are cached in memory for 15 minutes (TTL), so there's no request per command.",
-          "<strong>Respect for rate limits and robots.txt.</strong> Waits 3–5 seconds between requests when reading patches and shop, and stops on 403 or CAPTCHA without circumventing."
+          "<strong>Respect for rate limits and robots.txt.</strong> Waits 3–5 seconds between requests when reading patches and shop, and stops on 403 or CAPTCHA without circumventing.",
+          "<strong>Privacy.</strong> Athena does not read message content, and if the bot leaves a server, its settings for that server are deleted immediately."
         ],
-        "page": "See the bot repository"
+        "site": "Visit the Athena site"
       },
       "fogwatch": {
         "status": "Public and online 24/7",
