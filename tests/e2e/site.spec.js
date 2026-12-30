@@ -140,11 +140,17 @@ test('en móvil el menú abre, navega y se cierra con Escape', async ({ page }) 
 
 test('experiencia incluye el POS freelance y su estado no dice que está en uso', async ({ page }) => {
   const titles = page.locator('#experience .timeline-item h3');
-  await expect(titles.first()).toHaveText('Mi POS');
+  await expect(titles).toHaveText([
+    'Desarrolladora freelance — Mi POS, entregado a cliente real',
+    'Practicante en Desarrollo de Sistemas — Dental Laval Ltda.',
+  ]);
   await expect(page.locator('.project-card [data-i18n="projects.pos.status"]')).toHaveText('Entregado a cliente');
   await expect(page.locator('#projects')).not.toContainText('en uso');
   await page.click('.lang-btn[data-lang="en"]');
-  await expect(titles.first()).toHaveText('Mi POS');
+  await expect(titles).toHaveText([
+    'Freelance Developer — Mi POS, delivered to a real client',
+    'Systems Development Intern — Dental Laval Ltda.',
+  ]);
   await expect(page.locator('[data-i18n="stack.groups.testing"]')).toHaveText('Testing & CI');
 });
 
@@ -207,4 +213,63 @@ test('los proyectos se filtran por categoría y Athena queda en laboratorio', as
   await expect(visible.first()).toContainText('Proyecto de título');
   await page.locator('[data-filter="all"]').click();
   await expect(visible).toHaveCount(8);
+});
+
+test('la portada dice Melipilla, Chile y primer empleo formal en ES y EN', async ({ page }) => {
+  const badge = page.locator('[data-i18n="hero.badge"]');
+  const description = page.locator('meta[name="description"]');
+  await expect(page).toHaveTitle(/Ingeniera en Ejecución Informática en Chile/);
+  await expect(description).toHaveAttribute('content', /Melipilla, Chile.*primer empleo formal en TI/);
+  await expect(badge).toContainText('Melipilla, Chile');
+  await expect(badge).toContainText('Santiago/Providencia');
+  await expect(badge).not.toContainText('Viña');
+
+  await page.click('.lang-btn[data-lang="en"]');
+  await expect(page).toHaveTitle(/Computer Systems Engineer in Chile/);
+  await expect(description).toHaveAttribute('content', /Melipilla, Chile.*first formal IT job/);
+  await expect(badge).toContainText('Melipilla, Chile');
+  await expect(badge).not.toContainText('Viña');
+});
+
+test('las cifras del buscador y el estado de multi-caja coinciden en ES y EN', async ({ page }) => {
+  const headline = page.locator('[data-i18n-html="projects.jobtracker.headline"]');
+  const posCard = page.locator('[data-i18n-html="projects.pos.solution"]');
+  const posBullet = page.locator('[data-i18n="experience.pos.bullets.3"]');
+  await expect(headline).toContainText('15.539');
+  await expect(headline).toContainText('15 fuentes');
+  await expect(posCard).toContainText('dos máquinas sigue pendiente');
+  await expect(posBullet).toContainText('dos máquinas sigue pendiente');
+
+  await page.click('.lang-btn[data-lang="en"]');
+  await expect(headline).toContainText('15,539');
+  await expect(headline).toContainText('15 sources');
+  await expect(posCard).toContainText('two machines is still pending');
+  await expect(posBullet).toContainText('two machines is still pending');
+});
+
+test('?lang=en abre en inglés, se mantiene al navegar y el selector puede volver a ES', async ({ page }) => {
+  const html = page.locator('html');
+  await page.goto('/?lang=en');
+  await expect(html).toHaveAttribute('lang', 'en');
+  await expect(page.locator('[data-i18n="hero.viewProjects"]')).toHaveText('View projects');
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://portafolio-web-theta-coral.vercel.app/');
+
+  await page.goto('/apps/');
+  await expect(html).toHaveAttribute('lang', 'en');
+
+  await page.goto('/?lang=en');
+  await expect(html).toHaveAttribute('lang', 'en');
+  await page.click('.lang-btn[data-lang="es"]');
+  await expect(html).toHaveAttribute('lang', 'es');
+  await expect(page).toHaveURL(/\/$/);
+  await page.reload();
+  await expect(page.locator('[data-i18n="hero.viewProjects"]')).toHaveText('Ver proyectos');
+});
+
+test('la página de enlaces declara imagen y tarjeta para compartir', async ({ page }) => {
+  await page.goto('/enlaces.html');
+  const image = 'https://portafolio-web-theta-coral.vercel.app/assets/og-image.jpg';
+  await expect(page.locator('meta[property="og:image"]')).toHaveAttribute('content', image);
+  await expect(page.locator('meta[name="twitter:image"]')).toHaveAttribute('content', image);
+  await expect(page.locator('meta[name="twitter:card"]')).toHaveAttribute('content', 'summary_large_image');
 });

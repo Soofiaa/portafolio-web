@@ -6,7 +6,9 @@
 <script>
 (function () {
   try {
-    if (localStorage.getItem('lang-preference') === 'en') {
+    const urlLang = new URLSearchParams(location.search).get('lang');
+    const lang = urlLang === 'en' || urlLang === 'es' ? urlLang : localStorage.getItem('lang-preference');
+    if (lang === 'en') {
       document.documentElement.setAttribute('data-lang-loading', 'en');
     }
     const storedTheme = localStorage.getItem('theme-preference');

@@ -73,11 +73,26 @@
     document.dispatchEvent(new CustomEvent('i18n:changed', { detail: { lang } }));
   }
 
+  // ?lang=en / ?lang=es permite compartir un enlace que abre en ese idioma.
+  function getUrlLang() {
+    const lang = new URLSearchParams(location.search).get('lang');
+    return lang === 'en' || lang === 'es' ? lang : null;
+  }
+
+  // Al elegir idioma a mano se quita ?lang= de la URL: si no, al recargar ganaría el enlace.
+  function clearUrlLang() {
+    const url = new URL(location.href);
+    if (!url.searchParams.has('lang')) return;
+    url.searchParams.delete('lang');
+    history.replaceState(history.state, '', url);
+  }
+
   function initLangToggle() {
     document.querySelectorAll('.lang-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
         const lang = btn.dataset.lang;
         localStorage.setItem(STORAGE_KEY, lang);
+        clearUrlLang();
         applyLang(lang);
       });
     });
@@ -87,7 +102,10 @@
     .then((r) => r.json())
     .then((data) => {
       translations = data;
-      const stored = localStorage.getItem(STORAGE_KEY);
+      const urlLang = getUrlLang();
+      // Se guarda para que el idioma del enlace se mantenga al pasar a otras páginas.
+      if (urlLang) localStorage.setItem(STORAGE_KEY, urlLang);
+      const stored = urlLang || localStorage.getItem(STORAGE_KEY);
       const initialLang = stored === 'en' || stored === 'es' ? stored : DEFAULT_LANG;
       initLangToggle();
       applyLang(initialLang);
