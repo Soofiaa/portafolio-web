@@ -179,11 +179,11 @@
       "fogwatch": {
         "status": "Público y en línea 24/7",
         "headline": "<span class=\"num\">12</span><span class=\"cap\">comandos slash · avisos de parches, eventos y códigos</span>",
-        "problem": "<strong>Problema:</strong> quienes juegan Dead by Daylight tienen que salir de Discord y revisar varios lugares para enterarse de parches, eventos, novedades de la tienda y códigos, o para consultar un perk y el meta.",
-        "solution": "<strong>Solución:</strong> bot público de Discord, bilingüe (español latinoamericano e inglés), con 12 comandos slash. Avisa parches, eventos, tienda y códigos disponibles del juego, y responde consultas de perks y meta en el mismo servidor.",
+        "problem": "<strong>Problema:</strong> quienes juegan Dead by Daylight tienen que salir de Discord y revisar varios lugares para enterarse de parches, eventos y códigos, o para consultar estadísticas y el meta.",
+        "solution": "<strong>Solución:</strong> bot público de Discord, bilingüe (español latinoamericano e inglés), con 12 comandos slash. Avisa parches y eventos, muestra códigos disponibles con foto y vencimiento, y responde estadísticas de jugador desde Steam y el meta del juego con fuente, período y tamaño de muestra.",
         "evidenceTitle": "Cómo funciona",
         "evidence": [
-          "<strong>Bilingüe hasta en los comandos.</strong> Los nombres de los comandos también cambian según el idioma del servidor, y los perks en español usan la forma del juego en Latinoamérica.",
+          "<strong>Bilingüe hasta en los comandos.</strong> Los avisos van en el idioma configurado del servidor (español latinoamericano completo o inglés), y Discord muestra cada comando en el idioma de cada persona.",
           "<strong>En línea 24/7.</strong> Corre en Docker, en mi servidor propio Debian.",
           "<strong>Privacidad al salir.</strong> Si el bot sale de un servidor, sus ajustes de ese servidor se borran."
         ],
@@ -803,11 +803,11 @@
       "fogwatch": {
         "status": "Public and online 24/7",
         "headline": "<span class=\"num\">12</span><span class=\"cap\">slash commands · patch, event and code alerts</span>",
-        "problem": "<strong>Problem:</strong> Dead by Daylight players have to leave Discord and check several places to keep up with patches, events, shop news and codes, or to look up a perk and the meta.",
-        "solution": "<strong>Solution:</strong> a public, bilingual Discord bot (Latin American Spanish and English) with 12 slash commands. It announces the game's patches, events, shop updates and available codes, and answers perk and meta queries right in the server.",
+        "problem": "<strong>Problem:</strong> Dead by Daylight players have to leave Discord and check several places to keep up with patches, events and codes, or to look up stats and the meta.",
+        "solution": "<strong>Solution:</strong> a public, bilingual Discord bot (Latin American Spanish and English) with 12 slash commands. It announces patches and events, shows available codes with their image and expiration date, and answers with player stats from Steam and the game's meta, including source, period and sample size.",
         "evidenceTitle": "How it works",
         "evidence": [
-          "<strong>Bilingual down to the commands.</strong> Command names also change with the server's language, and perk names in Spanish use the game's Latin American wording.",
+          "<strong>Bilingual down to the commands.</strong> Alerts are posted in the server's configured language (full Latin American Spanish or English), and Discord shows each command in each person's language.",
           "<strong>Online 24/7.</strong> It runs in Docker on my own Debian server.",
           "<strong>Privacy on exit.</strong> If the bot leaves a server, its settings for that server are deleted."
         ],

@@ -228,11 +228,11 @@ test('la tarjeta de Fogwatch va después de Athena y muestra sus 12 comandos en 
   const cases = {
     es: {
       headline: '12comandos slash · avisos de parches, eventos y códigos',
-      texts: ['Problema:', 'Solución:', 'Cómo funciona', 'español latinoamericano e inglés', 'con 12 comandos slash', 'códigos disponibles', 'idioma del servidor', 'servidor propio Debian', 'sus ajustes de ese servidor se borran', 'Ver sitio de Fogwatch', 'Ver en GitHub'],
+      texts: ['Problema:', 'Solución:', 'Cómo funciona', 'español latinoamericano e inglés', 'con 12 comandos slash', 'consultar estadísticas y el meta', 'códigos disponibles con foto y vencimiento', 'estadísticas de jugador desde Steam', 'fuente, período y tamaño de muestra', 'idioma configurado del servidor', 'idioma de cada persona', 'servidor propio Debian', 'sus ajustes de ese servidor se borran', 'Ver sitio de Fogwatch', 'Ver en GitHub'],
     },
     en: {
       headline: '12slash commands · patch, event and code alerts',
-      texts: ['Problem:', 'Solution:', 'How it works', 'Latin American Spanish and English', 'with 12 slash commands', 'available codes', "server's language", 'my own Debian server', 'its settings for that server are deleted', 'Visit the Fogwatch site', 'View on GitHub'],
+      texts: ['Problem:', 'Solution:', 'How it works', 'Latin American Spanish and English', 'with 12 slash commands', 'look up stats and the meta', 'available codes with their image and expiration date', 'player stats from Steam', 'source, period and sample size', "server's configured language", "each person's language", 'my own Debian server', 'its settings for that server are deleted', 'Visit the Fogwatch site', 'View on GitHub'],
     },
   };
   for (const [lang, { headline, texts }] of Object.entries(cases)) {
@@ -240,7 +240,7 @@ test('la tarjeta de Fogwatch va después de Athena y muestra sus 12 comandos en 
     await expect(page.locator('html')).toHaveAttribute('lang', lang);
     await expect(card.locator('.project-headline')).toHaveText(headline);
     for (const text of texts) await expect(card).toContainText(text);
-    await expect(card).not.toContainText(/gratis|\bfree\b|DBD/i);
+    await expect(card).not.toContainText(/gratis|\bfree\b|DBD|tienda|\bshop\b|\bperks?\b/i);
   }
 });
 
