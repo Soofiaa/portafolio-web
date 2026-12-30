@@ -202,17 +202,46 @@ test('clic en captura y nombre del carrusel lleva a la página del proyecto', as
   await expect(page).toHaveURL(/apps\/mi-pos\/$/);
 });
 
-test('los proyectos se filtran por categoría y Athena queda en laboratorio', async ({ page }) => {
+test('los proyectos se filtran por categoría y Athena y Fogwatch quedan en laboratorio', async ({ page }) => {
   await page.locator('.project-filters').scrollIntoViewIfNeeded();
   await page.locator('[data-filter="laboratorio"]').click();
   const visible = page.locator('.project-card:not(.is-filtered-out)');
-  await expect(visible).toHaveCount(1);
-  await expect(visible.first()).toContainText('Athena Bot');
+  await expect(visible.locator('h3')).toHaveText(['Athena Bot', 'Fogwatch']);
   await page.locator('[data-filter="titulo"]').click();
   await expect(visible).toHaveCount(1);
   await expect(visible.first()).toContainText('Proyecto de título');
   await page.locator('[data-filter="all"]').click();
-  await expect(visible).toHaveCount(8);
+  await expect(visible).toHaveCount(9);
+});
+
+test('la tarjeta de Fogwatch va después de Athena y muestra sus 12 comandos en ES y EN', async ({ page }) => {
+  await expect(page.locator('.project-card h3')).toHaveText([
+    'Mi POS', 'Aura', 'PetPal', 'Plataforma de finanzas personales', 'Job-tracker', 'Minuta', 'BudgetDesk', 'Athena Bot', 'Fogwatch',
+  ]);
+  const card = page.locator('.project-card').last();
+  await expect(card).toHaveAttribute('data-category', 'laboratorio');
+  await expect(card.locator('.chips li')).toHaveText(['Python', 'discord.py', 'Docker']);
+  await expect(card.locator('.project-links a')).toHaveCount(2);
+  await expect(card.locator('a[href="https://soofiaa.github.io/fogwatch-dbd/"]')).toBeVisible();
+  await expect(card.locator('a[href="https://github.com/Soofiaa/fogwatch-dbd"]')).toBeVisible();
+
+  const cases = {
+    es: {
+      headline: '12comandos slash · avisos de parches, eventos y códigos',
+      texts: ['Problema:', 'Solución:', 'Cómo funciona', 'español latinoamericano e inglés', 'con 12 comandos slash', 'códigos disponibles', 'idioma del servidor', 'servidor propio Debian', 'sus ajustes de ese servidor se borran', 'Ver sitio de Fogwatch', 'Ver en GitHub'],
+    },
+    en: {
+      headline: '12slash commands · patch, event and code alerts',
+      texts: ['Problem:', 'Solution:', 'How it works', 'Latin American Spanish and English', 'with 12 slash commands', 'available codes', "server's language", 'my own Debian server', 'its settings for that server are deleted', 'Visit the Fogwatch site', 'View on GitHub'],
+    },
+  };
+  for (const [lang, { headline, texts }] of Object.entries(cases)) {
+    await page.click(`.lang-btn[data-lang="${lang}"]`);
+    await expect(page.locator('html')).toHaveAttribute('lang', lang);
+    await expect(card.locator('.project-headline')).toHaveText(headline);
+    for (const text of texts) await expect(card).toContainText(text);
+    await expect(card).not.toContainText(/gratis|\bfree\b|DBD/i);
+  }
 });
 
 test('la portada dice Melipilla, Chile y primer empleo formal en ES y EN', async ({ page }) => {

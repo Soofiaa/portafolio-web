@@ -35,6 +35,7 @@ const HOME = [
   ['[data-i18n-html="projects.aura.headline"]', ['+1.400'], ['1,400+']],
   ['[data-i18n-html="projects.aura.solution"]', ['La versión 1.4.0'], ['Version 1.4.0']],
   ['[data-i18n-html="projects.athena.headline"]', ['19', 'overlay OBS opcional', 'lector local'], ['19', 'optional OBS overlay', 'local reader']],
+  ['[data-i18n-html="projects.fogwatch.headline"]', ['12', 'avisos de parches, eventos y códigos'], ['12', 'patch, event and code alerts']],
   ['[data-i18n-html="projects.finance.headline"]', ['47', 'endpoints', '10 tablas MySQL'], ['47', 'endpoints', '10 MySQL tables']],
   ['[data-i18n-html="projects.petpal.headline"]', ['+370', '70 archivos', '14 repositories'], ['370+', '70 files', '14 repositories']],
   ['[data-i18n-html="projects.minuta.solution"]', ['extracción por reglas', '26 tests', 'Nunca graba llamadas'], ['rule-based extraction', '26 tests', 'It never records calls']],
