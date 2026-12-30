@@ -628,7 +628,7 @@ li.chip-conceptual{
   letter-spacing:-0.035em;
   color:var(--ink);
 }
-.pc-1 .project-headline, .pc-2 .project-headline, .pc-3 .project-headline{
+.pc-1 .project-headline, .pc-4 .project-headline, .pc-7 .project-headline, .pc-2 .project-headline, .pc-3 .project-headline{
   display:flex;
   flex-direction:column;
   gap:6px;

@@ -2,32 +2,38 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://portafolio-web-theta-coral.vercel.app/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://portafolio-web-theta-coral.vercel.app/apps/</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://portafolio-web-theta-coral.vercel.app/apps/mi-pos/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://portafolio-web-theta-coral.vercel.app/apps/aura/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://portafolio-web-theta-coral.vercel.app/apps/petpal/</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://portafolio-web-theta-coral.vercel.app/enlaces</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
   </url>
 </urlset>

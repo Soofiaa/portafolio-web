@@ -94,10 +94,10 @@
         "meta": "Proyecto freelance · Nov 2025 – hoy",
         "title": "Desarrolladora freelance — Mi POS, entregado a cliente real",
         "bullets": [
-          "Levanté los requisitos directamente con el cliente y desarrollé el sistema completo: un punto de venta de escritorio (Python, PySide6, SQLite) con tickets abiertos, productos, control de stock y reportes de caja diaria.",
+          "Levanté los requisitos directamente con el cliente y desarrollé el sistema completo: un punto de venta de escritorio (Python, Flet, SQLite) con tickets abiertos, productos, control de stock y reportes de caja diaria.",
           "Definí reglas de negocio para no perder información: baja lógica de productos con historial, descuento de stock en la misma transacción del cobro y venta con stock negativo con aviso en vez de bloqueo.",
           "Separé la lógica de negocio de la interfaz con cobertura de tests dirigida por riesgo de negocio: en las rutas donde un error cuesta dinero (cobro, reportes, historial), con criterio explícito de qué no se testea y por qué.",
-          "Migré la interfaz a Flet, con 720 tests, reportes, 6 temas y empaquetado para Windows probado en vivo. Sumé multi-caja: API Flask en la Caja 1 y modo cliente, cubiertos por pruebas automatizadas; la prueba completa en vivo con dos máquinas sigue pendiente.",
+          "Llevé la app a la v0.2.25 en Flet, con +2.800 tests: venta por peso y por monto, fiados configurables, redondeo legal y actualización en un clic. Sumé multi-caja: API Flask en la Caja 1 y modo cliente, cubiertos por pruebas automatizadas; la prueba completa en vivo con dos máquinas sigue pendiente.",
           "Entregué la app lista para instalar (PyInstaller) y doy soporte al cliente."
         ]
       },
@@ -116,13 +116,13 @@
       "frontend": "Frontend",
       "backend": "Backend",
       "petpal": {
-        "headline": "<span class=\"num\">+370</span><span class=\"cap\">tests automatizados</span>",
+        "headline": "<span class=\"num\">+370</span><span class=\"cap\">tests automatizados en 70 archivos · 14 repositories</span>",
         "evidenceTitle": "Qué hay detrás del número",
         "evidence": [
-          "<strong>+370 tests en 68 archivos.</strong> Hay pruebas para modelos, repositorios, providers y servicios, además de tests de widget en pantallas clave, así que un cambio que rompe algo se nota enseguida.",
+          "<strong>+370 tests en 70 archivos.</strong> Hay pruebas para modelos, repositorios, providers y servicios, además de tests de widget en pantallas clave, así que un cambio que rompe algo se nota enseguida.",
           "<strong>CI en cada push y pull request.</strong> GitHub Actions ejecuta flutter analyze y flutter test, con SQLite real instalado en el runner en vez de una simulación.",
           "<strong>250 notificaciones sin IDs repetidos.</strong> Un test programa 250 recordatorios a la vez (25 medicaciones × 2 horarios × 5 días) y comprueba que ninguno repita ID: si dos comparten, uno pisa al otro y el aviso se pierde. La app ya tuvo ese bug una vez.",
-          "<strong>Riverpod en las 10 entidades.</strong> Cada una sigue el camino pantalla, provider, repository y base de datos, y esa lógica se prueba sin abrir la app."
+          "<strong>Riverpod en las 10 entidades, con 14 repositories.</strong> Cada una sigue el camino pantalla, provider, repository y base de datos, y esa lógica se prueba sin abrir la app."
         ],
         "status": "CI en cada push",
         "problem": "<strong>Problema:</strong> los dueños de mascotas pierden el control de vacunas, tratamientos y controles veterinarios — información que termina dispersa entre papeles, mensajes y la memoria, especialmente con más de una mascota.",
@@ -133,7 +133,7 @@
       "appsLink": "Ver todas las apps",
       "finance": {
         "title": "Plataforma de finanzas personales",
-        "headline": "API REST desacoplada",
+        "headline": "<span class=\"num\">47</span><span class=\"cap\">endpoints en una API REST · 10 tablas MySQL</span>",
         "status": "Proyecto de título · aprobado",
         "meta": "Proyecto de título · Mar – Jul 2025",
         "problem": "<strong>Problema:</strong> el seguimiento manual de ingresos y gastos personales es propenso a errores y poco visual.",
@@ -144,7 +144,7 @@
         "headline": "Cliente real, entregado",
         "meta": "Entregado a cliente real · con soporte",
         "problem": "<strong>Problema:</strong> negocios pequeños necesitan un punto de venta simple, sin la complejidad de un sistema comercial.",
-        "solution": "<strong>Solución:</strong> punto de venta de escritorio genérico para cualquier negocio (almacenes, supermercados, botillerías, cafeterías y más). Nació para una cervecería artesanal en Python + PySide6 + SQLite, y hoy está migrado a Flet con 720 tests, reportes, 6 temas, empaquetado para Windows probado en vivo y multi-caja (API Flask en la Caja 1 + modo cliente, cubierta por pruebas automatizadas; su prueba completa en vivo con dos máquinas sigue pendiente).",
+        "solution": "<strong>Solución:</strong> punto de venta de escritorio genérico para cualquier negocio (almacenes, supermercados, botillerías, cafeterías y más). Nació para una cervecería artesanal y hoy es una app en Python + Flet + SQLite (v0.2.25) con +2.800 tests: venta por peso y por monto, fiados configurables, redondeo legal, reportes, 6 temas, actualización en un clic y multi-caja (API Flask en la Caja 1 + modo cliente, cubierta por pruebas automatizadas; su prueba completa en vivo con dos máquinas sigue pendiente).",
         "process": "<strong>Proceso:</strong> cobertura de tests dirigida por riesgo de negocio, con criterio explícito de qué NO testear y por qué · Entregado a cliente real, con soporte",
         "status": "Entregado a cliente",
         "page": "Ver página de Mi POS"
@@ -159,13 +159,13 @@
       "minuta": {
         "headline": "Apuntes de reuniones desde una transcripción",
         "problem": "<strong>Problema:</strong> tomar actas a mano consume la atención de quien debería participar en la reunión.",
-        "solution": "<strong>Solución:</strong> app full-stack que, a partir de una transcripción grabada con aviso a todas las personas, genera resumen, temas, decisiones, pendientes con responsable y fecha, y preguntas abiertas. Se puede editar, exportar a Markdown y guardar. Nunca graba llamadas: solo procesa material grabado con aviso.",
+        "solution": "<strong>Solución:</strong> app full-stack que, a partir de una transcripción grabada con aviso a todas las personas, genera resumen, temas, decisiones, pendientes con responsable y fecha, y preguntas abiertas. Incluye extracción por reglas, cubierta por 26 tests. Se puede editar, exportar a Markdown y guardar. Nunca graba llamadas: solo procesa material grabado con aviso.",
         "process": "<strong>Proceso:</strong> React + Vite en el frontend; Flask con SQLite local o Postgres en Supabase en el backend; transcripción con Groq Whisper large-v3-turbo; grabadora de escritorio en Electron; código público en GitHub",
         "status": "Proyecto público"
       },
       "athena": {
         "status": "Desplegado y funcional",
-        "headline": "<span class=\"num\">13</span><span class=\"cap\">comandos slash · actualizaciones automáticas</span>",
+        "headline": "<span class=\"num\">19</span><span class=\"cap\">comandos slash · overlay OBS opcional con lector local</span>",
         "problem": "<strong>Problema:</strong> los fans de Overwatch tienen que revisar manualmente la web oficial de Blizzard para enterarse de parches nuevos, y no hay forma rápida de consultar datos de héroes, mapas, perfiles o la tienda desde Discord.",
         "solution": "<strong>Solución:</strong> bot de Discord bilingüe (español/inglés) con 19 comandos slash que avisa parches, tienda y noticias de Overwatch y responde perfiles, rangos y meta. El extra es un overlay opcional para OBS: como Blizzard no expone el héroe en vivo, un lector local en Python reconoce el retrato en tu PC y actualiza el rol solo, sin grabar tu pantalla.",
         "evidenceTitle": "Cómo funciona",
@@ -177,17 +177,17 @@
         "page": "Ver la página del bot"
       },
       "aura": {
-        "status": "v1.3 · en prueba cerrada",
-        "headline": "<span class=\"num\">1.414</span><span class=\"cap\">tests · local primero, sin cuenta ni servidor</span>",
+        "status": "v1.4.0 · en prueba cerrada",
+        "headline": "<span class=\"num\">+1.400</span><span class=\"cap\">tests · local primero, sin cuenta ni servidor</span>",
         "problem": "<strong>Problema:</strong> quería una app de seguimiento de ciclo donde los datos de salud nunca salieran del teléfono y donde la predicción fuera honesta sobre su incertidumbre.",
-        "solution": "<strong>Solución:</strong> app Android en Flutter, sin cuenta, sin servidor y sin analítica: los datos viven en el teléfono y solo salen en un respaldo cifrado, en un archivo o, si la usuaria lo activa, en su propio Google Drive. Estima próximo período, ovulación y ventana fértil como un rango con nivel de confianza, y muestra la fase actual. La versión 1.3 suma modo embarazo, resumen en PDF para el médico, widget, tema oscuro y la app en inglés.",
+        "solution": "<strong>Solución:</strong> app Android en Flutter, sin cuenta, sin servidor y sin analítica: los datos viven en el teléfono y solo salen en un respaldo cifrado, en un archivo o, si la usuaria lo activa, en su propio Google Drive. Estima próximo período, ovulación y ventana fértil como un rango con nivel de confianza, y muestra la fase actual. La versión 1.4.0 incluye modo embarazo, resumen en PDF para el médico, widget, tema oscuro y la app en inglés.",
         "process": "<strong>Proceso:</strong> lógica de dominio pura (derivación de ciclos, predicción y planificación de notificaciones) separada de la interfaz y de la base de datos, validada con tests de fechas fijas y revisada con auditorías y pruebas manuales.",
         "evidenceTitle": "Qué hay detrás de la app",
         "evidence": [
           "<strong>Predicción con incertidumbre explícita.</strong> Promedio ponderado de los últimos 6 ciclos y un rango con confianza baja, media o alta; si pasan más de 60 días sin datos, avisa en vez de inventar una fecha.",
           "<strong>Ciclos derivados, no almacenados.</strong> Solo se guardan los días de sangrado, y un ciclo nuevo empieza tras 7 días de separación. Una única fuente de verdad: editar un día recalcula todo de forma consistente.",
           "<strong>Fechas sin errores de zona horaria.</strong> Cada día se guarda como texto yyyy-MM-dd y se opera en UTC; en Chile el cambio de hora ocurre a medianoche y la medianoche local a veces no existe.",
-          "<strong>Calidad más allá de los tests.</strong> 1.414 tests; las auditorías y las pruebas manuales destaparon errores que los tests iniciales no cubrían, y cada corrección quedó con su prueba."
+          "<strong>Calidad más allá de los tests.</strong> Más de 1.400 pruebas; las auditorías y las pruebas manuales destaparon errores que los tests iniciales no cubrían, y cada corrección quedó con su prueba."
         ],
         "page": "Ver ficha"
       },
@@ -244,8 +244,8 @@
       "conceptualTag": "curso",
       "limitedTag": "uso puntual",
       "langNative": "ES · Nativo",
-      "langEnglishTag": "EN · B2",
-      "langEnglishText": "Inglés en desarrollo continuo, cómodo leyendo documentación técnica y en comunicación escrita."
+      "langEnglishTag": "EN · B2 certificado",
+      "langEnglishText": "Inglés B2 certificado con EF SET (59/100), cómodo leyendo documentación técnica y en comunicación escrita."
     },
     "certifications": {
       "eyebrow": "// certificaciones",
@@ -254,7 +254,9 @@
       "item1Title": "Data Science · Power BI · Excel · IA · Gestión de Proyectos (Santander, 2025)",
       "item2Meta": "SENCE · 30 horas · 2025",
       "item2Title": "Diseño Web con HTML5 + CSS",
-      "item2Note": "Base técnica que usé para construir este mismo portafolio, no una competencia de desarrollo front-end independiente."
+      "item2Note": "Base técnica que usé para construir este mismo portafolio, no una competencia de desarrollo front-end independiente.",
+      "item3Meta": "EF SET · 59/100",
+      "item3Title": "Inglés B2 (certificado EF SET)"
     },
     "contact": {
       "eyebrow": "// contacto",
@@ -369,13 +371,13 @@
         "f8": "<strong>Generar un resumen en PDF para tu médico</strong> en el teléfono, con ciclos, síntomas, ánimo, embarazos y método anticonceptivo, y compartirlo desde el menú de Android.",
         "f9": "<strong>Ver tu ciclo en un widget</strong> de la pantalla de inicio: próximo período, día de período, días de atraso o semanas de embarazo. El ajuste de widget discreto oculta todos los datos.",
         "f10": "<strong>Usarla en español o en inglés</strong> (en inglés si tu teléfono está en inglés; si no, en español) y con tema claro, oscuro o el del sistema.",
-        "note": "Las funciones nuevas (modo embarazo, resumen en PDF, widget, tema oscuro, inglés, recordatorios de registro y de anticonceptivo, y estadísticas rediseñadas) ya están en la versión 1.3, en prueba cerrada en Google Play."
+        "note": "Las funciones nuevas (modo embarazo, resumen en PDF, widget, tema oscuro, inglés, recordatorios de registro y de anticonceptivo, y estadísticas rediseñadas) ya están en la versión 1.4.0, en prueba cerrada en Google Play."
       },
       "transparency": {
         "eyebrow": "Transparencia",
         "h2": "Lo que Aura es y lo que no",
         "t1": "<strong>No es un método anticonceptivo.</strong> Las fechas son estimaciones y pueden fallar.",
-        "t2": "<strong>Estado:</strong> versión 1.3 en prueba cerrada en Google Play. Solo Android; todavía no hay versión pública en la tienda.",
+        "t2": "<strong>Estado:</strong> versión 1.4.0 en prueba cerrada en Google Play. Solo Android; todavía no hay versión pública en la tienda.",
         "t3": "<strong>Es un proyecto personal de portafolio,</strong> en uso real, con el código abierto en GitHub.",
         "privacyLink": "Leer la política de privacidad",
         "repoLink": "Ver el repositorio",
@@ -390,13 +392,13 @@
         "req": "<strong>Requisitos y casos de uso:</strong> 19 funcionales y 15 no funcionales, con reglas de negocio y diagramas.",
         "arch": "<strong>Arquitectura y modelo de datos:</strong> capas, arranque, migraciones y formato de respaldo.",
         "priv": "<strong>Permisos y privacidad:</strong> qué sale del teléfono, modelo de amenazas y lo que Aura no protege.",
-        "qa": "<strong>Calidad y pruebas:</strong> estrategia, trazabilidad de requisito a prueba, 1.414 tests aprobados y brechas declaradas.",
+        "qa": "<strong>Calidad y pruebas:</strong> estrategia, trazabilidad de requisito a prueba, más de 1.400 pruebas aprobadas y brechas declaradas.",
         "dec": "<strong>Registro de decisiones:</strong> qué se decidió, por qué y a qué costo."
       },
       "inside": {
         "eyebrow": "Por dentro",
         "h2": "Cómo está construida",
-        "text": "Flutter y Dart con una base SQLite (drift). La lógica de ciclos, la predicción y los recordatorios viven en un dominio puro, separado de la interfaz y de la base de datos, y están cubiertos por 1.414 tests."
+        "text": "Flutter y Dart con una base SQLite (drift). La lógica de ciclos, la predicción y los recordatorios viven en un dominio puro, separado de la interfaz y de la base de datos, y están cubiertos por más de 1.400 pruebas."
       }
     },
     "store": {
@@ -472,7 +474,10 @@
         "f3": "<strong>Productos y stock:</strong> categorías, stock mínimo, lista de compras e inventario consultable desde el teléfono en la red local.",
         "f4": "<strong>Usuarios y turnos:</strong> acceso con PIN y roles de administrador o cajero, con cierre de turno que compara el efectivo esperado con el contado.",
         "f5": "<strong>Reportes claros:</strong> ventas por período, ganancia y margen, productos más vendidos y anulación de ventas con devolución de stock.",
-        "f6": "<strong>Datos locales:</strong> la información vive en el equipo del local, con respaldo automático diario y licencia verificable sin conexión."
+        "f6": "<strong>Datos locales:</strong> la información vive en el equipo del local, con respaldo automático diario y licencia verificable sin conexión.",
+        "f7": "<strong>Venta por peso y por monto:</strong> cobra un producto a granel por lo que pesa o por el monto que pide el cliente.",
+        "f8": "<strong>Fiados configurables y redondeo legal:</strong> ajusta los fiados a la forma de trabajar de tu local y cobra con el redondeo legal ya aplicado.",
+        "f9": "<strong>Multi-caja y actualización en un clic:</strong> varias cajas pueden trabajar conectadas y la app se actualiza con un clic. El estado real de multi-caja está en <a href=\"#transparencia\">Transparencia</a>."
       },
       "shots": {
         "eyebrow": "Capturas reales",
@@ -515,7 +520,8 @@
         "h2": "Lo que está probado y lo que no prometo todavía",
         "t1": "<strong>Multi-caja:</strong> está implementado y cubierto por pruebas automatizadas, pero su prueba completa en vivo con dos máquinas sigue pendiente; no lo vendo como verificado en terreno hasta hacerla.",
         "t2": "<strong>Boleta electrónica:</strong> es un módulo opcional. Su activación en producción depende de contratar un proveedor y completar el enrolamiento del local; no viene incluida en los precios de esta página.",
-        "t3": "<strong>Capturas:</strong> son pantallas reales de Mi POS, tomadas con datos demo. Ninguna muestra información del local cliente."
+        "t3": "<strong>Capturas:</strong> son pantallas reales de Mi POS, tomadas con datos demo. Ninguna muestra información del local cliente.",
+        "t4": "<strong>Versión y pruebas:</strong> la versión actual es la v0.2.25, desarrollada en Flet y con más de 2.800 pruebas automatizadas."
       },
       "final": {
         "h2": "¿Quieres ver si calza con tu local?",
@@ -600,7 +606,7 @@
       "inside": {
         "eyebrow": "Por dentro",
         "h2": "Cómo está construida",
-        "text": "Flutter y Dart, con Riverpod y una base SQLite (sqflite). Las 10 entidades siguen el mismo camino: pantalla, provider, repositorio y base de datos; los efectos secundarios, como programar recordatorios o limpiar archivos, viven en el provider. Más de 370 tests automatizados corren con GitHub Actions en cada push y pull request."
+        "text": "Flutter y Dart, con Riverpod y una base SQLite (sqflite). Las 10 entidades siguen el mismo camino: pantalla, provider, repositorio y base de datos; los efectos secundarios, como programar recordatorios o limpiar archivos, viven en el provider. En total hay 14 repositories. Más de 370 tests automatizados, en 70 archivos, corren con GitHub Actions en cada push y pull request."
       }
     }
   },
@@ -699,10 +705,10 @@
         "meta": "Freelance project · Nov 2025 - now",
         "title": "Freelance Developer — Mi POS, delivered to a real client",
         "bullets": [
-          "Gathered requirements directly with the client and built the whole system: a desktop point of sale (Python, PySide6, SQLite) with open tickets, products, stock control and daily cash reports.",
+          "Gathered requirements directly with the client and built the whole system: a desktop point of sale (Python, Flet, SQLite) with open tickets, products, stock control and daily cash reports.",
           "Defined business rules so no information is lost: soft deletion of products with sales history, stock deducted in the same transaction as the payment, and sales with negative stock allowed with a warning instead of blocked.",
           "Kept the business logic separate from the UI with risk-driven test coverage: on the paths where a bug costs money (payments, reports, history), with explicit reasoning for what is left untested and why.",
-          "Migrated the interface to Flet, with 720 tests, reports, 6 themes and a Windows package tested live. Added multi-register support: Flask API on Register 1 and client mode, covered by automated tests; the full live test with two machines is still pending.",
+          "Took the app to v0.2.25 on Flet, with 2,800+ tests: sales by weight and by amount, configurable store credit, legal cash rounding and one-click updates. Added multi-register support: Flask API on Register 1 and client mode, covered by automated tests; the full live test with two machines is still pending.",
           "Delivered the app ready to install (PyInstaller) and provide ongoing support to the client."
         ]
       },
@@ -721,13 +727,13 @@
       "frontend": "Frontend",
       "backend": "Backend",
       "petpal": {
-        "headline": "<span class=\"num\">+370</span><span class=\"cap\">automated tests</span>",
+        "headline": "<span class=\"num\">370+</span><span class=\"cap\">automated tests across 70 files · 14 repositories</span>",
         "evidenceTitle": "Behind the number",
         "evidence": [
-          "<strong>370+ tests across 68 files.</strong> There are tests for models, repositories, providers and services, plus widget tests on key screens, so a change that breaks something shows up right away.",
+          "<strong>370+ tests across 70 files.</strong> There are tests for models, repositories, providers and services, plus widget tests on key screens, so a change that breaks something shows up right away.",
           "<strong>CI on every push and pull request.</strong> GitHub Actions runs flutter analyze and flutter test, with a real SQLite installed on the runner instead of a simulation.",
           "<strong>250 notifications with no repeated IDs.</strong> A test schedules 250 reminders at once (25 medications × 2 times × 5 days) and checks that none repeats an ID: if two share one, one overwrites the other and the alert is lost. The app had that bug once.",
-          "<strong>Riverpod across all 10 entities.</strong> Each one follows the path screen, provider, repository and database, and that logic is tested without opening the app."
+          "<strong>Riverpod across all 10 entities, with 14 repositories.</strong> Each one follows the path screen, provider, repository and database, and that logic is tested without opening the app."
         ],
         "status": "CI on every push",
         "problem": "<strong>Problem:</strong> pet owners lose track of vaccines, treatments, and vet checkups — information that ends up scattered across paper records, messages, and memory, especially with more than one pet.",
@@ -738,7 +744,7 @@
       "appsLink": "See all apps",
       "finance": {
         "title": "Personal finance platform",
-        "headline": "Decoupled REST API",
+        "headline": "<span class=\"num\">47</span><span class=\"cap\">endpoints in a REST API · 10 MySQL tables</span>",
         "status": "Degree project · approved",
         "meta": "Capstone project · Mar – Jul 2025",
         "problem": "<strong>Problem:</strong> manually tracking personal income and expenses is error-prone and hard to visualize.",
@@ -749,7 +755,7 @@
         "headline": "Real client, delivered",
         "meta": "Delivered to a real client · with ongoing support",
         "problem": "<strong>Problem:</strong> small businesses need a simple point-of-sale system, without the overhead of a full commercial platform.",
-        "solution": "<strong>Solution:</strong> a generic desktop point of sale for any business (grocery shops, supermarkets, bottle shops, cafés and more). It started for a craft brewery in Python + PySide6 + SQLite, and is now migrated to Flet with 720 tests, reports, 6 themes, Windows packaging tested live and multi-register support (Flask API on Register 1 + client mode, covered by automated tests; its full live test with two machines is still pending).",
+        "solution": "<strong>Solution:</strong> a generic desktop point of sale for any business (grocery shops, supermarkets, bottle shops, cafés and more). It started for a craft brewery and is now a Python + Flet + SQLite app (v0.2.25) with 2,800+ tests: sales by weight and by amount, configurable store credit, legal cash rounding, reports, 6 themes, one-click updates and multi-register support (Flask API on Register 1 + client mode, covered by automated tests; its full live test with two machines is still pending).",
         "process": "<strong>Process:</strong> risk-driven test coverage, with explicit reasoning for what was deliberately left untested · Delivered to a real client, with ongoing support",
         "status": "Delivered to client",
         "page": "View the Mi POS page"
@@ -764,13 +770,13 @@
       "minuta": {
         "headline": "Meeting notes from a transcript",
         "problem": "<strong>Problem:</strong> taking minutes by hand takes attention away from the people who should be taking part in the meeting.",
-        "solution": "<strong>Solution:</strong> a full-stack app that, from a recorded transcript with notice to everyone, generates a summary, topics, decisions, action items with owner and date, and open questions. You can edit it, export it to Markdown and save it. It never records calls: it only processes recorded material shared with notice.",
+        "solution": "<strong>Solution:</strong> a full-stack app that, from a recorded transcript with notice to everyone, generates a summary, topics, decisions, action items with owner and date, and open questions. It includes rule-based extraction, covered by 26 tests. You can edit it, export it to Markdown and save it. It never records calls: it only processes recorded material shared with notice.",
         "process": "<strong>Process:</strong> React + Vite on the frontend; Flask with local SQLite or Postgres on Supabase on the backend; transcription with Groq Whisper large-v3-turbo; Electron desktop recorder; public code on GitHub",
         "status": "Public project"
       },
       "athena": {
         "status": "Deployed and live",
-        "headline": "<span class=\"num\">13</span><span class=\"cap\">slash commands · automatic updates</span>",
+        "headline": "<span class=\"num\">19</span><span class=\"cap\">slash commands · optional OBS overlay with a local reader</span>",
         "problem": "<strong>Problem:</strong> Overwatch fans must manually check Blizzard's website for patch notes, and there's no quick way to query hero data, maps, player profiles or the item shop from Discord.",
         "solution": "<strong>Solution:</strong> a bilingual (Spanish/English) Discord bot with 19 slash commands that posts Overwatch patch notes, shop and news, and answers profiles, ranks and meta. The extra is an optional OBS overlay: since Blizzard does not expose the live hero, a local Python reader recognizes the portrait on your PC and updates the role by itself, without recording your screen.",
         "evidenceTitle": "How it works",
@@ -782,17 +788,17 @@
         "page": "See the bot repository"
       },
       "aura": {
-        "status": "v1.3 · in closed testing",
-        "headline": "<span class=\"num\">1,414</span><span class=\"cap\">tests · local-first, no account or server</span>",
+        "status": "v1.4.0 · in closed testing",
+        "headline": "<span class=\"num\">1,400+</span><span class=\"cap\">tests · local-first, no account or server</span>",
         "problem": "<strong>Problem:</strong> I wanted a cycle-tracking app where health data never leaves the phone and where predictions are honest about their uncertainty.",
-        "solution": "<strong>Solution:</strong> an Android app in Flutter with no account, no server and no analytics: data lives on the phone and only leaves in an encrypted backup, as a file or, if the user turns it on, in their own Google Drive. It estimates the next period, ovulation and fertile window as a range with a confidence level, and shows the current phase. Version 1.3 adds pregnancy mode, a PDF summary for the doctor, a widget, dark theme and English.",
+        "solution": "<strong>Solution:</strong> an Android app in Flutter with no account, no server and no analytics: data lives on the phone and only leaves in an encrypted backup, as a file or, if the user turns it on, in their own Google Drive. It estimates the next period, ovulation and fertile window as a range with a confidence level, and shows the current phase. Version 1.4.0 includes pregnancy mode, a PDF summary for the doctor, a widget, dark theme and English.",
         "process": "<strong>Process:</strong> pure domain logic (cycle derivation, prediction and notification planning) kept separate from the UI and the database, validated with fixed-date tests and reviewed through audits and manual testing.",
         "evidenceTitle": "Behind the app",
         "evidence": [
           "<strong>Prediction with explicit uncertainty.</strong> A weighted average of the last 6 cycles and a range with low, medium or high confidence; after more than 60 days without data it says so instead of inventing a date.",
           "<strong>Derived cycles, not stored.</strong> Only bleeding days are saved, and a new cycle starts after a 7-day gap. A single source of truth: editing one day recomputes everything consistently.",
           "<strong>No time-zone bugs.</strong> Each day is stored as yyyy-MM-dd text and handled in UTC; in Chile the DST change happens at midnight, so local midnight sometimes doesn't exist.",
-          "<strong>Quality beyond the tests.</strong> 1,414 tests; audits and manual testing found bugs the initial tests had missed, and each fix came with a regression test."
+          "<strong>Quality beyond the tests.</strong> More than 1,400 tests; audits and manual testing found bugs the initial tests had missed, and each fix came with a regression test."
         ],
         "page": "View details"
       },
@@ -849,8 +855,8 @@
       "conceptualTag": "coursework",
       "limitedTag": "limited use",
       "langNative": "ES · Native",
-      "langEnglishTag": "EN · B2",
-      "langEnglishText": "Continuously improving my English, comfortable reading technical docs and communicating in writing."
+      "langEnglishTag": "EN · Certified B2",
+      "langEnglishText": "B2 English certified by EF SET (59/100), comfortable reading technical docs and communicating in writing."
     },
     "certifications": {
       "eyebrow": "// certifications",
@@ -859,7 +865,9 @@
       "item1Title": "Data Science · Power BI · Excel · AI · Project Management (Santander, 2025)",
       "item2Meta": "SENCE · 30 hours · 2025",
       "item2Title": "Web Design with HTML5 + CSS",
-      "item2Note": "The technical foundation I used to build this very portfolio, not a standalone front-end development competency."
+      "item2Note": "The technical foundation I used to build this very portfolio, not a standalone front-end development competency.",
+      "item3Meta": "EF SET · 59/100",
+      "item3Title": "English B2 (EF SET certificate)"
     },
     "contact": {
       "eyebrow": "// contact",
@@ -974,13 +982,13 @@
         "f8": "<strong>Create a PDF summary for your doctor</strong> on the phone, with cycles, symptoms, mood, pregnancies and birth-control method, and share it from Android's share menu.",
         "f9": "<strong>See your cycle in a widget</strong> on the home screen: next period, period day, days late or pregnancy weeks. The discreet widget setting hides all data.",
         "f10": "<strong>Use it in Spanish or English</strong> (English if your phone is in English, Spanish otherwise) and with a light, dark or system theme.",
-        "note": "The new features (pregnancy mode, PDF summary, widget, dark theme, English, logging and birth-control reminders, and the redesigned statistics) are already in version 1.3, in closed testing on Google Play."
+        "note": "The new features (pregnancy mode, PDF summary, widget, dark theme, English, logging and birth-control reminders, and the redesigned statistics) are already in version 1.4.0, in closed testing on Google Play."
       },
       "transparency": {
         "eyebrow": "Transparency",
         "h2": "What Aura is and what it isn't",
         "t1": "<strong>It is not a contraceptive method.</strong> Dates are estimates and can be wrong.",
-        "t2": "<strong>Status:</strong> version 1.3 in closed testing on Google Play. Android only; there is no public store release yet.",
+        "t2": "<strong>Status:</strong> version 1.4.0 in closed testing on Google Play. Android only; there is no public store release yet.",
         "t3": "<strong>It is a personal portfolio project,</strong> in real use, with the code open on GitHub.",
         "privacyLink": "Read the privacy policy",
         "repoLink": "View the repository",
@@ -995,13 +1003,13 @@
         "req": "<strong>Requirements and use cases:</strong> 19 functional and 15 non-functional, with business rules and diagrams.",
         "arch": "<strong>Architecture and data model:</strong> layers, startup, migrations and backup format.",
         "priv": "<strong>Permissions and privacy:</strong> what leaves the phone, threat model and what Aura does not protect.",
-        "qa": "<strong>Quality and testing:</strong> strategy, requirement-to-test traceability, 1,414 passing tests and declared gaps.",
+        "qa": "<strong>Quality and testing:</strong> strategy, requirement-to-test traceability, more than 1,400 passing tests and declared gaps.",
         "dec": "<strong>Decision log:</strong> what was decided, why and at what cost."
       },
       "inside": {
         "eyebrow": "Under the hood",
         "h2": "How it's built",
-        "text": "Flutter and Dart with a SQLite database (drift). Cycle logic, prediction and reminders live in a pure domain layer, separate from the UI and the database, and are covered by 1,414 tests."
+        "text": "Flutter and Dart with a SQLite database (drift). Cycle logic, prediction and reminders live in a pure domain layer, separate from the UI and the database, and are covered by more than 1,400 tests."
       }
     },
     "store": {
@@ -1077,7 +1085,10 @@
         "f3": "<strong>Products and stock:</strong> categories, minimum stock, a shopping list and inventory you can check from a phone on the local network.",
         "f4": "<strong>Users and shifts:</strong> PIN access with administrator or cashier roles, plus shift closing that compares expected cash with counted cash.",
         "f5": "<strong>Clear reports:</strong> sales by period, profit and margin, top-selling products, and sale cancellation that returns stock.",
-        "f6": "<strong>Local data:</strong> information lives on the shop's computer, with automatic daily backup and a license that can be verified offline."
+        "f6": "<strong>Local data:</strong> information lives on the shop's computer, with automatic daily backup and a license that can be verified offline.",
+        "f7": "<strong>Sales by weight and by amount:</strong> charge for a loose product by what it weighs or by the amount the customer asks for.",
+        "f8": "<strong>Configurable store credit and legal rounding:</strong> set up store credit the way your shop works and check out with legal rounding already applied.",
+        "f9": "<strong>Multiple registers and one-click updates:</strong> several registers can work connected, and the app updates with one click. The real status of multi-register support is under <a href=\"#transparencia\">Transparency</a>."
       },
       "shots": {
         "eyebrow": "Real screenshots",
@@ -1120,7 +1131,8 @@
         "h2": "What is proven, and what I am not promising yet",
         "t1": "<strong>Multiple registers:</strong> implemented and covered by automated tests, but the complete live test with two machines is still pending; I will not sell it as field-verified until that test is done.",
         "t2": "<strong>Electronic receipts:</strong> an optional module. Production activation depends on contracting a provider and completing the shop's enrollment; it is not included in the prices on this page.",
-        "t3": "<strong>Screenshots:</strong> real Mi POS screens captured with demo data. None shows the client shop's information."
+        "t3": "<strong>Screenshots:</strong> real Mi POS screens captured with demo data. None shows the client shop's information.",
+        "t4": "<strong>Version and tests:</strong> the current version is v0.2.25, built with Flet and covered by more than 2,800 automated tests."
       },
       "final": {
         "h2": "Want to see whether it fits your shop?",
@@ -1205,7 +1217,7 @@
       "inside": {
         "eyebrow": "Under the hood",
         "h2": "How it's built",
-        "text": "Flutter and Dart, with Riverpod and a SQLite database (sqflite). All 10 entities follow the same path: screen, provider, repository and database; side effects, such as scheduling reminders or cleaning up files, live in the provider. More than 370 automated tests run on GitHub Actions on every push and pull request."
+        "text": "Flutter and Dart, with Riverpod and a SQLite database (sqflite). All 10 entities follow the same path: screen, provider, repository and database; side effects, such as scheduling reminders or cleaning up files, live in the provider. There are 14 repositories in total. More than 370 automated tests, across 70 files, run on GitHub Actions on every push and pull request."
       }
     }
   }
