@@ -1,8 +1,8 @@
 {
   "es": {
     "meta": {
-      "title": "Sofía Menzel — Desarrollo de software, QA y Análisis funcional",
-      "description": "Portafolio de Sofía Menzel, Ingeniera en Ejecución Informática. Construyo, pruebo y documento software que se usa de verdad: apps móviles, web y de escritorio, automatización y análisis funcional."
+      "title": "Sofía Menzel — Ingeniera en Ejecución Informática en Chile",
+      "description": "Ingeniera en Ejecución Informática (PUCV) en Melipilla, Chile. Busco mi primer empleo formal en TI: análisis funcional, QA o backend. Proyectos con evidencia y CV."
     },
     "skipLink": "Saltar al contenido",
     "nav": {
@@ -18,7 +18,7 @@
       "ariaLabel": "Navegación principal"
     },
     "hero": {
-      "badge": "Buscando oportunidad. Remoto o híbrido, en Viña del Mar, Valparaíso y Santiago.",
+      "badge": "Vivo en Melipilla, Chile. Busco mi primer empleo formal en TI: remoto, o híbrido en Santiago/Providencia.",
       "role": "Ingeniera en Ejecución Informática. Construyo, pruebo y documento software que se usa de verdad.",
       "viewProjects": "Ver proyectos",
       "getInTouch": "Hablemos",
@@ -89,14 +89,15 @@
       "eyebrow": "// experiencia",
       "h2": "Trayectoria",
       "roleMeta": "Práctica profesional · Ene – Feb 2025",
+      "roleTitle": "Practicante en Desarrollo de Sistemas — Dental Laval Ltda.",
       "pos": {
         "meta": "Proyecto freelance · Nov 2025 – hoy",
-        "title": "Mi POS",
+        "title": "Desarrolladora freelance — Mi POS, entregado a cliente real",
         "bullets": [
           "Levanté los requisitos directamente con el cliente y desarrollé el sistema completo: un punto de venta de escritorio (Python, PySide6, SQLite) con tickets abiertos, productos, control de stock y reportes de caja diaria.",
           "Definí reglas de negocio para no perder información: baja lógica de productos con historial, descuento de stock en la misma transacción del cobro y venta con stock negativo con aviso en vez de bloqueo.",
           "Separé la lógica de negocio de la interfaz con cobertura de tests dirigida por riesgo de negocio: en las rutas donde un error cuesta dinero (cobro, reportes, historial), con criterio explícito de qué no se testea y por qué.",
-          "Migré la interfaz a Flet, con 720 tests, reportes, 6 temas y empaquetado para Windows probado en vivo. Sumé multi-caja: API Flask en la Caja 1 y modo cliente, con venta desde el cliente y reconexión probadas en vivo.",
+          "Migré la interfaz a Flet, con 720 tests, reportes, 6 temas y empaquetado para Windows probado en vivo. Sumé multi-caja: API Flask en la Caja 1 y modo cliente, cubiertos por pruebas automatizadas; la prueba completa en vivo con dos máquinas sigue pendiente.",
           "Entregué la app lista para instalar (PyInstaller) y doy soporte al cliente."
         ]
       },
@@ -143,7 +144,7 @@
         "headline": "Cliente real, entregado",
         "meta": "Entregado a cliente real · con soporte",
         "problem": "<strong>Problema:</strong> negocios pequeños necesitan un punto de venta simple, sin la complejidad de un sistema comercial.",
-        "solution": "<strong>Solución:</strong> punto de venta de escritorio genérico para cualquier negocio (almacenes, supermercados, botillerías, cafeterías y más). Nació para una cervecería artesanal en Python + PySide6 + SQLite, y hoy está migrado a Flet con 720 tests, reportes, 6 temas, empaquetado para Windows probado en vivo y multi-caja (API Flask en la Caja 1 + modo cliente, probada en vivo con venta desde el cliente).",
+        "solution": "<strong>Solución:</strong> punto de venta de escritorio genérico para cualquier negocio (almacenes, supermercados, botillerías, cafeterías y más). Nació para una cervecería artesanal en Python + PySide6 + SQLite, y hoy está migrado a Flet con 720 tests, reportes, 6 temas, empaquetado para Windows probado en vivo y multi-caja (API Flask en la Caja 1 + modo cliente, cubierta por pruebas automatizadas; su prueba completa en vivo con dos máquinas sigue pendiente).",
         "process": "<strong>Proceso:</strong> cobertura de tests dirigida por riesgo de negocio, con criterio explícito de qué NO testear y por qué · Entregado a cliente real, con soporte",
         "status": "Entregado a cliente",
         "page": "Ver página de Mi POS"
@@ -209,9 +210,9 @@
       "jobtracker": {
         "status": "850+ tests",
         "chipAi": "Groq IA",
-        "headline": "<span class=\"num\">10.314</span><span class=\"cap\">ofertas reunidas en 14 fuentes</span>",
-        "problem": "<strong>Problema:</strong> buscar a mano en 14 portales es repetitivo, y la mayoría de los avisos no sirve para un perfil junior (prácticas, exigencia de 2 o más años, cargos comerciales con la palabra “desarrollador”).",
-        "solution": "<strong>Solución:</strong> una aplicación local en Python que junta 14 fuentes, clasifica cada oferta con reglas explícitas según mi perfil y usa IA (Groq) para estimar la compatibilidad (0–100) y marcar alertas. Incluye tablero Kanban de postulaciones, métricas de conversión y respaldos diarios verificados.",
+        "headline": "<span class=\"num\">15.539</span><span class=\"cap\">ofertas reunidas en 15 fuentes, a diciembre de 2026</span>",
+        "problem": "<strong>Problema:</strong> buscar a mano en 15 portales es repetitivo, y la mayoría de los avisos no sirve para un perfil junior (prácticas, exigencia de 2 o más años, cargos comerciales con la palabra “desarrollador”).",
+        "solution": "<strong>Solución:</strong> una aplicación local en Python que junta 15 fuentes, clasifica cada oferta con reglas explícitas según mi perfil y usa IA (Groq) para estimar la compatibilidad (0–100) y marcar alertas. Incluye tablero Kanban de postulaciones, métricas de conversión y respaldos diarios verificados.",
         "process": "<strong>Proceso:</strong> reglas auditables y deterministas (cada descarte tiene una razón legible), 9 corridas completas de 6 a 8 minutos, y construcción por fases con pruebas, respaldo verificado y reversión lista antes de desplegar.",
         "credit": "<strong>Qué es mío y qué no:</strong> Indeed y Glassdoor se obtienen con la librería JobSpy (MIT, © Cullen Watson), usada como dependencia sin modificar su código. La IA usa Groq (qwen3.8-27b) como API externa. Los lectores de los portales chilenos, el clasificador, la base de datos, el servidor, el tablero, los respaldos y la integración de IA los escribí yo. Parte de la idea de Jobbi, mi app anterior de seguimiento de postulaciones, pero es un proyecto distinto.",
         "evidenceTitle": "Qué hay detrás del número",
@@ -605,8 +606,8 @@
   },
   "en": {
     "meta": {
-      "title": "Sofía Menzel — Software Development, QA and Functional Analysis",
-      "description": "Portfolio of Sofía Menzel, Computer Systems Engineer. I build, test and document software that people actually use: mobile, web and desktop apps, automation and functional analysis."
+      "title": "Sofía Menzel — Computer Systems Engineer in Chile",
+      "description": "Computer Systems Engineer (PUCV) based in Melipilla, Chile. Looking for my first formal IT job: functional analysis, QA or backend. Projects with evidence and CV."
     },
     "skipLink": "Skip to content",
     "nav": {
@@ -622,7 +623,7 @@
       "ariaLabel": "Main navigation"
     },
     "hero": {
-      "badge": "Open to work. Remote or hybrid, in Viña del Mar, Valparaíso and Santiago.",
+      "badge": "Based in Melipilla, Chile. Looking for my first formal IT job: remote, or hybrid in Santiago/Providencia.",
       "role": "Computer Systems Engineer. I build, test and document software that people actually use.",
       "viewProjects": "View projects",
       "getInTouch": "Let's talk",
@@ -693,14 +694,15 @@
       "eyebrow": "// experience",
       "h2": "Track record",
       "roleMeta": "Professional internship · Jan – Feb 2025",
+      "roleTitle": "Systems Development Intern — Dental Laval Ltda.",
       "pos": {
         "meta": "Freelance project · Nov 2025 - now",
-        "title": "Mi POS",
+        "title": "Freelance Developer — Mi POS, delivered to a real client",
         "bullets": [
           "Gathered requirements directly with the client and built the whole system: a desktop point of sale (Python, PySide6, SQLite) with open tickets, products, stock control and daily cash reports.",
           "Defined business rules so no information is lost: soft deletion of products with sales history, stock deducted in the same transaction as the payment, and sales with negative stock allowed with a warning instead of blocked.",
           "Kept the business logic separate from the UI with risk-driven test coverage: on the paths where a bug costs money (payments, reports, history), with explicit reasoning for what is left untested and why.",
-          "Migrated the interface to Flet, with 720 tests, reports, 6 themes and a Windows package tested live. Added multi-register support: Flask API on Register 1 and client mode, with selling from the client and reconnection tested live.",
+          "Migrated the interface to Flet, with 720 tests, reports, 6 themes and a Windows package tested live. Added multi-register support: Flask API on Register 1 and client mode, covered by automated tests; the full live test with two machines is still pending.",
           "Delivered the app ready to install (PyInstaller) and provide ongoing support to the client."
         ]
       },
@@ -747,7 +749,7 @@
         "headline": "Real client, delivered",
         "meta": "Delivered to a real client · with ongoing support",
         "problem": "<strong>Problem:</strong> small businesses need a simple point-of-sale system, without the overhead of a full commercial platform.",
-        "solution": "<strong>Solution:</strong> a generic desktop point of sale for any business (grocery shops, supermarkets, bottle shops, cafés and more). It started for a craft brewery in Python + PySide6 + SQLite, and is now migrated to Flet with 720 tests, reports, 6 themes, Windows packaging tested live and multi-register support (Flask API on Register 1 + client mode, tested live with a sale from the client).",
+        "solution": "<strong>Solution:</strong> a generic desktop point of sale for any business (grocery shops, supermarkets, bottle shops, cafés and more). It started for a craft brewery in Python + PySide6 + SQLite, and is now migrated to Flet with 720 tests, reports, 6 themes, Windows packaging tested live and multi-register support (Flask API on Register 1 + client mode, covered by automated tests; its full live test with two machines is still pending).",
         "process": "<strong>Process:</strong> risk-driven test coverage, with explicit reasoning for what was deliberately left untested · Delivered to a real client, with ongoing support",
         "status": "Delivered to client",
         "page": "View the Mi POS page"
@@ -813,9 +815,9 @@
       "jobtracker": {
         "status": "850+ tests",
         "chipAi": "Groq AI",
-        "headline": "<span class=\"num\">10,314</span><span class=\"cap\">job listings gathered from 14 sources</span>",
-        "problem": "<strong>Problem:</strong> searching 14 job boards by hand is repetitive, and most listings don't fit a junior profile (internships, 2+ years required, sales roles that use the word “developer”).",
-        "solution": "<strong>Solution:</strong> a local Python app that gathers 14 sources, classifies every listing with explicit rules based on my profile, and uses AI (Groq) to score each listing's fit (0–100) and flag red flags. Includes a Kanban board for applications, conversion metrics and verified daily backups.",
+        "headline": "<span class=\"num\">15,539</span><span class=\"cap\">job listings gathered from 15 sources, as of December 2026</span>",
+        "problem": "<strong>Problem:</strong> searching 15 job boards by hand is repetitive, and most listings don't fit a junior profile (internships, 2+ years required, sales roles that use the word “developer”).",
+        "solution": "<strong>Solution:</strong> a local Python app that gathers 15 sources, classifies every listing with explicit rules based on my profile, and uses AI (Groq) to score each listing's fit (0–100) and flag red flags. Includes a Kanban board for applications, conversion metrics and verified daily backups.",
         "process": "<strong>Process:</strong> auditable, deterministic rules (every discard has a readable reason), 9 full runs of 6 to 8 minutes, and phased development with tests, a verified backup and a rollback ready before each deployment.",
         "credit": "<strong>What is mine and what isn't:</strong> Indeed and Glassdoor come from the JobSpy library (MIT, © Cullen Watson), used as a dependency without modifying its code. The AI uses Groq (qwen3.8-27b) as an external API. The Chilean job-board readers, the classifier, the database, the server, the board, the backups and the AI integration are my own code. It grew out of the idea behind Jobbi, my earlier application-tracking app, but it is a different project.",
         "evidenceTitle": "Behind the number",
