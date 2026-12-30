@@ -26,13 +26,13 @@
 <meta property="og:url" content="https://portafolio-web-theta-coral.vercel.app/apps/petpal/">
 <meta property="og:title" content="PetPal — La salud de tus mascotas, en un solo lugar · Sofía Menzel">
 <meta property="og:description" content="PetPal es una app móvil para llevar el historial de salud de tus mascotas: vacunas, medicación, desparasitación, peso y signos vitales, con recordatorios confiables y ficha clínica en PDF. En desarrollo, para Android.">
-<meta property="og:image" content="https://portafolio-web-theta-coral.vercel.app/assets/petpal/og.jpg">
+<meta property="og:image" content="https://portafolio-web-theta-coral.vercel.app/assets/petpal/og.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="PetPal — La salud de tus mascotas, en un solo lugar · Sofía Menzel">
 <meta name="twitter:description" content="PetPal es una app móvil para llevar el historial de salud de tus mascotas: vacunas, medicación, desparasitación, peso y signos vitales, con recordatorios confiables y ficha clínica en PDF. En desarrollo, para Android.">
-<meta name="twitter:image" content="https://portafolio-web-theta-coral.vercel.app/assets/petpal/og.jpg">
+<meta name="twitter:image" content="https://portafolio-web-theta-coral.vercel.app/assets/petpal/og.jpg?v=2">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='26' fill='%233B2230'/%3E%3Ctext x='46' y='64' font-family='Arial, Helvetica, sans-serif' font-size='38' font-weight='800' fill='%23F7EEEB' text-anchor='middle'%3ESM%3C/text%3E%3Ccircle cx='78' cy='78' r='15' fill='%23D6A84A' stroke='%233B2230' stroke-width='6'/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -113,6 +113,24 @@ h1{
 @keyframes rise{ to{ opacity:1; transform:none; } }
 @keyframes riseTilt{ from{ opacity:0; transform:translateY(16px) rotate(-6deg); } to{ opacity:1; transform:rotate(-6deg); } }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://portafolio-web-theta-coral.vercel.app/apps/petpal/#app",
+  "name": "PetPal",
+  "url": "https://portafolio-web-theta-coral.vercel.app/apps/petpal/",
+  "description": "App móvil para llevar el historial de salud de tus mascotas, con recordatorios y ficha clínica en PDF. En desarrollo; aún no está en tiendas.",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "Android",
+  "author": {
+    "@type": "Person",
+    "@id": "https://portafolio-web-theta-coral.vercel.app/#sofia",
+    "name": "Sofía Menzel",
+    "url": "https://portafolio-web-theta-coral.vercel.app/"
+  }
+}
+</script>
 </head>
 <body>
 
@@ -226,7 +244,7 @@ h1{
   <section id="por-dentro" class="section wrap">
     <p class="eyebrow" data-i18n="petpalPage.inside.eyebrow">Por dentro</p>
     <h2 data-i18n="petpalPage.inside.h2">Cómo está construida</h2>
-    <p class="inside-text" data-i18n="petpalPage.inside.text">Flutter y Dart, con Riverpod y una base SQLite (sqflite). Las 10 entidades siguen el mismo camino: pantalla, provider, repositorio y base de datos; los efectos secundarios, como programar recordatorios o limpiar archivos, viven en el provider. Más de 370 tests automatizados corren con GitHub Actions en cada push y pull request.</p>
+    <p class="inside-text" data-i18n="petpalPage.inside.text">Flutter y Dart, con Riverpod y una base SQLite (sqflite). Las 10 entidades siguen el mismo camino: pantalla, provider, repositorio y base de datos; los efectos secundarios, como programar recordatorios o limpiar archivos, viven en el provider. En total hay 14 repositories. Más de 370 tests automatizados, en 70 archivos, corren con GitHub Actions en cada push y pull request.</p>
     <div class="link-row">
       <a href="/#projects" class="btn btn-ghost" data-i18n="petpalPage.transparency.backLink">Volver a los proyectos</a>
     </div>

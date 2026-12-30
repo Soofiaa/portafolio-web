@@ -80,6 +80,7 @@ h1{
   background:var(--card-bg); border:1px solid var(--card-border); border-radius:var(--radius-lg);
   padding:28px; color:var(--ink-soft);
 }
+.feature a{ color:var(--accent); font-weight:600; }
 .feature strong{ display:block; font-family:var(--font-display); font-size:1.22rem; line-height:1.15; color:var(--ink); margin-bottom:10px; }
 
 .shots{ list-style:none; margin:0; padding:0; display:grid; gap:24px; grid-template-columns:1fr; align-items:start; }
@@ -147,6 +148,25 @@ h1{
 }
 @keyframes rise{ to{ opacity:1; transform:none; } }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://portafolio-web-theta-coral.vercel.app/apps/mi-pos/#app",
+  "name": "Mi POS",
+  "url": "https://portafolio-web-theta-coral.vercel.app/apps/mi-pos/",
+  "description": "Punto de venta de escritorio para locales en Chile, con venta por peso y por monto, fiados configurables y redondeo legal. Entregado a un cliente real, con soporte.",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Windows",
+  "softwareVersion": "0.2.25",
+  "author": {
+    "@type": "Person",
+    "@id": "https://portafolio-web-theta-coral.vercel.app/#sofia",
+    "name": "Sofía Menzel",
+    "url": "https://portafolio-web-theta-coral.vercel.app/"
+  }
+}
+</script>
 </head>
 <body>
 
@@ -219,6 +239,9 @@ h1{
       <li class="feature" data-i18n-html="miposPage.features.f4"><strong>Usuarios y turnos:</strong> acceso con PIN y roles de administrador o cajero, con cierre de turno que compara el efectivo esperado con el contado.</li>
       <li class="feature" data-i18n-html="miposPage.features.f5"><strong>Reportes claros:</strong> ventas por período, ganancia y margen, productos más vendidos y anulación de ventas con devolución de stock.</li>
       <li class="feature" data-i18n-html="miposPage.features.f6"><strong>Datos locales:</strong> la información vive en el equipo del local, con respaldo automático diario y licencia verificable sin conexión.</li>
+      <li class="feature" data-i18n-html="miposPage.features.f7"><strong>Venta por peso y por monto:</strong> cobra un producto a granel por lo que pesa o por el monto que pide el cliente.</li>
+      <li class="feature" data-i18n-html="miposPage.features.f8"><strong>Fiados configurables y redondeo legal:</strong> ajusta los fiados a la forma de trabajar de tu local y cobra con el redondeo legal ya aplicado.</li>
+      <li class="feature" data-i18n-html="miposPage.features.f9"><strong>Multi-caja y actualización en un clic:</strong> varias cajas pueden trabajar conectadas y la app se actualiza con un clic. El estado real de multi-caja está en <a href="#transparencia">Transparencia</a>.</li>
     </ul>
   </section>
 
@@ -288,6 +311,7 @@ h1{
       <li data-i18n-html="miposPage.transparency.t1"><strong>Multi-caja:</strong> está implementado y cubierto por pruebas automatizadas, pero su prueba completa en vivo con dos máquinas sigue pendiente; no lo vendo como verificado en terreno hasta hacerla.</li>
       <li data-i18n-html="miposPage.transparency.t2"><strong>Boleta electrónica:</strong> es un módulo opcional. Su activación en producción depende de contratar un proveedor y completar el enrolamiento del local; no viene incluida en los precios de esta página.</li>
       <li data-i18n-html="miposPage.transparency.t3"><strong>Capturas:</strong> son pantallas reales de Mi POS, tomadas con datos demo. Ninguna muestra información del local cliente.</li>
+      <li data-i18n-html="miposPage.transparency.t4"><strong>Versión y pruebas:</strong> la versión actual es la v0.2.25, desarrollada en Flet y con más de 2.800 pruebas automatizadas.</li>
     </ul>
   </section>
 

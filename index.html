@@ -39,18 +39,71 @@
 <link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/shared.css">
-<link rel="stylesheet" href="assets/home.css?v=20261209d">
+<link rel="stylesheet" href="assets/home.css?v=20261230a">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Sofía Menzel",
-  "jobTitle": "Ingeniera en Ejecución Informática",
-  "url": "https://portafolio-web-theta-coral.vercel.app/",
-  "email": "mailto:soofiaa.menzel@gmail.com",
-  "sameAs": [
-    "https://www.linkedin.com/in/sofia-menzel-madrid/",
-    "https://github.com/Soofiaa"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://portafolio-web-theta-coral.vercel.app/#website",
+      "url": "https://portafolio-web-theta-coral.vercel.app/",
+      "name": "Sofía Menzel · Portafolio",
+      "inLanguage": [
+        "es",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://portafolio-web-theta-coral.vercel.app/#sofia"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://portafolio-web-theta-coral.vercel.app/#profilepage",
+      "url": "https://portafolio-web-theta-coral.vercel.app/",
+      "isPartOf": {
+        "@id": "https://portafolio-web-theta-coral.vercel.app/#website"
+      },
+      "inLanguage": [
+        "es",
+        "en"
+      ],
+      "mainEntity": {
+        "@id": "https://portafolio-web-theta-coral.vercel.app/#sofia"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://portafolio-web-theta-coral.vercel.app/#sofia",
+      "name": "Sofía Menzel",
+      "jobTitle": "Ingeniera en Ejecución Informática",
+      "description": "Ingeniera en Ejecución Informática de Melipilla, Chile, en busca de su primer empleo formal en TI.",
+      "url": "https://portafolio-web-theta-coral.vercel.app/",
+      "email": "mailto:soofiaa.menzel@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Melipilla",
+        "addressCountry": "CL"
+      },
+      "knowsLanguage": [
+        "es",
+        "en"
+      ],
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "EF SET English Certificate, nivel B2 (59/100)",
+        "credentialCategory": "certificate"
+      },
+      "seeks": {
+        "@type": "Demand",
+        "name": "Primer empleo formal en TI en Chile"
+      },
+      "sameAs": [
+        "https://github.com/Soofiaa",
+        "https://www.linkedin.com/in/sofia-menzel-madrid/",
+        "https://www.instagram.com/sofia.menzel.dev/"
+      ]
+    }
   ]
 }
 </script>
@@ -145,7 +198,7 @@
         <article class="carousel-slide">
           <span class="evidence-sticker sticker--lilac" data-i18n="projects.carousel.stickerAura">sin servidor</span><a class="carousel-media" href="apps/aura/"><img src="assets/aura/feature.jpg" width="1024" height="500" loading="lazy" alt="Imagen promocional de Aura, app de seguimiento de ciclo." data-i18n-alt="projects.carousel.auraAlt"></a>
           <div class="carousel-body">
-            <span class="carousel-tag" data-i18n="projects.aura.status">v1.3 · en prueba cerrada</span>
+            <span class="carousel-tag" data-i18n="projects.aura.status">v1.4.0 · en prueba cerrada</span>
             <h3><a class="carousel-title-link" href="apps/aura/">Aura</a></h3>
             <p data-i18n="projects.carousel.auraText">Seguimiento de ciclo sin cuenta ni servidor: tus datos viven en tu teléfono y la predicción declara su incertidumbre.</p>
             <a class="carousel-link" href="apps/aura/"><span data-i18n="projects.aura.page">Ver ficha</span> →</a>
@@ -183,17 +236,17 @@
         <p class="project-headline" data-i18n="projects.pos.headline">Cliente real, entregado</p>
         <p class="project-meta" data-i18n="projects.pos.meta">Entregado a cliente real · con soporte</p>
         <p class="project-problem" data-i18n-html="projects.pos.problem"><strong>Problema:</strong> negocios pequeños necesitan un punto de venta simple, sin la complejidad de un sistema comercial.</p>
-        <p class="project-solution" data-i18n-html="projects.pos.solution"><strong>Solución:</strong> punto de venta de escritorio genérico para cualquier negocio (almacenes, supermercados, botillerías, cafeterías y más). Nació para una cervecería artesanal en Python + PySide6 + SQLite, y hoy está migrado a Flet con 720 tests, reportes, 6 temas, empaquetado para Windows probado en vivo y multi-caja (API Flask en la Caja 1 + modo cliente, cubierta por pruebas automatizadas; su prueba completa en vivo con dos máquinas sigue pendiente).</p>
+        <p class="project-solution" data-i18n-html="projects.pos.solution"><strong>Solución:</strong> punto de venta de escritorio genérico para cualquier negocio (almacenes, supermercados, botillerías, cafeterías y más). Nació para una cervecería artesanal y hoy es una app en Python + Flet + SQLite (v0.2.25) con +2.800 tests: venta por peso y por monto, fiados configurables, redondeo legal, reportes, 6 temas, actualización en un clic y multi-caja (API Flask en la Caja 1 + modo cliente, cubierta por pruebas automatizadas; su prueba completa en vivo con dos máquinas sigue pendiente).</p>
         <p class="project-process" data-i18n-html="projects.pos.process"><strong>Proceso:</strong> cobertura de tests dirigida por riesgo de negocio, con criterio explícito de qué NO testear y por qué · Entregado a cliente real, con soporte</p>
         <ul class="chips chips-mono"><li>Python</li><li>Flet</li><li>SQLite</li><li>pytest</li></ul>
         <div class="project-links"><a href="apps/mi-pos/" class="project-link"><span data-i18n="projects.pos.page">Ver página de Mi POS</span></a><a href="https://github.com/Soofiaa/cerveceria_pos" class="project-link" target="_blank" rel="noopener"><svg class="gh-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.955-.266 1.98-.399 3-.405 1.02.006 2.045.14 3.005.405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span data-i18n="projects.viewGithub">Ver en GitHub</span></a></div>
       </article>
       <article class="project-card pc-3" data-category="destacados">
-        <div class="project-top"><span class="ev">EV-03</span><span class="status-chip project-status"><span data-i18n="projects.aura.status">v1.3 · en prueba cerrada</span></span></div>
+        <div class="project-top"><span class="ev">EV-03</span><span class="status-chip project-status"><span data-i18n="projects.aura.status">v1.4.0 · en prueba cerrada</span></span></div>
         <div class="project-head"><h3>Aura</h3></div>
-        <p class="project-headline" data-i18n-html="projects.aura.headline"><span class="num">1.414</span><span class="cap">tests · local primero, sin cuenta ni servidor</span></p>
+        <p class="project-headline" data-i18n-html="projects.aura.headline"><span class="num">+1.400</span><span class="cap">tests · local primero, sin cuenta ni servidor</span></p>
         <p class="project-problem" data-i18n-html="projects.aura.problem"><strong>Problema:</strong> quería una app de seguimiento de ciclo donde los datos de salud nunca salieran del teléfono y donde la predicción fuera honesta sobre su incertidumbre.</p>
-        <p class="project-solution" data-i18n-html="projects.aura.solution"><strong>Solución:</strong> app Android en Flutter, sin cuenta, sin servidor y sin analítica: los datos viven en el teléfono y solo salen en un respaldo cifrado, en un archivo o, si la usuaria lo activa, en su propio Google Drive. Estima próximo período, ovulación y ventana fértil como un rango con nivel de confianza, y muestra la fase actual. La versión 1.3 suma modo embarazo, resumen en PDF para el médico, widget, tema oscuro y la app en inglés.</p>
+        <p class="project-solution" data-i18n-html="projects.aura.solution"><strong>Solución:</strong> app Android en Flutter, sin cuenta, sin servidor y sin analítica: los datos viven en el teléfono y solo salen en un respaldo cifrado, en un archivo o, si la usuaria lo activa, en su propio Google Drive. Estima próximo período, ovulación y ventana fértil como un rango con nivel de confianza, y muestra la fase actual. La versión 1.4.0 incluye modo embarazo, resumen en PDF para el médico, widget, tema oscuro y la app en inglés.</p>
         <p class="project-evidence-title" data-i18n="projects.aura.evidenceTitle">Qué hay detrás de la app</p><ul class="project-evidence"><li data-i18n-html="projects.aura.evidence.0"><strong>Predicción con incertidumbre explícita.</strong> Promedio ponderado de los últimos 6 ciclos y un rango con confianza baja, media o alta; si pasan más de 60 días sin datos, avisa en vez de inventar una fecha.</li><li data-i18n-html="projects.aura.evidence.2"><strong>Fechas sin errores de zona horaria.</strong> Cada día se guarda como texto yyyy-MM-dd y se opera en UTC; en Chile el cambio de hora ocurre a medianoche y la medianoche local a veces no existe.</li></ul>
         <ul class="chips chips-mono"><li>Flutter</li><li>Dart</li><li>drift</li><li>SQLite</li><li>flutter_local_notifications</li></ul>
         <div class="project-links"><a href="apps/aura/" class="project-link"><span data-i18n="projects.aura.page">Ver ficha</span></a><a href="https://github.com/Soofiaa/Aura" class="project-link" target="_blank" rel="noopener"><svg class="gh-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.955-.266 1.98-.399 3-.405 1.02.006 2.045.14 3.005.405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span data-i18n="projects.viewGithub">Ver en GitHub</span></a></div>
@@ -201,7 +254,7 @@
       <article class="project-card pc-1" data-category="destacados">
         <div class="project-top"><span class="ev">EV-01</span><span class="seal project-status"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5.4 8.2l1.8 1.8 3.4-3.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="projects.petpal.status">CI en cada push</span></span></div>
         <div class="project-head"><h3>PetPal</h3></div>
-        <p class="project-headline" data-i18n-html="projects.petpal.headline"><span class="num">+370</span><span class="cap">tests automatizados</span></p>
+        <p class="project-headline" data-i18n-html="projects.petpal.headline"><span class="num">+370</span><span class="cap">tests automatizados en 70 archivos · 14 repositories</span></p>
         <p class="project-problem" data-i18n-html="projects.petpal.problem"><strong>Problema:</strong> los dueños de mascotas pierden el control de vacunas, tratamientos y controles veterinarios — información que termina dispersa entre papeles, mensajes y la memoria, especialmente con más de una mascota.</p>
         <p class="project-solution" data-i18n-html="projects.petpal.solution"><strong>Solución:</strong> app móvil multi-mascota que centraliza el historial médico completo (vacunas, medicación, desparasitación, signos vitales), con recordatorios confiables y una ficha clínica exportable en PDF para la consulta veterinaria.</p>
         <p class="project-evidence-title" data-i18n="projects.petpal.evidenceTitle">Qué hay detrás del número</p><ul class="project-evidence"><li data-i18n-html="projects.petpal.evidence.1"><strong>CI en cada push y pull request.</strong> GitHub Actions ejecuta flutter analyze y flutter test, con SQLite real instalado en el runner en vez de una simulación.</li><li data-i18n-html="projects.petpal.evidence.2"><strong>250 notificaciones sin IDs repetidos.</strong> Un test programa 250 recordatorios a la vez (25 medicaciones × 2 horarios × 5 días) y comprueba que ninguno repita ID: si dos comparten, uno pisa al otro y el aviso se pierde. La app ya tuvo ese bug una vez.</li></ul>
@@ -211,7 +264,7 @@
       <article class="project-card pc-4" data-category="titulo">
         <div class="project-top"><span class="ev">EV-04</span><span class="seal project-status"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5.4 8.2l1.8 1.8 3.4-3.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="projects.finance.status">Proyecto de título · aprobado</span></span></div>
         <div class="project-head"><h3 data-i18n="projects.finance.title">Plataforma de finanzas personales</h3></div>
-        <p class="project-headline" data-i18n="projects.finance.headline">API REST desacoplada</p>
+        <p class="project-headline" data-i18n-html="projects.finance.headline"><span class="num">47</span><span class="cap">endpoints en una API REST · 10 tablas MySQL</span></p>
         <p class="project-meta" data-i18n="projects.finance.meta">Proyecto de título · Mar – Jul 2025</p>
         <p class="project-problem" data-i18n-html="projects.finance.problem"><strong>Problema:</strong> el seguimiento manual de ingresos y gastos personales es propenso a errores y poco visual.</p>
         <p class="project-solution" data-i18n-html="projects.finance.solution"><strong>Solución:</strong> plataforma web para registrar movimientos y visualizar el estado financiero personal.</p>
@@ -235,7 +288,7 @@
         <div class="project-head"><h3>Minuta</h3></div>
         <p class="project-headline" data-i18n="projects.minuta.headline">Apuntes de reuniones desde una transcripción</p>
         <p class="project-problem" data-i18n-html="projects.minuta.problem"><strong>Problema:</strong> tomar actas a mano consume la atención de quien debería participar en la reunión.</p>
-        <p class="project-solution" data-i18n-html="projects.minuta.solution"><strong>Solución:</strong> app full-stack que, a partir de una transcripción grabada con aviso a todas las personas, genera resumen, temas, decisiones, pendientes con responsable y fecha, y preguntas abiertas. Se puede editar, exportar a Markdown y guardar. Nunca graba llamadas: solo procesa material grabado con aviso.</p>
+        <p class="project-solution" data-i18n-html="projects.minuta.solution"><strong>Solución:</strong> app full-stack que, a partir de una transcripción grabada con aviso a todas las personas, genera resumen, temas, decisiones, pendientes con responsable y fecha, y preguntas abiertas. Incluye extracción por reglas, cubierta por 26 tests. Se puede editar, exportar a Markdown y guardar. Nunca graba llamadas: solo procesa material grabado con aviso.</p>
         <p class="project-process" data-i18n-html="projects.minuta.process"><strong>Proceso:</strong> React + Vite en el frontend; Flask con SQLite local o Postgres en Supabase en el backend; transcripción con Groq Whisper large-v3-turbo; grabadora de escritorio en Electron; código público en GitHub</p>
         <ul class="chips chips-mono"><li>React</li><li>Vite</li><li>Flask</li><li>SQLite</li><li>Postgres</li><li>Groq Whisper</li><li>Electron</li></ul>
         <a href="https://github.com/Soofiaa/minuta" class="project-link" target="_blank" rel="noopener"><svg class="gh-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.955-.266 1.98-.399 3-.405 1.02.006 2.045.14 3.005.405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span data-i18n="projects.viewGithub">Ver en GitHub</span></a>
@@ -253,7 +306,7 @@
       <article class="project-card pc-7" data-category="laboratorio">
         <div class="project-top"><span class="ev">EV-07</span><span class="seal project-status"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5.4 8.2l1.8 1.8 3.4-3.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="projects.athena.status">Desplegado y funcional</span></span></div>
         <div class="project-head"><h3>Athena Bot</h3></div>
-        <p class="project-headline" data-i18n-html="projects.athena.headline"><span class="num">13</span><span class="cap">comandos slash · actualizaciones automáticas</span></p>
+        <p class="project-headline" data-i18n-html="projects.athena.headline"><span class="num">19</span><span class="cap">comandos slash · overlay OBS opcional con lector local</span></p>
         <p class="project-problem" data-i18n-html="projects.athena.problem"><strong>Problema:</strong> los fans de Overwatch tienen que revisar manualmente la web oficial de Blizzard para enterarse de parches nuevos, y no hay forma rápida de consultar datos de héroes, mapas, perfiles o la tienda desde Discord.</p>
         <p class="project-solution" data-i18n-html="projects.athena.solution"><strong>Solución:</strong> bot de Discord bilingüe (español/inglés) con 19 comandos slash que avisa parches, tienda y noticias de Overwatch y responde perfiles, rangos y meta. El extra es un overlay opcional para OBS: como Blizzard no expone el héroe en vivo, un lector local en Python reconoce el retrato en tu PC y actualiza el rol solo, sin grabar tu pantalla.</p>
         <p class="project-evidence-title" data-i18n="projects.athena.evidenceTitle">Cómo funciona</p><ul class="project-evidence"><li data-i18n-html="projects.athena.evidence.0"><strong>Actualizaciones sin spam.</strong> Revisa cada 30 minutos, guarda los IDs de los parches ya enviados en un archivo de estado, y solo publica parches nuevos para que no se repitan al reiniciar.</li><li data-i18n-html="projects.athena.evidence.1"><strong>Caché para no abusar de la API.</strong> Los datos de héroes, mapas y meta se guardan en memoria con tiempo de vida (TTL) de 15 minutos, así no se hace un pedido por cada comando.</li><li data-i18n-html="projects.athena.evidence.2"><strong>Respeto a robots.txt y límites de tasa.</strong> Espera de 3 a 5 segundos entre pedidos al leer notas de parche y la tienda, y se detiene ante un bloqueo o un CAPTCHA sin esquivarlo.</li></ul>
@@ -276,10 +329,10 @@
       </div>
       <h3 data-i18n="experience.pos.title">Desarrolladora freelance — Mi POS, entregado a cliente real</h3>
       <ul class="outcome-list">
-        <li data-i18n="experience.pos.bullets.0">Levanté los requisitos directamente con el cliente y desarrollé el sistema completo: un punto de venta de escritorio (Python, PySide6, SQLite) con tickets abiertos, productos, control de stock y reportes de caja diaria.</li>
+        <li data-i18n="experience.pos.bullets.0">Levanté los requisitos directamente con el cliente y desarrollé el sistema completo: un punto de venta de escritorio (Python, Flet, SQLite) con tickets abiertos, productos, control de stock y reportes de caja diaria.</li>
         <li data-i18n="experience.pos.bullets.1">Definí reglas de negocio para no perder información: baja lógica de productos con historial, descuento de stock en la misma transacción del cobro y venta con stock negativo con aviso en vez de bloqueo.</li>
         <li data-i18n="experience.pos.bullets.2">Separé la lógica de negocio de la interfaz con cobertura de tests dirigida por riesgo de negocio: en las rutas donde un error cuesta dinero (cobro, reportes, historial), con criterio explícito de qué no se testea y por qué.</li>
-        <li data-i18n="experience.pos.bullets.3">Migré la interfaz a Flet, con 720 tests, reportes, 6 temas y empaquetado para Windows probado en vivo. Sumé multi-caja: API Flask en la Caja 1 y modo cliente, cubiertos por pruebas automatizadas; la prueba completa en vivo con dos máquinas sigue pendiente.</li>
+        <li data-i18n="experience.pos.bullets.3">Llevé la app a la v0.2.25 en Flet, con +2.800 tests: venta por peso y por monto, fiados configurables, redondeo legal y actualización en un clic. Sumé multi-caja: API Flask en la Caja 1 y modo cliente, cubiertos por pruebas automatizadas; la prueba completa en vivo con dos máquinas sigue pendiente.</li>
         <li data-i18n="experience.pos.bullets.4">Entregué la app lista para instalar (PyInstaller) y doy soporte al cliente.</li>
       </ul>
     </div>
@@ -322,7 +375,6 @@
           <li>Flutter</li>
           <li>Flet</li>
           <li>Node.js</li>
-          <li>PySide6</li>
         </ul>
       </div>
       <div class="stack-group">
@@ -353,7 +405,6 @@
           <li>UML</li>
           <li>BPMN</li>
           <li class="chip-conceptual">Power BI <span class="chip-tag" data-i18n="stack.conceptualTag">curso</span></li>
-          <li class="chip-conceptual">Postman <span class="chip-tag" data-i18n="stack.limitedTag">uso puntual</span></li>
           <li class="chip-conceptual">Figma <span class="chip-tag" data-i18n="stack.limitedTag">uso puntual</span></li>
           <li>Excel</li>
           <li>StarUML</li>
@@ -363,7 +414,7 @@
     </div>
 
     <p class="lang-note"><span class="mono-tag" data-i18n="stack.langNative">ES · Nativo</span></p>
-    <p class="lang-note"><span class="mono-tag" data-i18n="stack.langEnglishTag">EN · B2</span> <span data-i18n="stack.langEnglishText">Inglés en desarrollo continuo, cómodo leyendo documentación técnica y en comunicación escrita.</span></p>
+    <p class="lang-note"><span class="mono-tag" data-i18n="stack.langEnglishTag">EN · B2 certificado</span> <span data-i18n="stack.langEnglishText">Inglés B2 certificado con EF SET (59/100), cómodo leyendo documentación técnica y en comunicación escrita.</span></p>
   </section>
 
   <!-- EDUCACIÓN -->
@@ -417,6 +468,12 @@
         <span class="mono-tag" data-i18n="certifications.item2Meta">SENCE · 30 horas · 2025</span>
       </div>
       <h3 data-i18n="certifications.item2Title">Diseño Web con HTML5 + CSS</h3>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-meta">
+        <span class="mono-tag" data-i18n="certifications.item3Meta">EF SET · 59/100</span>
+      </div>
+      <h3 data-i18n="certifications.item3Title">Inglés B2 (certificado EF SET)</h3>
     </div>
   </section>
 
