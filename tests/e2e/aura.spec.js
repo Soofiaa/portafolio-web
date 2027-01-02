@@ -48,9 +48,9 @@ test('las capturas tienen texto alternativo y el portafolio enlaza a la página'
   }
 
   const first = imgs.first();
-  await expect(first).toHaveAttribute('src', '/assets/aura/inicio.webp');
+  await expect(first).toHaveAttribute('src', '/assets/aura/inicio-flor.webp');
   await page.click('.lang-btn[data-lang="en"]');
-  await expect(first).toHaveAttribute('src', '/assets/aura/inicio-en.webp');
+  await expect(first).toHaveAttribute('src', '/assets/aura/inicio-flor-en.webp');
   for (const img of await imgs.all()) {
     expect(await img.getAttribute('src')).toMatch(/-en\.webp$/);
   }

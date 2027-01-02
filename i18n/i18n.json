@@ -192,16 +192,16 @@
       },
       "aura": {
         "status": "v1.4.0 · en prueba cerrada",
-        "headline": "<span class=\"num\">+1.400</span><span class=\"cap\">tests · local primero, sin cuenta ni servidor</span>",
+        "headline": "<span class=\"num\">+1.500</span><span class=\"cap\">tests · local primero, sin cuenta ni servidor</span>",
         "problem": "<strong>Problema:</strong> quería una app de seguimiento de ciclo donde los datos de salud nunca salieran del teléfono y donde la predicción fuera honesta sobre su incertidumbre.",
-        "solution": "<strong>Solución:</strong> app Android en Flutter, sin cuenta, sin servidor y sin analítica: los datos viven en el teléfono y solo salen en un respaldo cifrado, en un archivo o, si la usuaria lo activa, en su propio Google Drive. Estima próximo período, ovulación y ventana fértil como un rango con nivel de confianza, y muestra la fase actual. La versión 1.4.0 incluye modo embarazo, resumen en PDF para el médico, widget, tema oscuro y la app en inglés.",
+        "solution": "<strong>Solución:</strong> app Android en Flutter, sin cuenta, sin servidor y sin analítica: los datos viven en el teléfono y solo salen en un respaldo cifrado, en un archivo o, si la usuaria lo activa, en su propio Google Drive. Dibuja el ciclo como una flor y estima el próximo período como un rango con nivel de confianza; no muestra ovulación ni ventana fértil, para que nadie las use como anticonceptivo. La versión 1.4.0 incluye modo embarazo, resumen en PDF para el médico, widget, tema oscuro y la app en inglés.",
         "process": "<strong>Proceso:</strong> lógica de dominio pura (derivación de ciclos, predicción y planificación de notificaciones) separada de la interfaz y de la base de datos, validada con tests de fechas fijas y revisada con auditorías y pruebas manuales.",
         "evidenceTitle": "Qué hay detrás de la app",
         "evidence": [
           "<strong>Predicción con incertidumbre explícita.</strong> Promedio ponderado de los últimos 6 ciclos y un rango con confianza baja, media o alta; si pasan más de 60 días sin datos, avisa en vez de inventar una fecha.",
           "<strong>Ciclos derivados, no almacenados.</strong> Solo se guardan los días de sangrado, y un ciclo nuevo empieza tras 7 días de separación. Una única fuente de verdad: editar un día recalcula todo de forma consistente.",
           "<strong>Fechas sin errores de zona horaria.</strong> Cada día se guarda como texto yyyy-MM-dd y se opera en UTC; en Chile el cambio de hora ocurre a medianoche y la medianoche local a veces no existe.",
-          "<strong>Calidad más allá de los tests.</strong> Más de 1.400 pruebas; las auditorías y las pruebas manuales destaparon errores que los tests iniciales no cubrían, y cada corrección quedó con su prueba."
+          "<strong>Calidad más allá de los tests.</strong> Más de 1.500 pruebas; las auditorías y las pruebas manuales destaparon errores que los tests iniciales no cubrían, y cada corrección quedó con su prueba."
         ],
         "page": "Ver ficha"
       },
@@ -310,7 +310,7 @@
     "auraPage": {
       "meta": {
         "title": "Aura — Seguimiento de ciclo, sin cuenta y sin servidor · Sofía Menzel",
-        "description": "Aura es una app Android para registrar tu ciclo y estimar tus fases. Sin cuenta, sin servidor y sin analítica: tus datos viven en tu teléfono, con respaldo cifrado y opcional en tu propio Google Drive. En prueba cerrada en Google Play."
+        "description": "Aura es una app Android que dibuja tu ciclo como una flor y estima tu próximo período. Sin cuenta, sin servidor y sin analítica: tus datos viven en tu teléfono, con respaldo cifrado y opcional en tu propio Google Drive. En prueba cerrada en Google Play."
       },
       "nav": {
         "principles": "Principios",
@@ -321,7 +321,7 @@
       },
       "status": "En prueba cerrada en Google Play · Solo Android",
       "tagline": "Entiende tu ciclo con calma",
-      "lead": "App Android para registrar tu ciclo y estimar tus fases, sin cuenta, sin servidor y sin analítica. Tus datos viven en tu teléfono y solo salen en un respaldo que tú decides.",
+      "lead": "App Android que dibuja tu ciclo como una flor, con un pétalo por día, y estima tu próximo período. Sin cuenta, sin servidor y sin analítica: tus datos viven en tu teléfono y solo salen en un respaldo que tú decides.",
       "pill1": "Sin cuenta",
       "pill2": "Sin analítica",
       "pill3": "Respaldo con contraseña",
@@ -333,7 +333,7 @@
       "reportHref": "https://soofiaa.github.io/Aura/informe.html",
       "guideHref": "https://soofiaa.github.io/Aura/guia.html",
       "disclaimer": "Estimación; no es un método anticonceptivo.",
-      "heroAlt": "Pantalla de Inicio de Aura con la fase actual, el próximo período estimado y la ovulación estimada.",
+      "heroAlt": "Pantalla de Inicio de Aura: la flor del ciclo en el día 12 y el próximo período estimado, del 17 al 21 de enero.",
       "principles": {
         "eyebrow": "Cómo piensa Aura",
         "h2": "Tres decisiones de diseño",
@@ -351,46 +351,46 @@
         }
       },
       "img": {
-        "inicio": "/assets/aura/inicio.webp",
-        "calendario": "/assets/aura/calendario.webp",
-        "registro": "/assets/aura/registro.webp",
-        "patrones": "/assets/aura/patrones.webp",
-        "datos": "/assets/aura/datos.webp",
-        "embarazo": "/assets/aura/embarazo.webp",
-        "temaOscuro": "/assets/aura/tema-oscuro.webp"
+        "inicio": "/assets/aura/inicio-flor.webp",
+        "calendario": "/assets/aura/calendario-flor.webp",
+        "registro": "/assets/aura/registro-flor.webp",
+        "patrones": "/assets/aura/patrones-flor.webp",
+        "datos": "/assets/aura/datos-flor.webp",
+        "embarazo": "/assets/aura/embarazo-flor.webp",
+        "temaOscuro": "/assets/aura/tema-oscuro-flor.webp"
       },
       "shots": {
         "eyebrow": "Capturas",
         "h2": "Así se ve",
         "region": "Capturas de pantalla de Aura",
-        "note": "Las capturas están en español y son de la versión 1.3.0.",
-        "home": "Pantalla de Inicio de Aura: fase ovulatoria, próximo período estimado con su rango y ovulación estimada.",
-        "calendar": "Calendario de octubre de 2026 con períodos registrados, ventana fértil y ovulación estimadas.",
-        "log": "Pantalla Registrar día con fecha, día de sangrado, flujo, estado de ánimo y síntomas.",
-        "stats": "Pantalla Estadísticas con la duración típica del ciclo, la regularidad, el próximo período estimado y la duración de los últimos ciclos.",
-        "data": "Pantalla Ajustes con la duración habitual del período, la ventana fértil y el modo embarazo.",
+        "note": "Las capturas están en español, usan datos inventados y muestran el rediseño de enero de 2027.",
+        "home": "Pantalla de Inicio de Aura: una flor con un pétalo por día, en el día 12 del ciclo, y el próximo período estimado con su rango y confianza.",
+        "calendar": "Calendario de diciembre de 2026 con cinco días de período registrados, en forma de pétalo, y el panel del día elegido.",
+        "log": "Pantalla Registrar día con gotas para el flujo, flores con cara para el estado de ánimo, y síntomas.",
+        "stats": "Pantalla Estadísticas: un jardín con una flor por ciclo y su duración, la duración típica de 28 días y la regularidad.",
+        "data": "Pantalla Ajustes con la duración habitual del período, el modo embarazo, las notificaciones y la apariencia.",
         "pregnancy": "Pantalla de Inicio en modo embarazo con las semanas y los días, y la fecha probable de parto.",
-        "dark": "Pantalla de Inicio con el tema oscuro: fase ovulatoria, próximo período estimado con su rango y ovulación estimada."
+        "dark": "Pantalla de Inicio con el tema oscuro: la flor del ciclo y el próximo período estimado con su rango."
       },
       "features": {
         "eyebrow": "Qué hace",
         "h2": "Lo que puedes hacer con Aura",
         "f1": "<strong>Registrar tu día:</strong> sangrado, flujo, ánimo, síntomas y notas, y marcar “Me llegó hoy” en un toque.",
-        "f2": "<strong>Ver tu fase actual</strong> y el próximo período estimado, con su rango y nivel de confianza.",
-        "f3": "<strong>Consultar el calendario</strong> con períodos registrados, días estimados, ventana fértil y ovulación estimadas.",
-        "f4": "<strong>Entender tus patrones:</strong> duración típica del ciclo, regularidad y síntomas más frecuentes, con tarjetas de resumen, un gráfico de los últimos ciclos, explicaciones y el ánimo en barras.",
-        "f5": "<strong>Activar recordatorios locales</strong> con texto discreto, si quieres: del ciclo, para registrar el día (solo si ese día aún no tiene nada registrado) y de tu anticonceptivo (píldora, parche, anillo o inyección mensual o trimestral; se guarda solo en el teléfono, no en los respaldos).",
+        "f2": "<strong>Ver tu ciclo como una flor,</strong> con un pétalo por día, y el próximo período estimado, con su rango y nivel de confianza.",
+        "f3": "<strong>Consultar el calendario</strong> con períodos registrados y días estimados, y marcar varios días a la vez.",
+        "f4": "<strong>Entender tus patrones:</strong> un jardín con una flor por ciclo, tu duración típica, tu regularidad, tus síntomas más frecuentes y el ánimo en barras.",
+        "f5": "<strong>Activar recordatorios locales</strong> con texto discreto, si quieres: del ciclo, para registrar el día (solo si ese día aún no tiene nada registrado) y de tu anticonceptivo (píldora, parche, anillo o inyección mensual o trimestral).",
         "f6": "<strong>Crear y restaurar respaldos</strong> (con “Deshacer” tras importar), activar el respaldo automático en tu Google Drive y borrar todos tus datos cuando quieras.",
-        "f7": "<strong>Activar el modo embarazo:</strong> muestra semanas y días y la fecha probable de parto, y pausa las predicciones, la ventana fértil y los recordatorios del ciclo. Al terminarlo eliges el desenlace (nacimiento, pérdida o sin especificar), y puedes corregir o borrar el último embarazo terminado. Sin textos de celebración; se incluye en los respaldos.",
+        "f7": "<strong>Activar el modo embarazo:</strong> muestra semanas y días y la fecha probable de parto, y pausa las predicciones y los recordatorios del ciclo. Al terminarlo eliges el desenlace (nacimiento, pérdida o sin especificar), y puedes corregir o borrar el último embarazo terminado. Sin textos de celebración; se incluye en los respaldos.",
         "f8": "<strong>Generar un resumen en PDF para tu médico</strong> en el teléfono, con ciclos, síntomas, ánimo, embarazos y método anticonceptivo, y compartirlo desde el menú de Android.",
         "f9": "<strong>Ver tu ciclo en un widget</strong> de la pantalla de inicio: próximo período, día de período, días de atraso o semanas de embarazo. El ajuste de widget discreto oculta todos los datos.",
         "f10": "<strong>Usarla en español o en inglés</strong> (en inglés si tu teléfono está en inglés; si no, en español) y con tema claro, oscuro o el del sistema.",
-        "note": "Las funciones nuevas (modo embarazo, resumen en PDF, widget, tema oscuro, inglés, recordatorios de registro y de anticonceptivo, y estadísticas rediseñadas) ya están en la versión 1.4.0, en prueba cerrada en Google Play."
+        "note": "El diseño nuevo y las funciones recientes (modo embarazo, resumen en PDF, widget, tema oscuro, inglés y recordatorios de registro y de anticonceptivo) están en prueba cerrada en Google Play."
       },
       "transparency": {
         "eyebrow": "Transparencia",
         "h2": "Lo que Aura es y lo que no",
-        "t1": "<strong>No es un método anticonceptivo.</strong> Las fechas son estimaciones y pueden fallar.",
+        "t1": "<strong>No es un método anticonceptivo.</strong> Las fechas son estimaciones y pueden fallar. Por eso Aura tampoco muestra ovulación ni ventana fértil: es fácil confundirlas con uno.",
         "t2": "<strong>Estado:</strong> versión 1.4.0 en prueba cerrada en Google Play. Solo Android; todavía no hay versión pública en la tienda.",
         "t3": "<strong>Es un proyecto personal de portafolio,</strong> en uso real, con el código abierto en GitHub.",
         "privacyLink": "Leer la política de privacidad",
@@ -406,13 +406,13 @@
         "req": "<strong>Requisitos y casos de uso:</strong> 19 funcionales y 15 no funcionales, con reglas de negocio y diagramas.",
         "arch": "<strong>Arquitectura y modelo de datos:</strong> capas, arranque, migraciones y formato de respaldo.",
         "priv": "<strong>Permisos y privacidad:</strong> qué sale del teléfono, modelo de amenazas y lo que Aura no protege.",
-        "qa": "<strong>Calidad y pruebas:</strong> estrategia, trazabilidad de requisito a prueba, más de 1.400 pruebas aprobadas y brechas declaradas.",
+        "qa": "<strong>Calidad y pruebas:</strong> estrategia, trazabilidad de requisito a prueba, más de 1.500 pruebas aprobadas y brechas declaradas.",
         "dec": "<strong>Registro de decisiones:</strong> qué se decidió, por qué y a qué costo."
       },
       "inside": {
         "eyebrow": "Por dentro",
         "h2": "Cómo está construida",
-        "text": "Flutter y Dart con una base SQLite (drift). La lógica de ciclos, la predicción y los recordatorios viven en un dominio puro, separado de la interfaz y de la base de datos, y están cubiertos por más de 1.400 pruebas."
+        "text": "Flutter y Dart con una base SQLite (drift). La lógica de ciclos, la predicción y los recordatorios viven en un dominio puro, separado de la interfaz y de la base de datos, y están cubiertos por más de 1.500 pruebas."
       }
     },
     "store": {
@@ -440,7 +440,7 @@
       "aura": {
         "desc": "Seguimiento de ciclo para Android, sin cuenta, sin servidor y sin analítica: tus datos viven en tu teléfono.",
         "status": "En prueba cerrada en Google Play",
-        "alt": "Pantalla de Inicio de Aura con la fase actual y el próximo período estimado.",
+        "alt": "Pantalla de Inicio de Aura con la flor del ciclo y el próximo período estimado.",
         "link": "Ver página de la aplicación"
       },
       "petpal": {
@@ -817,16 +817,16 @@
       },
       "aura": {
         "status": "v1.4.0 · in closed testing",
-        "headline": "<span class=\"num\">1,400+</span><span class=\"cap\">tests · local-first, no account or server</span>",
+        "headline": "<span class=\"num\">1,500+</span><span class=\"cap\">tests · local-first, no account or server</span>",
         "problem": "<strong>Problem:</strong> I wanted a cycle-tracking app where health data never leaves the phone and where predictions are honest about their uncertainty.",
-        "solution": "<strong>Solution:</strong> an Android app in Flutter with no account, no server and no analytics: data lives on the phone and only leaves in an encrypted backup, as a file or, if the user turns it on, in their own Google Drive. It estimates the next period, ovulation and fertile window as a range with a confidence level, and shows the current phase. Version 1.4.0 includes pregnancy mode, a PDF summary for the doctor, a widget, dark theme and English.",
+        "solution": "<strong>Solution:</strong> an Android app in Flutter with no account, no server and no analytics: data lives on the phone and only leaves in an encrypted backup, as a file or, if the user turns it on, in their own Google Drive. It draws the cycle as a flower and estimates the next period as a range with a confidence level; it shows no ovulation or fertile window, so nobody relies on them as birth control. Version 1.4.0 includes pregnancy mode, a PDF summary for the doctor, a widget, dark theme and English.",
         "process": "<strong>Process:</strong> pure domain logic (cycle derivation, prediction and notification planning) kept separate from the UI and the database, validated with fixed-date tests and reviewed through audits and manual testing.",
         "evidenceTitle": "Behind the app",
         "evidence": [
           "<strong>Prediction with explicit uncertainty.</strong> A weighted average of the last 6 cycles and a range with low, medium or high confidence; after more than 60 days without data it says so instead of inventing a date.",
           "<strong>Derived cycles, not stored.</strong> Only bleeding days are saved, and a new cycle starts after a 7-day gap. A single source of truth: editing one day recomputes everything consistently.",
           "<strong>No time-zone bugs.</strong> Each day is stored as yyyy-MM-dd text and handled in UTC; in Chile the DST change happens at midnight, so local midnight sometimes doesn't exist.",
-          "<strong>Quality beyond the tests.</strong> More than 1,400 tests; audits and manual testing found bugs the initial tests had missed, and each fix came with a regression test."
+          "<strong>Quality beyond the tests.</strong> More than 1,500 tests; audits and manual testing found bugs the initial tests had missed, and each fix came with a regression test."
         ],
         "page": "View details"
       },
@@ -935,7 +935,7 @@
     "auraPage": {
       "meta": {
         "title": "Aura — Cycle tracking with no account and no server · Sofía Menzel",
-        "description": "Aura is an Android app to log your cycle and estimate its phases. No account, no server and no analytics: your data lives on your phone, with an optional encrypted backup to your own Google Drive. In closed testing on Google Play."
+        "description": "Aura is an Android app that draws your cycle as a flower and estimates your next period. No account, no server and no analytics: your data lives on your phone, with an optional encrypted backup to your own Google Drive. In closed testing on Google Play."
       },
       "nav": {
         "principles": "Principles",
@@ -946,7 +946,7 @@
       },
       "status": "In closed testing on Google Play · Android only",
       "tagline": "Understand your cycle, calmly",
-      "lead": "An Android app to log your cycle and estimate its phases, with no account, no server and no analytics. Your data lives on your phone and only leaves in a backup you choose.",
+      "lead": "An Android app that draws your cycle as a flower, with one petal per day, and estimates your next period. No account, no server and no analytics: your data lives on your phone and only leaves in a backup you choose.",
       "pill1": "No account",
       "pill2": "No analytics",
       "pill3": "Password-protected backup",
@@ -958,7 +958,7 @@
       "reportHref": "https://soofiaa.github.io/Aura/en/report.html",
       "guideHref": "https://soofiaa.github.io/Aura/en/guide.html",
       "disclaimer": "An estimate, not a contraceptive method.",
-      "heroAlt": "Aura's Home screen showing the current phase, the next estimated period and the estimated ovulation.",
+      "heroAlt": "Aura's Home screen: the cycle flower on day 12 and the estimated next period, January 17 to 21.",
       "principles": {
         "eyebrow": "How Aura thinks",
         "h2": "Three design decisions",
@@ -976,46 +976,46 @@
         }
       },
       "img": {
-        "inicio": "/assets/aura/inicio-en.webp",
-        "calendario": "/assets/aura/calendario-en.webp",
-        "registro": "/assets/aura/registro-en.webp",
-        "patrones": "/assets/aura/patrones-en.webp",
-        "datos": "/assets/aura/datos-en.webp",
-        "embarazo": "/assets/aura/embarazo-en.webp",
-        "temaOscuro": "/assets/aura/tema-oscuro-en.webp"
+        "inicio": "/assets/aura/inicio-flor-en.webp",
+        "calendario": "/assets/aura/calendario-flor-en.webp",
+        "registro": "/assets/aura/registro-flor-en.webp",
+        "patrones": "/assets/aura/patrones-flor-en.webp",
+        "datos": "/assets/aura/datos-flor-en.webp",
+        "embarazo": "/assets/aura/embarazo-flor-en.webp",
+        "temaOscuro": "/assets/aura/tema-oscuro-flor-en.webp"
       },
       "shots": {
         "eyebrow": "Screenshots",
         "h2": "What it looks like",
         "region": "Aura screenshots",
-        "note": "The screenshots are in English and show version 1.3.0.",
-        "home": "Aura's Home screen: ovulatory phase, next estimated period with its range and estimated ovulation.",
-        "calendar": "October 2026 calendar showing logged periods, and the estimated fertile window and ovulation.",
-        "log": "Log day screen with date, bleeding day, flow, mood and symptoms.",
-        "stats": "Statistics screen with typical cycle length, regularity, the next estimated period and the length of recent cycles.",
-        "data": "Settings screen with the usual period length, the fertile window and pregnancy mode.",
+        "note": "The screenshots are in English, use invented data and show the January 2027 redesign.",
+        "home": "Aura's Home screen: a flower with one petal per day, on cycle day 12, and the estimated next period with its range and confidence.",
+        "calendar": "December 2026 calendar with five logged period days shaped like petals, and the panel for the selected day.",
+        "log": "Log day screen with drops for flow, flowers with faces for mood, and symptoms.",
+        "stats": "Statistics screen: a garden with one flower per cycle and its length, the typical length of 28 days, and regularity.",
+        "data": "Settings screen with the usual period length, pregnancy mode, notifications and appearance.",
         "pregnancy": "Home screen in pregnancy mode showing weeks and days, and the estimated due date.",
-        "dark": "Home screen in dark theme: ovulatory phase, next estimated period with its range and estimated ovulation."
+        "dark": "Home screen in dark theme: the cycle flower and the estimated next period with its range."
       },
       "features": {
         "eyebrow": "What it does",
         "h2": "What you can do with Aura",
         "f1": "<strong>Log your day:</strong> bleeding, flow, mood, symptoms and notes, and mark “My period started today” in one tap.",
-        "f2": "<strong>See your current phase</strong> and the next estimated period, with its range and confidence level.",
-        "f3": "<strong>Check the calendar</strong> with logged periods, estimated days, and the estimated fertile window and ovulation.",
-        "f4": "<strong>Understand your patterns:</strong> typical cycle length, regularity and most frequent symptoms, with summary cards, a chart of your recent cycles, explanations and mood shown as bars.",
-        "f5": "<strong>Turn on local reminders</strong> with discreet text, if you want them: for your cycle, to log your day (only if nothing is logged for that day yet) and for your birth control (pill, patch, ring, or monthly or 3-month injection; stored only on the phone, not in backups).",
+        "f2": "<strong>See your cycle as a flower,</strong> with one petal per day, and the next estimated period, with its range and confidence level.",
+        "f3": "<strong>Check the calendar</strong> with logged periods and estimated days, and mark several days at once.",
+        "f4": "<strong>Understand your patterns:</strong> a garden with one flower per cycle, your typical length, your regularity, your most frequent symptoms and mood shown as bars.",
+        "f5": "<strong>Turn on local reminders</strong> with discreet text, if you want them: for your cycle, to log your day (only if nothing is logged for that day yet) and for your birth control (pill, patch, ring, or monthly or 3-month injection).",
         "f6": "<strong>Create and restore backups</strong> (with “Undo” after importing), turn on the automatic backup to your Google Drive, and delete all your data whenever you want.",
-        "f7": "<strong>Turn on pregnancy mode:</strong> it shows weeks and days and the probable due date, and pauses cycle predictions, the fertile window and cycle reminders. When you end it you choose the outcome (birth, loss or not specified), and you can correct or delete the last ended pregnancy. No celebratory texts; it is included in backups.",
+        "f7": "<strong>Turn on pregnancy mode:</strong> it shows weeks and days and the probable due date, and pauses cycle predictions and reminders. When you end it you choose the outcome (birth, loss or not specified), and you can correct or delete the last ended pregnancy. No celebratory texts; it is included in backups.",
         "f8": "<strong>Create a PDF summary for your doctor</strong> on the phone, with cycles, symptoms, mood, pregnancies and birth-control method, and share it from Android's share menu.",
         "f9": "<strong>See your cycle in a widget</strong> on the home screen: next period, period day, days late or pregnancy weeks. The discreet widget setting hides all data.",
         "f10": "<strong>Use it in Spanish or English</strong> (English if your phone is in English, Spanish otherwise) and with a light, dark or system theme.",
-        "note": "The new features (pregnancy mode, PDF summary, widget, dark theme, English, logging and birth-control reminders, and the redesigned statistics) are already in version 1.4.0, in closed testing on Google Play."
+        "note": "The new design and recent features (pregnancy mode, PDF summary, widget, dark theme, English, and logging and birth-control reminders) are in closed testing on Google Play."
       },
       "transparency": {
         "eyebrow": "Transparency",
         "h2": "What Aura is and what it isn't",
-        "t1": "<strong>It is not a contraceptive method.</strong> Dates are estimates and can be wrong.",
+        "t1": "<strong>It is not a contraceptive method.</strong> Dates are estimates and can be wrong. That is also why Aura shows no ovulation or fertile window: they are easy to mistake for one.",
         "t2": "<strong>Status:</strong> version 1.4.0 in closed testing on Google Play. Android only; there is no public store release yet.",
         "t3": "<strong>It is a personal portfolio project,</strong> in real use, with the code open on GitHub.",
         "privacyLink": "Read the privacy policy",
@@ -1027,17 +1027,17 @@
         "h2": "Project documentation",
         "text": "Aura has complete, open documentation on its own website: requirements, use cases, architecture, data model, permissions and privacy, test strategy and a decision log. It is written for recruiters and for future users.",
         "report": "<strong>Project report.</strong> Motivation, features, architecture, privacy, quality and decisions, with an English executive summary and a downloadable PDF.",
-        "guide": "<strong>User guide</strong> (in Spanish): first steps, how to read the prediction, data and permissions in plain language, and backups.",
+        "guide": "<strong>User guide</strong>: first steps, how to read the prediction, data and permissions in plain language, and backups.",
         "req": "<strong>Requirements and use cases:</strong> 19 functional and 15 non-functional, with business rules and diagrams.",
         "arch": "<strong>Architecture and data model:</strong> layers, startup, migrations and backup format.",
         "priv": "<strong>Permissions and privacy:</strong> what leaves the phone, threat model and what Aura does not protect.",
-        "qa": "<strong>Quality and testing:</strong> strategy, requirement-to-test traceability, more than 1,400 passing tests and declared gaps.",
+        "qa": "<strong>Quality and testing:</strong> strategy, requirement-to-test traceability, more than 1,500 passing tests and declared gaps.",
         "dec": "<strong>Decision log:</strong> what was decided, why and at what cost."
       },
       "inside": {
         "eyebrow": "Under the hood",
         "h2": "How it's built",
-        "text": "Flutter and Dart with a SQLite database (drift). Cycle logic, prediction and reminders live in a pure domain layer, separate from the UI and the database, and are covered by more than 1,400 tests."
+        "text": "Flutter and Dart with a SQLite database (drift). Cycle logic, prediction and reminders live in a pure domain layer, separate from the UI and the database, and are covered by more than 1,500 tests."
       }
     },
     "store": {
@@ -1065,7 +1065,7 @@
       "aura": {
         "desc": "Cycle tracking for Android with no account, no server and no analytics: your data lives on your phone.",
         "status": "In closed testing on Google Play",
-        "alt": "Aura's Home screen showing the current phase and the next estimated period.",
+        "alt": "Aura's Home screen showing the cycle flower and the next estimated period.",
         "link": "View the app page"
       },
       "petpal": {

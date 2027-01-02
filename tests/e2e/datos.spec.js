@@ -32,7 +32,7 @@ const HOME = [
     ['v0.2.25', '2,800+ tests', 'two machines is still pending']],
   ['.project-card [data-i18n="projects.aura.status"]', ['v1.4.0 · en prueba cerrada'], ['v1.4.0 · in closed testing']],
   ['.carousel-slide [data-i18n="projects.aura.status"]', ['v1.4.0 · en prueba cerrada'], ['v1.4.0 · in closed testing']],
-  ['[data-i18n-html="projects.aura.headline"]', ['+1.400'], ['1,400+']],
+  ['[data-i18n-html="projects.aura.headline"]', ['+1.500'], ['1,500+']],
   ['[data-i18n-html="projects.aura.solution"]', ['La versión 1.4.0'], ['Version 1.4.0']],
   ['[data-i18n-html="projects.athena.headline"]', ['19', 'overlay OBS opcional', 'lector local'], ['19', 'optional OBS overlay', 'local reader']],
   ['[data-i18n-html="projects.fogwatch.headline"]', ['12', 'avisos de parches, eventos y códigos'], ['12', 'patch, event and code alerts']],
@@ -62,7 +62,7 @@ test('las páginas de Mi POS, Aura y PetPal muestran los datos vigentes en ES y 
     ['/apps/mi-pos/', 'main',
       ['por peso y por monto', 'Fiados configurables y redondeo legal', 'actualización en un clic', 'v0.2.25', 'más de 2.800 pruebas', 'dos máquinas sigue pendiente'],
       ['by weight and by amount', 'Configurable store credit and legal rounding', 'one-click updates', 'v0.2.25', 'more than 2,800 automated tests', 'two machines is still pending']],
-    ['/apps/aura/', 'main', ['versión 1.4.0 en prueba cerrada', 'más de 1.400 pruebas'], ['version 1.4.0 in closed testing', 'more than 1,400 tests']],
+    ['/apps/aura/', 'main', ['versión 1.4.0 en prueba cerrada', 'más de 1.500 pruebas'], ['version 1.4.0 in closed testing', 'more than 1,500 tests']],
     ['/apps/petpal/', 'main', ['14 repositories', 'Más de 370 tests automatizados, en 70 archivos'], ['14 repositories', 'More than 370 automated tests, across 70 files']],
   ];
   for (const [url, scope, es, en] of cases) {

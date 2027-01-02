@@ -20,19 +20,19 @@
 </script>
 <style>html[data-lang-loading="en"] body{visibility:hidden}</style>
 <title>Aura — Seguimiento de ciclo, sin cuenta y sin servidor · Sofía Menzel</title>
-<meta name="description" content="Aura es una app Android para registrar tu ciclo y estimar tus fases. Sin cuenta, sin servidor y sin analítica: tus datos viven en tu teléfono, con respaldo cifrado y opcional en tu propio Google Drive. En prueba cerrada en Google Play.">
+<meta name="description" content="Aura es una app Android que dibuja tu ciclo como una flor y estima tu próximo período. Sin cuenta, sin servidor y sin analítica: tus datos viven en tu teléfono, con respaldo cifrado y opcional en tu propio Google Drive. En prueba cerrada en Google Play.">
 <link rel="canonical" href="https://portafolio-web-theta-coral.vercel.app/apps/aura/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://portafolio-web-theta-coral.vercel.app/apps/aura/">
 <meta property="og:title" content="Aura — Seguimiento de ciclo, sin cuenta y sin servidor · Sofía Menzel">
-<meta property="og:description" content="Aura es una app Android para registrar tu ciclo y estimar tus fases. Sin cuenta, sin servidor y sin analítica: tus datos viven en tu teléfono, con respaldo cifrado y opcional en tu propio Google Drive. En prueba cerrada en Google Play.">
-<meta property="og:image" content="https://portafolio-web-theta-coral.vercel.app/assets/aura/feature.jpg">
+<meta property="og:description" content="Aura es una app Android que dibuja tu ciclo como una flor y estima tu próximo período. Sin cuenta, sin servidor y sin analítica: tus datos viven en tu teléfono, con respaldo cifrado y opcional en tu propio Google Drive. En prueba cerrada en Google Play.">
+<meta property="og:image" content="https://portafolio-web-theta-coral.vercel.app/assets/aura/feature-flor.jpg">
 <meta property="og:image:width" content="1024">
 <meta property="og:image:height" content="500">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Aura — Seguimiento de ciclo, sin cuenta y sin servidor · Sofía Menzel">
-<meta name="twitter:description" content="Aura es una app Android para registrar tu ciclo y estimar tus fases. Sin cuenta, sin servidor y sin analítica: tus datos viven en tu teléfono, con respaldo cifrado y opcional en tu propio Google Drive. En prueba cerrada en Google Play.">
-<meta name="twitter:image" content="https://portafolio-web-theta-coral.vercel.app/assets/aura/feature.jpg">
+<meta name="twitter:description" content="Aura es una app Android que dibuja tu ciclo como una flor y estima tu próximo período. Sin cuenta, sin servidor y sin analítica: tus datos viven en tu teléfono, con respaldo cifrado y opcional en tu propio Google Drive. En prueba cerrada en Google Play.">
+<meta name="twitter:image" content="https://portafolio-web-theta-coral.vercel.app/assets/aura/feature-flor.jpg">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='26' fill='%233B2230'/%3E%3Ctext x='46' y='64' font-family='Arial, Helvetica, sans-serif' font-size='38' font-weight='800' fill='%23F7EEEB' text-anchor='middle'%3ESM%3C/text%3E%3Ccircle cx='78' cy='78' r='15' fill='%23D6A84A' stroke='%233B2230' stroke-width='6'/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -100,6 +100,7 @@ h1{
 .checklist{ list-style:none; margin:0; padding:0; display:grid; gap:14px; max-width:68ch; }
 .checklist li{ position:relative; padding-left:30px; color:var(--ink-soft); }
 .checklist li strong{ color:var(--ink); }
+.checklist a{ color:var(--accent); text-underline-offset:3px; }
 .checklist li::before{ content:"✓"; position:absolute; left:0; top:0; font-weight:700; color:var(--accent); }
 .inside-text{ max-width:62ch; font-size:1.08rem; color:var(--ink-soft); margin:0 0 20px; }
 .link-row{ display:flex; gap:12px; flex-wrap:wrap; margin-top:32px; }
@@ -166,7 +167,7 @@ h1{
       <p class="app-status rise" style="--i:0"><span class="status-chip"><span data-i18n="auraPage.status">En prueba cerrada en Google Play · Solo Android</span></span></p>
       <h1>Aura</h1>
       <p class="tagline rise" style="--i:1" data-i18n="auraPage.tagline">Entiende tu ciclo con calma</p>
-      <p class="lead rise" style="--i:2" data-i18n="auraPage.lead">App Android para registrar tu ciclo y estimar tus fases, sin cuenta, sin servidor y sin analítica. Tus datos viven en tu teléfono y solo salen en un respaldo que tú decides.</p>
+      <p class="lead rise" style="--i:2" data-i18n="auraPage.lead">App Android que dibuja tu ciclo como una flor, con un pétalo por día, y estima tu próximo período. Sin cuenta, sin servidor y sin analítica: tus datos viven en tu teléfono y solo salen en un respaldo que tú decides.</p>
       <ul class="pills rise" style="--i:3">
         <li class="feature-chip"><span data-i18n="auraPage.pill1">Sin cuenta</span></li>
         <li class="feature-chip"><span data-i18n="auraPage.pill2">Sin analítica</span></li>
@@ -188,8 +189,8 @@ h1{
       <p class="disclaimer rise" style="--i:5" data-i18n="auraPage.disclaimer">Estimación; no es un método anticonceptivo.</p>
     </div>
     <div class="hero-art">
-      <figure class="phone phone--back"><img src="/assets/aura/calendario.webp" data-i18n-src="auraPage.img.calendario" width="540" height="960" alt=""></figure>
-      <figure class="phone phone--front"><img src="/assets/aura/inicio.webp" data-i18n-src="auraPage.img.inicio" width="540" height="960" alt="Pantalla de Inicio de Aura con la fase actual, el próximo período estimado y la ovulación estimada." data-i18n-alt="auraPage.heroAlt"></figure>
+      <figure class="phone phone--back"><img src="/assets/aura/calendario-flor.webp" data-i18n-src="auraPage.img.calendario" width="540" height="960" alt=""></figure>
+      <figure class="phone phone--front"><img src="/assets/aura/inicio-flor.webp" data-i18n-src="auraPage.img.inicio" width="540" height="960" alt="Pantalla de Inicio de Aura: la flor del ciclo en el día 12 y el próximo período estimado, del 17 al 21 de enero." data-i18n-alt="auraPage.heroAlt"></figure>
     </div>
   </section>
 
@@ -208,16 +209,16 @@ h1{
     <h2 data-i18n="auraPage.shots.h2">Así se ve</h2>
     <section class="shots" aria-label="Capturas de pantalla de Aura" data-i18n-aria-label="auraPage.shots.region" tabindex="0">
       <ul class="shot-list">
-          <li class="shot"><img src="/assets/aura/inicio.webp" data-i18n-src="auraPage.img.inicio" width="540" height="960" loading="lazy" alt="Pantalla de Inicio de Aura: fase ovulatoria, próximo período estimado con su rango y ovulación estimada." data-i18n-alt="auraPage.shots.home"></li>
-          <li class="shot"><img src="/assets/aura/calendario.webp" data-i18n-src="auraPage.img.calendario" width="540" height="960" loading="lazy" alt="Calendario de octubre de 2026 con períodos registrados, ventana fértil y ovulación estimadas." data-i18n-alt="auraPage.shots.calendar"></li>
-          <li class="shot"><img src="/assets/aura/registro.webp" data-i18n-src="auraPage.img.registro" width="540" height="960" loading="lazy" alt="Pantalla Registrar día con fecha, día de sangrado, flujo, estado de ánimo y síntomas." data-i18n-alt="auraPage.shots.log"></li>
-          <li class="shot"><img src="/assets/aura/patrones.webp" data-i18n-src="auraPage.img.patrones" width="540" height="960" loading="lazy" alt="Pantalla Estadísticas con la duración típica del ciclo, la regularidad, el próximo período estimado y la duración de los últimos ciclos." data-i18n-alt="auraPage.shots.stats"></li>
-          <li class="shot"><img src="/assets/aura/datos.webp" data-i18n-src="auraPage.img.datos" width="540" height="960" loading="lazy" alt="Pantalla Ajustes con la duración habitual del período, la ventana fértil y el modo embarazo." data-i18n-alt="auraPage.shots.data"></li>
-          <li class="shot"><img src="/assets/aura/embarazo.webp" data-i18n-src="auraPage.img.embarazo" width="540" height="960" loading="lazy" alt="Pantalla de Inicio en modo embarazo con las semanas y los días, y la fecha probable de parto." data-i18n-alt="auraPage.shots.pregnancy"></li>
-          <li class="shot"><img src="/assets/aura/tema-oscuro.webp" data-i18n-src="auraPage.img.temaOscuro" width="540" height="960" loading="lazy" alt="Pantalla de Inicio con el tema oscuro: fase ovulatoria, próximo período estimado con su rango y ovulación estimada." data-i18n-alt="auraPage.shots.dark"></li>
+          <li class="shot"><img src="/assets/aura/inicio-flor.webp" data-i18n-src="auraPage.img.inicio" width="540" height="960" loading="lazy" alt="Pantalla de Inicio de Aura: una flor con un pétalo por día, en el día 12 del ciclo, y el próximo período estimado con su rango y confianza." data-i18n-alt="auraPage.shots.home"></li>
+          <li class="shot"><img src="/assets/aura/calendario-flor.webp" data-i18n-src="auraPage.img.calendario" width="540" height="960" loading="lazy" alt="Calendario de diciembre de 2026 con cinco días de período registrados, en forma de pétalo, y el panel del día elegido." data-i18n-alt="auraPage.shots.calendar"></li>
+          <li class="shot"><img src="/assets/aura/registro-flor.webp" data-i18n-src="auraPage.img.registro" width="540" height="960" loading="lazy" alt="Pantalla Registrar día con gotas para el flujo, flores con cara para el estado de ánimo, y síntomas." data-i18n-alt="auraPage.shots.log"></li>
+          <li class="shot"><img src="/assets/aura/patrones-flor.webp" data-i18n-src="auraPage.img.patrones" width="540" height="960" loading="lazy" alt="Pantalla Estadísticas: un jardín con una flor por ciclo y su duración, la duración típica de 28 días y la regularidad." data-i18n-alt="auraPage.shots.stats"></li>
+          <li class="shot"><img src="/assets/aura/datos-flor.webp" data-i18n-src="auraPage.img.datos" width="540" height="960" loading="lazy" alt="Pantalla Ajustes con la duración habitual del período, el modo embarazo, las notificaciones y la apariencia." data-i18n-alt="auraPage.shots.data"></li>
+          <li class="shot"><img src="/assets/aura/embarazo-flor.webp" data-i18n-src="auraPage.img.embarazo" width="540" height="960" loading="lazy" alt="Pantalla de Inicio en modo embarazo con las semanas y los días, y la fecha probable de parto." data-i18n-alt="auraPage.shots.pregnancy"></li>
+          <li class="shot"><img src="/assets/aura/tema-oscuro-flor.webp" data-i18n-src="auraPage.img.temaOscuro" width="540" height="960" loading="lazy" alt="Pantalla de Inicio con el tema oscuro: la flor del ciclo y el próximo período estimado con su rango." data-i18n-alt="auraPage.shots.dark"></li>
       </ul>
     </section>
-    <p class="shots-note" data-i18n="auraPage.shots.note">Las capturas están en español y son de la versión 1.3.0.</p>
+    <p class="shots-note" data-i18n="auraPage.shots.note">Las capturas están en español, usan datos inventados y muestran el rediseño de enero de 2027.</p>
   </section>
 
   <section id="detalles" class="section wrap">
@@ -225,24 +226,24 @@ h1{
     <h2 data-i18n="auraPage.features.h2">Lo que puedes hacer con Aura</h2>
     <ul class="checklist">
           <li data-i18n-html="auraPage.features.f1"><strong>Registrar tu día:</strong> sangrado, flujo, ánimo, síntomas y notas, y marcar “Me llegó hoy” en un toque.</li>
-          <li data-i18n-html="auraPage.features.f2"><strong>Ver tu fase actual</strong> y el próximo período estimado, con su rango y nivel de confianza.</li>
-          <li data-i18n-html="auraPage.features.f3"><strong>Consultar el calendario</strong> con períodos registrados, días estimados, ventana fértil y ovulación estimadas.</li>
-          <li data-i18n-html="auraPage.features.f4"><strong>Entender tus patrones:</strong> duración típica del ciclo, regularidad y síntomas más frecuentes, con tarjetas de resumen, un gráfico de los últimos ciclos, explicaciones y el ánimo en barras.</li>
-          <li data-i18n-html="auraPage.features.f5"><strong>Activar recordatorios locales</strong> con texto discreto, si quieres: del ciclo, para registrar el día (solo si ese día aún no tiene nada registrado) y de tu anticonceptivo (píldora, parche, anillo o inyección mensual o trimestral; se guarda solo en el teléfono, no en los respaldos).</li>
+          <li data-i18n-html="auraPage.features.f2"><strong>Ver tu ciclo como una flor,</strong> con un pétalo por día, y el próximo período estimado, con su rango y nivel de confianza.</li>
+          <li data-i18n-html="auraPage.features.f3"><strong>Consultar el calendario</strong> con períodos registrados y días estimados, y marcar varios días a la vez.</li>
+          <li data-i18n-html="auraPage.features.f4"><strong>Entender tus patrones:</strong> un jardín con una flor por ciclo, tu duración típica, tu regularidad, tus síntomas más frecuentes y el ánimo en barras.</li>
+          <li data-i18n-html="auraPage.features.f5"><strong>Activar recordatorios locales</strong> con texto discreto, si quieres: del ciclo, para registrar el día (solo si ese día aún no tiene nada registrado) y de tu anticonceptivo (píldora, parche, anillo o inyección mensual o trimestral).</li>
           <li data-i18n-html="auraPage.features.f6"><strong>Crear y restaurar respaldos</strong> (con “Deshacer” tras importar), activar el respaldo automático en tu Google Drive y borrar todos tus datos cuando quieras.</li>
-          <li data-i18n-html="auraPage.features.f7"><strong>Activar el modo embarazo:</strong> muestra semanas y días y la fecha probable de parto, y pausa las predicciones, la ventana fértil y los recordatorios del ciclo. Al terminarlo eliges el desenlace (nacimiento, pérdida o sin especificar), y puedes corregir o borrar el último embarazo terminado. Sin textos de celebración; se incluye en los respaldos.</li>
+          <li data-i18n-html="auraPage.features.f7"><strong>Activar el modo embarazo:</strong> muestra semanas y días y la fecha probable de parto, y pausa las predicciones y los recordatorios del ciclo. Al terminarlo eliges el desenlace (nacimiento, pérdida o sin especificar), y puedes corregir o borrar el último embarazo terminado. Sin textos de celebración; se incluye en los respaldos.</li>
           <li data-i18n-html="auraPage.features.f8"><strong>Generar un resumen en PDF para tu médico</strong> en el teléfono, con ciclos, síntomas, ánimo, embarazos y método anticonceptivo, y compartirlo desde el menú de Android.</li>
           <li data-i18n-html="auraPage.features.f9"><strong>Ver tu ciclo en un widget</strong> de la pantalla de inicio: próximo período, día de período, días de atraso o semanas de embarazo. El ajuste de widget discreto oculta todos los datos.</li>
           <li data-i18n-html="auraPage.features.f10"><strong>Usarla en español o en inglés</strong> (en inglés si tu teléfono está en inglés; si no, en español) y con tema claro, oscuro o el del sistema.</li>
     </ul>
-    <p class="shots-note" data-i18n="auraPage.features.note">Las funciones nuevas (modo embarazo, resumen en PDF, widget, tema oscuro, inglés, recordatorios de registro y de anticonceptivo, y estadísticas rediseñadas) ya están en la versión 1.4.0, en prueba cerrada en Google Play.</p>
+    <p class="shots-note" data-i18n="auraPage.features.note">El diseño nuevo y las funciones recientes (modo embarazo, resumen en PDF, widget, tema oscuro, inglés y recordatorios de registro y de anticonceptivo) están en prueba cerrada en Google Play.</p>
   </section>
 
   <section id="privacidad" class="section wrap">
     <p class="eyebrow" data-i18n="auraPage.transparency.eyebrow">Transparencia</p>
     <h2 data-i18n="auraPage.transparency.h2">Lo que Aura es y lo que no</h2>
     <ul class="checklist">
-          <li data-i18n-html="auraPage.transparency.t1"><strong>No es un método anticonceptivo.</strong> Las fechas son estimaciones y pueden fallar.</li>
+          <li data-i18n-html="auraPage.transparency.t1"><strong>No es un método anticonceptivo.</strong> Las fechas son estimaciones y pueden fallar. Por eso Aura tampoco muestra ovulación ni ventana fértil: es fácil confundirlas con uno.</li>
           <li data-i18n-html="auraPage.transparency.t2"><strong>Estado:</strong> versión 1.4.0 en prueba cerrada en Google Play. Solo Android; todavía no hay versión pública en la tienda.</li>
           <li data-i18n-html="auraPage.transparency.t3"><strong>Es un proyecto personal de portafolio,</strong> en uso real, con el código abierto en GitHub.</li>
     </ul>
@@ -262,7 +263,7 @@ h1{
           <li><a href="https://github.com/Soofiaa/Aura/blob/main/docs/anexos/01_requisitos.md" target="_blank" rel="noopener" data-i18n-html="auraPage.docs.req"><strong>Requisitos y casos de uso:</strong> 19 funcionales y 15 no funcionales, con reglas de negocio y diagramas.</a></li>
           <li><a href="https://github.com/Soofiaa/Aura/blob/main/docs/anexos/03_arquitectura.md" target="_blank" rel="noopener" data-i18n-html="auraPage.docs.arch"><strong>Arquitectura y modelo de datos:</strong> capas, arranque, migraciones y formato de respaldo.</a></li>
           <li><a href="https://github.com/Soofiaa/Aura/blob/main/docs/anexos/05_permisos_y_privacidad.md" target="_blank" rel="noopener" data-i18n-html="auraPage.docs.priv"><strong>Permisos y privacidad:</strong> qué sale del teléfono, modelo de amenazas y lo que Aura no protege.</a></li>
-          <li><a href="https://github.com/Soofiaa/Aura/blob/main/docs/anexos/06_calidad_y_pruebas.md" target="_blank" rel="noopener" data-i18n-html="auraPage.docs.qa"><strong>Calidad y pruebas:</strong> estrategia, trazabilidad de requisito a prueba, más de 1.400 pruebas aprobadas y brechas declaradas.</a></li>
+          <li><a href="https://github.com/Soofiaa/Aura/blob/main/docs/anexos/06_calidad_y_pruebas.md" target="_blank" rel="noopener" data-i18n-html="auraPage.docs.qa"><strong>Calidad y pruebas:</strong> estrategia, trazabilidad de requisito a prueba, más de 1.500 pruebas aprobadas y brechas declaradas.</a></li>
           <li><a href="https://github.com/Soofiaa/Aura/blob/main/docs/anexos/07_decisiones.md" target="_blank" rel="noopener" data-i18n-html="auraPage.docs.dec"><strong>Registro de decisiones:</strong> qué se decidió, por qué y a qué costo.</a></li>
     </ul>
   </section>
@@ -270,7 +271,7 @@ h1{
   <section id="por-dentro" class="section wrap">
     <p class="eyebrow" data-i18n="auraPage.inside.eyebrow">Por dentro</p>
     <h2 data-i18n="auraPage.inside.h2">Cómo está construida</h2>
-    <p class="inside-text" data-i18n="auraPage.inside.text">Flutter y Dart con una base SQLite (drift). La lógica de ciclos, la predicción y los recordatorios viven en un dominio puro, separado de la interfaz y de la base de datos, y están cubiertos por más de 1.400 pruebas.</p>
+    <p class="inside-text" data-i18n="auraPage.inside.text">Flutter y Dart con una base SQLite (drift). La lógica de ciclos, la predicción y los recordatorios viven en un dominio puro, separado de la interfaz y de la base de datos, y están cubiertos por más de 1.500 pruebas.</p>
     <div class="link-row">
       <a href="/#projects" class="btn btn-ghost" data-i18n="auraPage.transparency.backLink">Volver a los proyectos</a>
     </div>
